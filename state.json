@@ -16858,152 +16858,11 @@
   "pending_reductions": [],
   "pending_major_changes": [],
   "daily_activity": {
-    "new": [
-      {
-        "name": "221 Sero Patrishi, Paradera, Paradera",
-        "url": "https://www.realtor.com/international/aw/221-sero-patrishi-paradera-paradera-310121595451/",
-        "price": 238764.0,
-        "location": "221 Sero Patrishi, Paradera, Paradera",
-        "type": "House",
-        "beds": "5",
-        "baths": "3",
-        "size": "",
-        "building_area": "171.8 m²",
-        "land_area": "167 m²",
-        "image": "https://s1.rea.global/img/400x320-fit/realtor_global/aw/5387b781396d83fd0d0a812bfac87d9a.jpg",
-        "description": "House",
-        "source": "Realtor International Aruba",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-04T19:57:23.085254+00:00",
-        "source_type": "aggregator",
-        "detail_checked_at": "2026-12-04T19:57:20.001215+00:00",
-        "development_evidence": [
-          {
-            "label": "Ownership",
-            "excerpt": "Situated on 167 m² of long lease land (erfpacht), with a total built-up area of 171.8 m², the property consists of a two-story main residence, a studio apartment and an additional residential apartment",
-            "url": "https://www.realtor.com/international/aw/221-sero-patrishi-paradera-paradera-310121595451/"
-          },
-          {
-            "label": "Ownership",
-            "excerpt": "Situated on 167 m² of long lease land (erfpacht), with a total built-up area of 171.8 m², the property consists of a two-story main residence, a studio apartment and an additional residential apartment",
-            "url": "https://www.realtor.com/international/aw/221-sero-patrishi-paradera-paradera-310121595451/"
-          }
-        ],
-        "residence_complex": false,
-        "detail_status": "ok",
-        "history_key": "ff19b86d3c86d51b90414186ad516d07500b157a",
-        "last_seen_at": "2026-12-04T19:57:23.085270+00:00"
-      },
-      {
-        "name": "Sabana Liber 13-P, Noord, Noord",
-        "url": "https://www.realtor.com/international/aw/sabana-liber-13-p-noord-noord-310121620205/",
-        "price": 475000.0,
-        "location": "Sabana Liber 13-P, Noord, Noord",
-        "type": "House",
-        "beds": "4",
-        "baths": "2",
-        "size": "",
-        "building_area": "159 m²",
-        "land_area": "249 m²",
-        "image": "https://s1.rea.global/img/400x320-fit/realtor_global/aw/fa5ae6ca2a841c914475d12c720ecca6.jpg",
-        "description": "House",
-        "source": "Realtor International Aruba",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-05T04:31:03.760404+00:00",
-        "source_type": "aggregator",
-        "history_key": "a8fabe160f2abee7e6214313dbce8b4e8964eb20",
-        "last_seen_at": "2026-12-05T04:31:03.760413+00:00"
-      }
-    ],
+    "new": [],
     "reductions": [],
-    "major_changes": [
-      {
-        "property": {
-          "name": "Boegoeroei 48b, Noord, Aruba, Noord, Aruba",
-          "url": "https://www.realtor.com/international/aw/boegoeroei-48b-noord-aruba-noord-aruba-310121575826/",
-          "price": 410000.0,
-          "location": "Boegoeroei 48b, Noord, Aruba, Noord, Aruba",
-          "type": "House",
-          "beds": "3",
-          "baths": "1",
-          "size": "",
-          "building_area": "90 m²",
-          "land_area": "732 m²",
-          "image": "https://s1.rea.global/img/400x320-fit/realtor_global/aw/ce462f2c7928c874d8ecfcbaa23ebd2b.jpg",
-          "description": "House",
-          "source": "Realtor International Aruba",
-          "mls": "",
-          "status": "available",
-          "detected_at": "2026-12-04T16:15:40.836637+00:00",
-          "source_type": "aggregator",
-          "detail_checked_at": "2026-12-04T16:15:37.114122+00:00",
-          "detail_status": "ok",
-          "history_key": "9485bda2896ea146d3a270d14ab9b04fe2485a99",
-          "aliases": [
-            "https://www.realtor.com/international/aw/boegoeroei-48b-noord-aruba-noord-aruba-310121575826"
-          ]
-        },
-        "changes": {
-          "Land area": {
-            "old": "333 m²",
-            "new": "732 m²"
-          }
-        }
-      },
-      {
-        "property": {
-          "name": "221 Sero Patrishi, Paradera, Paradera",
-          "url": "https://www.realtor.com/international/aw/221-sero-patrishi-paradera-paradera-310121595451/",
-          "price": 238764.0,
-          "location": "221 Sero Patrishi, Paradera, Paradera",
-          "type": "House",
-          "beds": "5",
-          "baths": "3",
-          "size": "",
-          "building_area": "172 m²",
-          "land_area": "170 m²",
-          "image": "https://s1.rea.global/img/400x320-fit/realtor_global/aw/5387b781396d83fd0d0a812bfac87d9a.jpg",
-          "description": "House",
-          "source": "Realtor International Aruba",
-          "mls": "",
-          "status": "available",
-          "detected_at": "2026-12-04T19:57:23.085254+00:00",
-          "source_type": "aggregator",
-          "development_evidence": [
-            {
-              "label": "Ownership",
-              "excerpt": "Situated on 167 m² of long lease land (erfpacht), with a total built-up area of 171.8 m², the property consists of a two-story main residence, a studio apartment and an additional residential apartment",
-              "url": "https://www.realtor.com/international/aw/221-sero-patrishi-paradera-paradera-310121595451/"
-            },
-            {
-              "label": "Ownership",
-              "excerpt": "Situated on 167 m² of long lease land (erfpacht), with a total built-up area of 171.8 m², the property consists of a two-story main residence, a studio apartment and an additional residential apartment",
-              "url": "https://www.realtor.com/international/aw/221-sero-patrishi-paradera-paradera-310121595451/"
-            }
-          ],
-          "detail_checked_at": "2026-12-04T19:57:20.001215+00:00",
-          "detail_status": "ok",
-          "history_key": "ff19b86d3c86d51b90414186ad516d07500b157a",
-          "aliases": [
-            "https://www.realtor.com/international/aw/221-sero-patrishi-paradera-paradera-310121595451"
-          ]
-        },
-        "changes": {
-          "Building / built-up area": {
-            "old": "171.8 m²",
-            "new": "172 m²"
-          },
-          "Land area": {
-            "old": "167 m²",
-            "new": "170 m²"
-          }
-        }
-      }
-    ]
+    "major_changes": []
   },
-  "last_digest_date": "2026-12-04",
+  "last_digest_date": "2026-12-05",
   "source_health": {
     "Aruba Brokers": {
       "status": "ok",
@@ -23137,28 +22996,7 @@
       "last_success_at": "2026-11-25T22:47:48.000372+00:00"
     }
   },
-  "outbox": [
-    {
-      "kind": "digest",
-      "subject": "Aruba Property Daily Digest — Dec 05 — 2 new, 0 reductions",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Daily Digest</h1><p style='font-size:16px'><strong>2 new properties</strong><br><strong>0 price reductions</strong><br><strong>2 major changes</strong><br>352 qualifying properties currently detected across available sources.</p><h2>NEW SINCE LAST DIGEST</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>221 Sero Patrishi, Paradera, Paradera</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$238,764</div><div><strong>Location:</strong> 221 Sero Patrishi, Paradera, Paradera</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 172 m²</div><div><strong>Land area:</strong> 170 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Situated on 167 m² of long lease land (erfpacht), with a total built-up area of 171.8 m², the property consists of a two-story main residence, a studio apartment and an additional residential apartment · Situated on 167 m² of long lease land (erfpacht), with a total built-up area of 171.8 m², the property consists of a two-story main residence, a studio apartment and an additional residential apartment</div><div><a href='https://www.realtor.com/international/aw/221-sero-patrishi-paradera-paradera-310121595451/'>Source evidence</a></div><div><a href='https://www.realtor.com/international/aw/221-sero-patrishi-paradera-paradera-310121595451/'>Source evidence</a></div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 5 beds · 3 baths</div><p style='margin:12px 0'>House</p><div><strong>Broker/source:</strong> Realtor International Aruba (Realtor International Aruba)</div><div><strong>First detected:</strong> 2026-12-04</div><div style='margin:15px 0'><img src='https://s1.rea.global/img/400x320-fit/realtor_global/aw/5387b781396d83fd0d0a812bfac87d9a.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://www.realtor.com/international/aw/221-sero-patrishi-paradera-paradera-310121595451/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Sabana Liber 13-P, Noord, Noord</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$475,000</div><div><strong>Location:</strong> Sabana Liber 13-P, Noord, Noord</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 159 m²</div><div><strong>Land area:</strong> 249 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 4 beds · 2 baths</div><p style='margin:12px 0'>House</p><div><strong>Broker/source:</strong> Realtor International Aruba (Realtor International Aruba)</div><div><strong>First detected:</strong> 2026-12-05</div><div style='margin:15px 0'><img src='https://s1.rea.global/img/400x320-fit/realtor_global/aw/fa5ae6ca2a841c914475d12c720ecca6.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://www.realtor.com/international/aw/sabana-liber-13-p-noord-noord-310121620205/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><h2>MAJOR CHANGES SINCE LAST DIGEST</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;margin-bottom:8px'>MAJOR CHANGES</div><h2 style='margin:0 0 8px;font-size:22px'>Boegoeroei 48b, Noord, Aruba, Noord, Aruba</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$410,000</div><div style='margin-bottom:16px'><strong>What changed:</strong><table style='width:100%;border-collapse:collapse;font-size:14px;margin-top:8px'><thead><tr><th scope='col' style='text-align:left;padding:6px'>Detail</th><th scope='col' style='text-align:left;padding:6px'>Previous</th><th scope='col' style='text-align:left;padding:6px'>Current</th></tr></thead><tbody><tr><th scope='row' style='text-align:left;padding:6px;border-bottom:1px solid #ddd'>Land area</th><td style='padding:6px;border-bottom:1px solid #ddd'>333 m²</td><td style='padding:6px;border-bottom:1px solid #ddd'>732 m²</td></tr></tbody></table></div><div><strong>Location:</strong> Boegoeroei 48b, Noord, Aruba, Noord, Aruba</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 90 m²</div><div><strong>Land area:</strong> 732 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 1 baths</div><p style='margin:12px 0'>House</p><div><strong>Broker/source:</strong> Realtor International Aruba (Realtor International Aruba)</div><div><strong>First detected:</strong> 2026-12-04</div><div style='margin:15px 0'><img src='https://s1.rea.global/img/400x320-fit/realtor_global/aw/ce462f2c7928c874d8ecfcbaa23ebd2b.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://www.realtor.com/international/aw/boegoeroei-48b-noord-aruba-noord-aruba-310121575826/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;margin-bottom:8px'>MAJOR CHANGES</div><h2 style='margin:0 0 8px;font-size:22px'>221 Sero Patrishi, Paradera, Paradera</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$238,764</div><div style='margin-bottom:16px'><strong>What changed:</strong><table style='width:100%;border-collapse:collapse;font-size:14px;margin-top:8px'><thead><tr><th scope='col' style='text-align:left;padding:6px'>Detail</th><th scope='col' style='text-align:left;padding:6px'>Previous</th><th scope='col' style='text-align:left;padding:6px'>Current</th></tr></thead><tbody><tr><th scope='row' style='text-align:left;padding:6px;border-bottom:1px solid #ddd'>Building / built-up area</th><td style='padding:6px;border-bottom:1px solid #ddd'>171.8 m²</td><td style='padding:6px;border-bottom:1px solid #ddd'>172 m²</td></tr><tr><th scope='row' style='text-align:left;padding:6px;border-bottom:1px solid #ddd'>Land area</th><td style='padding:6px;border-bottom:1px solid #ddd'>167 m²</td><td style='padding:6px;border-bottom:1px solid #ddd'>170 m²</td></tr></tbody></table></div><div><strong>Location:</strong> 221 Sero Patrishi, Paradera, Paradera</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 172 m²</div><div><strong>Land area:</strong> 170 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Situated on 167 m² of long lease land (erfpacht), with a total built-up area of 171.8 m², the property consists of a two-story main residence, a studio apartment and an additional residential apartment · Situated on 167 m² of long lease land (erfpacht), with a total built-up area of 171.8 m², the property consists of a two-story main residence, a studio apartment and an additional residential apartment</div><div><a href='https://www.realtor.com/international/aw/221-sero-patrishi-paradera-paradera-310121595451/'>Source evidence</a></div><div><a href='https://www.realtor.com/international/aw/221-sero-patrishi-paradera-paradera-310121595451/'>Source evidence</a></div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 5 beds · 3 baths</div><p style='margin:12px 0'>House</p><div><strong>Broker/source:</strong> Realtor International Aruba (Realtor International Aruba)</div><div><strong>First detected:</strong> 2026-12-04</div><div style='margin:15px 0'><img src='https://s1.rea.global/img/400x320-fit/realtor_global/aw/5387b781396d83fd0d0a812bfac87d9a.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://www.realtor.com/international/aw/221-sero-patrishi-paradera-paradera-310121595451/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding:14px;background:#f5f5f5;border-radius:6px;font-size:13px'><strong>Source coverage:</strong> 17 sources checked successfully; 27 sources could not be checked during the latest run.</div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "date": "2026-12-05",
-        "activity": {
-          "new": [
-            "d108427bc32d584ec72c7b70c3b5196d50a38cf2c90e832787c10e6439a43f65",
-            "58e5f37e73b825bbb7c396c3f281e1966ef02ae46edb64e175d32eeff0b8cfda"
-          ],
-          "reductions": [],
-          "major_changes": [
-            "e88067ec108353fb90f44c059da4b284966b89781513af155bc6527cb4de38aa",
-            "9a7a2aff941c98707f16f55709a6811916180690d4672656266431ced9630b86"
-          ]
-        }
-      },
-      "created_at": "2026-12-05T13:41:39.089374+00:00"
-    }
-  ],
+  "outbox": [],
   "legacy_queues": {
     "pending_new": [],
     "pending_reductions": [],
@@ -24681,5 +24519,5 @@
       "source": "RealLinkr / Aruba MLS"
     }
   ],
-  "last_digest_at": "2026-12-04T16:16:45.721838+00:00"
+  "last_digest_at": "2026-12-05T13:41:41.053316+00:00"
 }
