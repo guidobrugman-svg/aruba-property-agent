@@ -16979,87 +16979,15 @@
       "last_seen_at": "2026-12-08T20:38:51.274519+00:00"
     }
   },
-  "pending_new": [
-    {
-      "name": "Nanki Condominiums | 1 Bedroom",
-      "url": "https://arubalistings.com/sale/san-nicolas/development-3879-nanki-condominiums-1-bedroom",
-      "price": 507442.0,
-      "location": "San Nicolas",
-      "type": "Development",
-      "beds": "1",
-      "baths": "1",
-      "size": "71 m²",
-      "building_area": "",
-      "land_area": "",
-      "image": "https://arubalistings.com/storage/app/uploads/public/6b1/867/da7/6b1867da7b878281457072.webp",
-      "description": "Coming soon, Aruba’s first boutique condominium hotel. Located in the vibrant Sunrise City of San Nicolas, Nanki at Rodgers Beach introduces an exclusive collection of 40 luxu",
-      "source": "Aruba Listings",
-      "mls": "",
-      "status": "available",
-      "detected_at": "2026-12-08T20:38:51.274511+00:00",
-      "broker": "Ben Real Estate",
-      "source_type": "aggregator",
-      "history_key": "b6cfa0139f4bba628efd2531b385707203c505fe",
-      "last_seen_at": "2026-12-08T20:38:51.274519+00:00",
-      "queued_at": "2026-12-08T20:40:16.202735+00:00"
-    }
-  ],
+  "pending_new": [],
   "pending_reductions": [],
   "pending_major_changes": [],
   "daily_activity": {
-    "new": [
-      {
-        "name": "Bucutiweg 31",
-        "url": "https://arubalistings.com/sale/oranjestad/house-3878-bucutiweg-31",
-        "price": 799.0,
-        "location": "Oranjestad",
-        "type": "House",
-        "beds": "5",
-        "baths": "4",
-        "size": "315 m²",
-        "building_area": "",
-        "land_area": "",
-        "image": "https://arubalistings.com/storage/app/uploads/public/6b1/7b4/50d/6b17b450d6e6d384375321.webp",
-        "description": "Spacious Island Living Just Steps from the Waterfront Welcome to Bucutiweg 31, a beautifully maintained and inviting property located just steps away from the waterfront and t",
-        "source": "Aruba Listings",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-08T08:21:39.397494+00:00",
-        "broker": "Noba Real Estate",
-        "source_type": "aggregator",
-        "detail_checked_at": "2026-12-08T08:21:36.397141+00:00",
-        "detail_status": "unavailable",
-        "detail_error": "No recognized property-detail sections",
-        "history_key": "30bb445a94b212f836f7e5cc30e83ecb6206f05a",
-        "last_seen_at": "2026-12-08T08:21:39.397511+00:00"
-      },
-      {
-        "name": "Nanki Condominiums | 1 Bedroom",
-        "url": "https://arubalistings.com/sale/san-nicolas/development-3879-nanki-condominiums-1-bedroom",
-        "price": 507442.0,
-        "location": "San Nicolas",
-        "type": "Development",
-        "beds": "1",
-        "baths": "1",
-        "size": "71 m²",
-        "building_area": "",
-        "land_area": "",
-        "image": "https://arubalistings.com/storage/app/uploads/public/6b1/867/da7/6b1867da7b878281457072.webp",
-        "description": "Coming soon, Aruba’s first boutique condominium hotel. Located in the vibrant Sunrise City of San Nicolas, Nanki at Rodgers Beach introduces an exclusive collection of 40 luxu",
-        "source": "Aruba Listings",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-08T20:38:51.274511+00:00",
-        "broker": "Ben Real Estate",
-        "source_type": "aggregator",
-        "history_key": "b6cfa0139f4bba628efd2531b385707203c505fe",
-        "last_seen_at": "2026-12-08T20:38:51.274519+00:00"
-      }
-    ],
+    "new": [],
     "reductions": [],
     "major_changes": []
   },
-  "last_digest_date": "2026-12-07",
+  "last_digest_date": "2026-12-08",
   "source_health": {
     "Aruba Brokers": {
       "status": "ok",
@@ -23193,36 +23121,7 @@
       "last_success_at": "2026-11-25T22:47:48.000372+00:00"
     }
   },
-  "outbox": [
-    {
-      "kind": "new",
-      "subject": "Aruba Property Alert — 1 new",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Alert</h1><h2>NEW PROPERTIES</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Nanki Condominiums | 1 Bedroom</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$507,442</div><div><strong>Location:</strong> San Nicolas</div><div><strong>Property type:</strong> Development</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div><strong>Source area (scope unspecified):</strong> 71 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 1 beds · 1 baths</div><p style='margin:12px 0'>Coming soon, Aruba’s first boutique condominium hotel. Located in the vibrant Sunrise City of San Nicolas, Nanki at Rodgers Beach introduces an exclusive collection of 40 luxu</p><div><strong>Broker/source:</strong> Ben Real Estate (Aruba Listings)</div><div><strong>First detected:</strong> 2026-12-08</div><div style='margin:15px 0'><img src='https://arubalistings.com/storage/app/uploads/public/6b1/867/da7/6b1867da7b878281457072.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://arubalistings.com/sale/san-nicolas/development-3879-nanki-condominiums-1-bedroom' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "pending_new": [
-          "3634c4ec869e7aff146cb7fbe7ddebbf4aa4a0e3110f391cd16bb539524644e4"
-        ]
-      },
-      "created_at": "2026-12-08T20:40:16.203185+00:00"
-    },
-    {
-      "kind": "digest",
-      "subject": "Aruba Property Daily Digest — Dec 08 — 2 new, 0 reductions",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Daily Digest</h1><p style='font-size:16px'><strong>2 new properties</strong><br><strong>0 price reductions</strong><br><strong>0 major changes</strong><br>347 qualifying properties currently detected across available sources.</p><h2>NEW SINCE LAST DIGEST</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Bucutiweg 31</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$799</div><div><strong>Location:</strong> Oranjestad</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div><strong>Source area (scope unspecified):</strong> 315 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 5 beds · 4 baths</div><p style='margin:12px 0'>Spacious Island Living Just Steps from the Waterfront Welcome to Bucutiweg 31, a beautifully maintained and inviting property located just steps away from the waterfront and t</p><div><strong>Broker/source:</strong> Noba Real Estate (Aruba Listings)</div><div><strong>First detected:</strong> 2026-12-08</div><div style='margin:15px 0'><img src='https://arubalistings.com/storage/app/uploads/public/6b1/7b4/50d/6b17b450d6e6d384375321.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://arubalistings.com/sale/oranjestad/house-3878-bucutiweg-31' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Nanki Condominiums | 1 Bedroom</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$507,442</div><div><strong>Location:</strong> San Nicolas</div><div><strong>Property type:</strong> Development</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div><strong>Source area (scope unspecified):</strong> 71 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 1 beds · 1 baths</div><p style='margin:12px 0'>Coming soon, Aruba’s first boutique condominium hotel. Located in the vibrant Sunrise City of San Nicolas, Nanki at Rodgers Beach introduces an exclusive collection of 40 luxu</p><div><strong>Broker/source:</strong> Ben Real Estate (Aruba Listings)</div><div><strong>First detected:</strong> 2026-12-08</div><div style='margin:15px 0'><img src='https://arubalistings.com/storage/app/uploads/public/6b1/867/da7/6b1867da7b878281457072.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://arubalistings.com/sale/san-nicolas/development-3879-nanki-condominiums-1-bedroom' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding:14px;background:#f5f5f5;border-radius:6px;font-size:13px'><strong>Source coverage:</strong> 17 sources checked successfully; 27 sources could not be checked during the latest run.</div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "date": "2026-12-08",
-        "activity": {
-          "new": [
-            "2b3dc1e73d2f63e09d9b8db557c589ab54f73c920a2eec3337c9deca7498728a",
-            "96f98516bffb0ed9922e6a961e7bbf5acb02b8ecb4c6cb33da574e4d0b127531"
-          ],
-          "reductions": [],
-          "major_changes": []
-        }
-      },
-      "created_at": "2026-12-08T20:40:16.203858+00:00"
-    }
-  ],
+  "outbox": [],
   "legacy_queues": {
     "pending_new": [],
     "pending_reductions": [],
@@ -24745,5 +24644,5 @@
       "source": "RealLinkr / Aruba MLS"
     }
   ],
-  "last_digest_at": "2026-12-07T23:23:15.851188+00:00"
+  "last_digest_at": "2026-12-08T20:40:18.473262+00:00"
 }
