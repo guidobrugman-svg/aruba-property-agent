@@ -17096,170 +17096,15 @@
       "last_seen_at": "2026-12-09T18:51:46.624536+00:00"
     }
   },
-  "pending_new": [
-    {
-      "name": "Charming 4-bedroom home in Savaneta - Freehold Land",
-      "url": "https://arubalistings.com/sale/savaneta/house-979-charming-4-bedroom-home-in-savaneta-freehold-land",
-      "price": 365168.0,
-      "location": "Savaneta",
-      "type": "House",
-      "beds": "4",
-      "baths": "2",
-      "size": "190 m²",
-      "building_area": "",
-      "land_area": "",
-      "image": "https://arubalistings.com/storage/app/uploads/public/6aa/17a/264/6aa17a264bf42404509261.webp",
-      "description": "Fast fast are changingWelcome to your island dream in sunny Savaneta!The perfect blend of comfort, functionality, and opportunity! Whether you're looking for a spacious family",
-      "source": "Aruba Listings",
-      "mls": "",
-      "status": "available",
-      "detected_at": "2026-12-09T18:51:46.539667+00:00",
-      "broker": "RE/MAX Aruba",
-      "source_type": "aggregator",
-      "history_key": "f4017db8fcb7bd06c8c8179837693cbb78407d7b",
-      "last_seen_at": "2026-12-09T18:51:46.539672+00:00",
-      "queued_at": "2026-12-09T18:52:32.071795+00:00"
-    },
-    {
-      "name": "Flemmingstraat 6, Oranjestad, Aruba, Oranjestad, Oranjestad",
-      "url": "https://www.realtor.com/international/aw/flemmingstraat-6-oranjestad-aruba-oranjestad-oranjestad-310121711261/",
-      "price": 390000.0,
-      "location": "Flemmingstraat 6, Oranjestad, Aruba, Oranjestad, Oranjestad",
-      "type": "House",
-      "beds": "2",
-      "baths": "1",
-      "size": "",
-      "building_area": "105 m²",
-      "land_area": "440 m²",
-      "image": "https://s1.rea.global/img/400x320-fit/realtor_global/aw/d44fb512838e30dcd62c6de15f64b330.jpg",
-      "description": "House",
-      "source": "Realtor International Aruba",
-      "mls": "",
-      "status": "available",
-      "detected_at": "2026-12-09T18:51:46.582007+00:00",
-      "source_type": "aggregator",
-      "history_key": "4992d81b6269122ed9195261faf125885795fbae",
-      "last_seen_at": "2026-12-09T18:51:46.582011+00:00",
-      "queued_at": "2026-12-09T18:52:32.071798+00:00"
-    },
-    {
-      "name": "Totolicastraat 1a, Noord, Aruba, Noord, Noord",
-      "url": "https://www.realtor.com/international/aw/totolicastraat-1a-noord-aruba-noord-noord-310121710238/",
-      "price": 459000.0,
-      "location": "Totolicastraat 1a, Noord, Aruba, Noord, Noord",
-      "type": "House",
-      "beds": "2",
-      "baths": "2",
-      "size": "",
-      "building_area": "87 m²",
-      "land_area": "160 m²",
-      "image": "https://s1.rea.global/img/400x320-fit/realtor_global/aw/1cc980e1f1511042a633837d7f9a4a23.jpg",
-      "description": "House",
-      "source": "Realtor International Aruba",
-      "mls": "",
-      "status": "available",
-      "detected_at": "2026-12-09T18:51:46.624533+00:00",
-      "source_type": "aggregator",
-      "history_key": "db4a1b31ebdebc78b1d384c59fc147227855b87a",
-      "last_seen_at": "2026-12-09T18:51:46.624536+00:00",
-      "queued_at": "2026-12-09T18:52:32.071800+00:00"
-    }
-  ],
+  "pending_new": [],
   "pending_reductions": [],
   "pending_major_changes": [],
   "daily_activity": {
-    "new": [
-      {
-        "name": "Two-Story duplex home with 2 Apartments in Paradera",
-        "url": "https://arubalistings.com/sale/paradera/house-3859-two-story-duplex-home-with-2-apartments-in-paradera",
-        "price": 238764.0,
-        "location": "Paradera",
-        "type": "House",
-        "beds": "5",
-        "baths": "3",
-        "size": "172 m²",
-        "building_area": "",
-        "land_area": "",
-        "image": "https://arubalistings.com/storage/app/uploads/public/6b1/081/eff/6b1081eff1ae0119486705.webp",
-        "description": "FOR SALE | Seroe Patrishi 315, Paradera, ArubaDUPLEX Two-Story Family Home with Two Additional Apartments – Excellent Investment Opportunity! Located in the",
-        "source": "Aruba Listings",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-09T05:04:04.560433+00:00",
-        "broker": "RE/MAX Aruba",
-        "source_type": "aggregator",
-        "history_key": "03ae8fc453a080efc986526ea29d809c3042c798",
-        "last_seen_at": "2026-12-09T05:04:04.560440+00:00"
-      },
-      {
-        "name": "Charming 4-bedroom home in Savaneta - Freehold Land",
-        "url": "https://arubalistings.com/sale/savaneta/house-979-charming-4-bedroom-home-in-savaneta-freehold-land",
-        "price": 365168.0,
-        "location": "Savaneta",
-        "type": "House",
-        "beds": "4",
-        "baths": "2",
-        "size": "190 m²",
-        "building_area": "",
-        "land_area": "",
-        "image": "https://arubalistings.com/storage/app/uploads/public/6aa/17a/264/6aa17a264bf42404509261.webp",
-        "description": "Fast fast are changingWelcome to your island dream in sunny Savaneta!The perfect blend of comfort, functionality, and opportunity! Whether you're looking for a spacious family",
-        "source": "Aruba Listings",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-09T18:51:46.539667+00:00",
-        "broker": "RE/MAX Aruba",
-        "source_type": "aggregator",
-        "history_key": "f4017db8fcb7bd06c8c8179837693cbb78407d7b",
-        "last_seen_at": "2026-12-09T18:51:46.539672+00:00"
-      },
-      {
-        "name": "Flemmingstraat 6, Oranjestad, Aruba, Oranjestad, Oranjestad",
-        "url": "https://www.realtor.com/international/aw/flemmingstraat-6-oranjestad-aruba-oranjestad-oranjestad-310121711261/",
-        "price": 390000.0,
-        "location": "Flemmingstraat 6, Oranjestad, Aruba, Oranjestad, Oranjestad",
-        "type": "House",
-        "beds": "2",
-        "baths": "1",
-        "size": "",
-        "building_area": "105 m²",
-        "land_area": "440 m²",
-        "image": "https://s1.rea.global/img/400x320-fit/realtor_global/aw/d44fb512838e30dcd62c6de15f64b330.jpg",
-        "description": "House",
-        "source": "Realtor International Aruba",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-09T18:51:46.582007+00:00",
-        "source_type": "aggregator",
-        "history_key": "4992d81b6269122ed9195261faf125885795fbae",
-        "last_seen_at": "2026-12-09T18:51:46.582011+00:00"
-      },
-      {
-        "name": "Totolicastraat 1a, Noord, Aruba, Noord, Noord",
-        "url": "https://www.realtor.com/international/aw/totolicastraat-1a-noord-aruba-noord-noord-310121710238/",
-        "price": 459000.0,
-        "location": "Totolicastraat 1a, Noord, Aruba, Noord, Noord",
-        "type": "House",
-        "beds": "2",
-        "baths": "2",
-        "size": "",
-        "building_area": "87 m²",
-        "land_area": "160 m²",
-        "image": "https://s1.rea.global/img/400x320-fit/realtor_global/aw/1cc980e1f1511042a633837d7f9a4a23.jpg",
-        "description": "House",
-        "source": "Realtor International Aruba",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-09T18:51:46.624533+00:00",
-        "source_type": "aggregator",
-        "history_key": "db4a1b31ebdebc78b1d384c59fc147227855b87a",
-        "last_seen_at": "2026-12-09T18:51:46.624536+00:00"
-      }
-    ],
+    "new": [],
     "reductions": [],
     "major_changes": []
   },
-  "last_digest_date": "2026-12-08",
+  "last_digest_date": "2026-12-09",
   "source_health": {
     "Aruba Brokers": {
       "status": "ok",
@@ -23404,40 +23249,7 @@
       "last_success_at": "2026-11-25T22:47:48.000372+00:00"
     }
   },
-  "outbox": [
-    {
-      "kind": "new",
-      "subject": "Aruba Property Alert — 3 new",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Alert</h1><h2>NEW PROPERTIES</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Charming 4-bedroom home in Savaneta - Freehold Land</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$365,168</div><div><strong>Location:</strong> Savaneta</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div><strong>Source area (scope unspecified):</strong> 190 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 4 beds · 2 baths</div><p style='margin:12px 0'>Fast fast are changingWelcome to your island dream in sunny Savaneta!The perfect blend of comfort, functionality, and opportunity! Whether you&#x27;re looking for a spacious family</p><div><strong>Broker/source:</strong> RE/MAX Aruba (Aruba Listings)</div><div><strong>First detected:</strong> 2026-12-09</div><div style='margin:15px 0'><img src='https://arubalistings.com/storage/app/uploads/public/6aa/17a/264/6aa17a264bf42404509261.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://arubalistings.com/sale/savaneta/house-979-charming-4-bedroom-home-in-savaneta-freehold-land' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Flemmingstraat 6, Oranjestad, Aruba, Oranjestad, Oranjestad</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$390,000</div><div><strong>Location:</strong> Flemmingstraat 6, Oranjestad, Aruba, Oranjestad, Oranjestad</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 105 m²</div><div><strong>Land area:</strong> 440 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 2 beds · 1 baths</div><p style='margin:12px 0'>House</p><div><strong>Broker/source:</strong> Realtor International Aruba (Realtor International Aruba)</div><div><strong>First detected:</strong> 2026-12-09</div><div style='margin:15px 0'><img src='https://s1.rea.global/img/400x320-fit/realtor_global/aw/d44fb512838e30dcd62c6de15f64b330.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://www.realtor.com/international/aw/flemmingstraat-6-oranjestad-aruba-oranjestad-oranjestad-310121711261/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Totolicastraat 1a, Noord, Aruba, Noord, Noord</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$459,000</div><div><strong>Location:</strong> Totolicastraat 1a, Noord, Aruba, Noord, Noord</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 87 m²</div><div><strong>Land area:</strong> 160 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 2 beds · 2 baths</div><p style='margin:12px 0'>House</p><div><strong>Broker/source:</strong> Realtor International Aruba (Realtor International Aruba)</div><div><strong>First detected:</strong> 2026-12-09</div><div style='margin:15px 0'><img src='https://s1.rea.global/img/400x320-fit/realtor_global/aw/1cc980e1f1511042a633837d7f9a4a23.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://www.realtor.com/international/aw/totolicastraat-1a-noord-aruba-noord-noord-310121710238/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "pending_new": [
-          "51b65dc21b7fcacbcaa7e8b926372ddaf2ce3426603ccc3184f4944502fe1445",
-          "d4604873f877449d5590a4739ca40dc1e621aa88bc317160367794d4aca151d2",
-          "c15f36748b6eaa61535b152fd729f1760629fe95089a3172517b0b2fba63e005"
-        ]
-      },
-      "created_at": "2026-12-09T18:52:32.072190+00:00"
-    },
-    {
-      "kind": "digest",
-      "subject": "Aruba Property Daily Digest — Dec 09 — 4 new, 0 reductions",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Daily Digest</h1><p style='font-size:16px'><strong>4 new properties</strong><br><strong>0 price reductions</strong><br><strong>0 major changes</strong><br>352 qualifying properties currently detected across available sources.</p><h2>NEW SINCE LAST DIGEST</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Two-Story duplex home with 2 Apartments in Paradera</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$238,764</div><div><strong>Location:</strong> Paradera</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div><strong>Source area (scope unspecified):</strong> 172 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 5 beds · 3 baths</div><p style='margin:12px 0'>FOR SALE | Seroe Patrishi 315, Paradera, ArubaDUPLEX Two-Story Family Home with Two Additional Apartments – Excellent Investment Opportunity! Located in the</p><div><strong>Broker/source:</strong> RE/MAX Aruba (Aruba Listings)</div><div><strong>First detected:</strong> 2026-12-09</div><div style='margin:15px 0'><img src='https://arubalistings.com/storage/app/uploads/public/6b1/081/eff/6b1081eff1ae0119486705.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://arubalistings.com/sale/paradera/house-3859-two-story-duplex-home-with-2-apartments-in-paradera' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Charming 4-bedroom home in Savaneta - Freehold Land</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$365,168</div><div><strong>Location:</strong> Savaneta</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div><strong>Source area (scope unspecified):</strong> 190 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 4 beds · 2 baths</div><p style='margin:12px 0'>Fast fast are changingWelcome to your island dream in sunny Savaneta!The perfect blend of comfort, functionality, and opportunity! Whether you&#x27;re looking for a spacious family</p><div><strong>Broker/source:</strong> RE/MAX Aruba (Aruba Listings)</div><div><strong>First detected:</strong> 2026-12-09</div><div style='margin:15px 0'><img src='https://arubalistings.com/storage/app/uploads/public/6aa/17a/264/6aa17a264bf42404509261.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://arubalistings.com/sale/savaneta/house-979-charming-4-bedroom-home-in-savaneta-freehold-land' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Flemmingstraat 6, Oranjestad, Aruba, Oranjestad, Oranjestad</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$390,000</div><div><strong>Location:</strong> Flemmingstraat 6, Oranjestad, Aruba, Oranjestad, Oranjestad</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 105 m²</div><div><strong>Land area:</strong> 440 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 2 beds · 1 baths</div><p style='margin:12px 0'>House</p><div><strong>Broker/source:</strong> Realtor International Aruba (Realtor International Aruba)</div><div><strong>First detected:</strong> 2026-12-09</div><div style='margin:15px 0'><img src='https://s1.rea.global/img/400x320-fit/realtor_global/aw/d44fb512838e30dcd62c6de15f64b330.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://www.realtor.com/international/aw/flemmingstraat-6-oranjestad-aruba-oranjestad-oranjestad-310121711261/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Totolicastraat 1a, Noord, Aruba, Noord, Noord</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$459,000</div><div><strong>Location:</strong> Totolicastraat 1a, Noord, Aruba, Noord, Noord</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 87 m²</div><div><strong>Land area:</strong> 160 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 2 beds · 2 baths</div><p style='margin:12px 0'>House</p><div><strong>Broker/source:</strong> Realtor International Aruba (Realtor International Aruba)</div><div><strong>First detected:</strong> 2026-12-09</div><div style='margin:15px 0'><img src='https://s1.rea.global/img/400x320-fit/realtor_global/aw/1cc980e1f1511042a633837d7f9a4a23.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://www.realtor.com/international/aw/totolicastraat-1a-noord-aruba-noord-noord-310121710238/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding:14px;background:#f5f5f5;border-radius:6px;font-size:13px'><strong>Source coverage:</strong> 17 sources checked successfully; 27 sources could not be checked during the latest run.</div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "date": "2026-12-09",
-        "activity": {
-          "new": [
-            "d4a692c0ddf6b2546c26bb9504d5b91e7f30b2444ba34208ca086f7e3c9aa472",
-            "7437b3a92e066983346d4b923d1c79581ce213f8c4d0dd1bb90d49f8e59624c2",
-            "8d13477b02536b9003be218121d34727d934500811527cb3147fdb758b6dc197",
-            "d10de637f208aa802facf9d54ac63b40b2913b5cd60a7d50d4718278de2f5420"
-          ],
-          "reductions": [],
-          "major_changes": []
-        }
-      },
-      "created_at": "2026-12-09T18:52:32.072680+00:00"
-    }
-  ],
+  "outbox": [],
   "legacy_queues": {
     "pending_new": [],
     "pending_reductions": [],
@@ -24965,5 +24777,5 @@
       "source": "ID Realty Group"
     }
   ],
-  "last_digest_at": "2026-12-08T20:40:18.473262+00:00"
+  "last_digest_at": "2026-12-09T18:52:34.915620+00:00"
 }
