@@ -17386,62 +17386,15 @@
       "last_seen_at": "2026-12-13T13:40:33.817234+00:00"
     }
   },
-  "pending_new": [
-    {
-      "name": "Sabana Liber 227",
-      "url": "https://arubalistings.com/sale/noord/house-3905-sabana-liber-227",
-      "price": 695000.0,
-      "location": "Noord",
-      "type": "House",
-      "beds": "3",
-      "baths": "3",
-      "size": "",
-      "building_area": "",
-      "land_area": "",
-      "image": "https://arubalistings.com/storage/app/uploads/public/6b1/e48/f0a/6b1e48f0a71a3102735287.webp",
-      "description": "Beautiful 3-bedroom villa with pool in Sabana Liber for sale!. Located in the desirable residential neighborhood of Sabana Liber, Noord, this beautiful home offers a peaceful",
-      "source": "Aruba Listings",
-      "mls": "",
-      "status": "available",
-      "detected_at": "2026-12-13T13:40:33.817217+00:00",
-      "broker": "Century 21",
-      "source_type": "aggregator",
-      "history_key": "04c8119f561b9458d673e72c6e66674fef6e51cd",
-      "last_seen_at": "2026-12-13T13:40:33.817234+00:00",
-      "queued_at": "2026-12-13T13:41:45.367788+00:00"
-    }
-  ],
+  "pending_new": [],
   "pending_reductions": [],
   "pending_major_changes": [],
   "daily_activity": {
-    "new": [
-      {
-        "name": "Sabana Liber 227",
-        "url": "https://arubalistings.com/sale/noord/house-3905-sabana-liber-227",
-        "price": 695000.0,
-        "location": "Noord",
-        "type": "House",
-        "beds": "3",
-        "baths": "3",
-        "size": "",
-        "building_area": "",
-        "land_area": "",
-        "image": "https://arubalistings.com/storage/app/uploads/public/6b1/e48/f0a/6b1e48f0a71a3102735287.webp",
-        "description": "Beautiful 3-bedroom villa with pool in Sabana Liber for sale!. Located in the desirable residential neighborhood of Sabana Liber, Noord, this beautiful home offers a peaceful",
-        "source": "Aruba Listings",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-13T13:40:33.817217+00:00",
-        "broker": "Century 21",
-        "source_type": "aggregator",
-        "history_key": "04c8119f561b9458d673e72c6e66674fef6e51cd",
-        "last_seen_at": "2026-12-13T13:40:33.817234+00:00"
-      }
-    ],
+    "new": [],
     "reductions": [],
     "major_changes": []
   },
-  "last_digest_date": "2026-12-12",
+  "last_digest_date": "2026-12-13",
   "source_health": {
     "Aruba Brokers": {
       "status": "ok",
@@ -23557,35 +23510,7 @@
       "last_success_at": "2026-11-25T22:47:48.000372+00:00"
     }
   },
-  "outbox": [
-    {
-      "kind": "new",
-      "subject": "Aruba Property Alert — 1 new",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Alert</h1><h2>NEW PROPERTIES</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Sabana Liber 227</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$695,000</div><div><strong>Location:</strong> Noord</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 3 baths</div><p style='margin:12px 0'>Beautiful 3-bedroom villa with pool in Sabana Liber for sale!. Located in the desirable residential neighborhood of Sabana Liber, Noord, this beautiful home offers a peaceful</p><div><strong>Broker/source:</strong> Century 21 (Aruba Listings)</div><div><strong>First detected:</strong> 2026-12-13</div><div style='margin:15px 0'><img src='https://arubalistings.com/storage/app/uploads/public/6b1/e48/f0a/6b1e48f0a71a3102735287.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://arubalistings.com/sale/noord/house-3905-sabana-liber-227' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "pending_new": [
-          "311ea053b17d8d89e5e6a250fb4c114cec2b8b253ddce46cf021bde0545f55b6"
-        ]
-      },
-      "created_at": "2026-12-13T13:41:45.368236+00:00"
-    },
-    {
-      "kind": "digest",
-      "subject": "Aruba Property Daily Digest — Dec 13 — 1 new, 0 reductions",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Daily Digest</h1><p style='font-size:16px'><strong>1 new properties</strong><br><strong>0 price reductions</strong><br><strong>0 major changes</strong><br>352 qualifying properties currently detected across available sources.</p><h2>NEW SINCE LAST DIGEST</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Sabana Liber 227</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$695,000</div><div><strong>Location:</strong> Noord</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 3 baths</div><p style='margin:12px 0'>Beautiful 3-bedroom villa with pool in Sabana Liber for sale!. Located in the desirable residential neighborhood of Sabana Liber, Noord, this beautiful home offers a peaceful</p><div><strong>Broker/source:</strong> Century 21 (Aruba Listings)</div><div><strong>First detected:</strong> 2026-12-13</div><div style='margin:15px 0'><img src='https://arubalistings.com/storage/app/uploads/public/6b1/e48/f0a/6b1e48f0a71a3102735287.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://arubalistings.com/sale/noord/house-3905-sabana-liber-227' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding:14px;background:#f5f5f5;border-radius:6px;font-size:13px'><strong>Source coverage:</strong> 17 sources checked successfully; 27 sources could not be checked during the latest run.</div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "date": "2026-12-13",
-        "activity": {
-          "new": [
-            "873016dd28fd77cfecc13775076e29dcca4430b44221d6eb63e1d138afcbeb90"
-          ],
-          "reductions": [],
-          "major_changes": []
-        }
-      },
-      "created_at": "2026-12-13T13:41:45.368734+00:00"
-    }
-  ],
+  "outbox": [],
   "legacy_queues": {
     "pending_new": [],
     "pending_reductions": [],
@@ -25113,5 +25038,5 @@
       "source": "ID Realty Group"
     }
   ],
-  "last_digest_at": "2026-12-13T00:24:25.144131+00:00"
+  "last_digest_at": "2026-12-13T13:41:47.722620+00:00"
 }
