@@ -17515,108 +17515,15 @@
       "last_seen_at": "2026-12-14T21:35:07.753202+00:00"
     }
   },
-  "pending_new": [
-    {
-      "name": "Alto Vista,",
-      "url": "https://www.realtor.com/international/aw/alto-vista-310121834520/",
-      "price": 700000.0,
-      "location": "Alto Vista, ",
-      "type": "House",
-      "beds": "4",
-      "baths": "3",
-      "size": "",
-      "building_area": "324 m²",
-      "land_area": "",
-      "image": "https://s1.rea.global/img/400x320-fit/realtor_global/aw/a544b8667ca7c1cf8bc4b74e752ed9db.jpg",
-      "description": "House",
-      "source": "Realtor International Aruba",
-      "mls": "",
-      "status": "available",
-      "detected_at": "2026-12-14T21:35:07.753191+00:00",
-      "source_type": "aggregator",
-      "history_key": "761fb8f611092a258f2976f06feda6b886e35c8d",
-      "last_seen_at": "2026-12-14T21:35:07.753202+00:00",
-      "queued_at": "2026-12-14T21:36:11.275655+00:00"
-    }
-  ],
+  "pending_new": [],
   "pending_reductions": [],
   "pending_major_changes": [],
   "daily_activity": {
-    "new": [
-      {
-        "name": "No 3, San Nicolas, Aruba, San Nicolas, San Nicolas",
-        "url": "https://www.realtor.com/international/aw/no-3-san-nicolas-aruba-san-nicolas-san-nicolas-310121801918/",
-        "price": 269000.0,
-        "location": "No 3, San Nicolas, Aruba, San Nicolas, San Nicolas",
-        "type": "House",
-        "beds": "3",
-        "baths": "2",
-        "size": "",
-        "building_area": "192 m²",
-        "land_area": "727 m²",
-        "image": "https://s1.rea.global/img/400x320-fit/realtor_global/aw/917887aacb625bf02907a2b026f9743c.jpg",
-        "description": "House",
-        "source": "Realtor International Aruba",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-14T02:43:39.904511+00:00",
-        "source_type": "aggregator",
-        "history_key": "6fdcee095a1900388f1a18a1efba50368e6bfc98",
-        "last_seen_at": "2026-12-14T02:43:39.904531+00:00"
-      },
-      {
-        "name": "Sabana Liber 30 R, Noord, Aruba, Alto Vista, Alto Vista",
-        "url": "https://www.realtor.com/international/aw/sabana-liber-30-r-noord-aruba-alto-vista-alto-vista-310121801391/",
-        "price": 688000.0,
-        "location": "Sabana Liber 30 R, Noord, Aruba, Alto Vista, Alto Vista",
-        "type": "House",
-        "beds": "3",
-        "baths": "2",
-        "size": "",
-        "building_area": "142 m²",
-        "land_area": "179 m²",
-        "image": "https://s1.rea.global/img/400x320-fit/realtor_global/aw/21b7c53c41d30a58a752fdb9a7b1b21e.jpg",
-        "description": "House",
-        "source": "Realtor International Aruba",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-14T02:43:39.967576+00:00",
-        "source_type": "aggregator",
-        "aliases": [
-          "https://www.realtor.com/international/aw/sabana-liber-30-r-noord-aruba-alto-vista-alto-vista-310121799434",
-          "https://www.realtor.com/international/aw/sabana-liber-30-r-noord-aruba-alto-vista-alto-vista-310121799557",
-          "https://www.realtor.com/international/aw/sabana-liber-30-r-noord-aruba-alto-vista-alto-vista-310121800080",
-          "https://www.realtor.com/international/aw/sabana-liber-30-r-noord-aruba-alto-vista-alto-vista-310121801391"
-        ],
-        "history_key": "2010bd854e724e47db203a2b7715edde9a435988",
-        "last_seen_at": "2026-12-14T02:43:39.967592+00:00"
-      },
-      {
-        "name": "Alto Vista,",
-        "url": "https://www.realtor.com/international/aw/alto-vista-310121834520/",
-        "price": 700000.0,
-        "location": "Alto Vista, ",
-        "type": "House",
-        "beds": "4",
-        "baths": "3",
-        "size": "",
-        "building_area": "324 m²",
-        "land_area": "",
-        "image": "https://s1.rea.global/img/400x320-fit/realtor_global/aw/a544b8667ca7c1cf8bc4b74e752ed9db.jpg",
-        "description": "House",
-        "source": "Realtor International Aruba",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-14T21:35:07.753191+00:00",
-        "source_type": "aggregator",
-        "history_key": "761fb8f611092a258f2976f06feda6b886e35c8d",
-        "last_seen_at": "2026-12-14T21:35:07.753202+00:00"
-      }
-    ],
+    "new": [],
     "reductions": [],
     "major_changes": []
   },
-  "last_digest_date": "2026-12-13",
+  "last_digest_date": "2026-12-14",
   "source_health": {
     "Aruba Brokers": {
       "status": "ok",
@@ -23747,37 +23654,7 @@
       "last_success_at": "2026-11-25T22:47:48.000372+00:00"
     }
   },
-  "outbox": [
-    {
-      "kind": "new",
-      "subject": "Aruba Property Alert — 1 new",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Alert</h1><h2>NEW PROPERTIES</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Alto Vista,</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$700,000</div><div><strong>Location:</strong> Alto Vista, </div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 324 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 4 beds · 3 baths</div><p style='margin:12px 0'>House</p><div><strong>Broker/source:</strong> Realtor International Aruba (Realtor International Aruba)</div><div><strong>First detected:</strong> 2026-12-14</div><div style='margin:15px 0'><img src='https://s1.rea.global/img/400x320-fit/realtor_global/aw/a544b8667ca7c1cf8bc4b74e752ed9db.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://www.realtor.com/international/aw/alto-vista-310121834520/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "pending_new": [
-          "fc351065666798e7888a876cc59ca74c5d8fd78dad7a01c0cf7eb0a2356c0988"
-        ]
-      },
-      "created_at": "2026-12-14T21:36:11.276162+00:00"
-    },
-    {
-      "kind": "digest",
-      "subject": "Aruba Property Daily Digest — Dec 14 — 3 new, 0 reductions",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Daily Digest</h1><p style='font-size:16px'><strong>3 new properties</strong><br><strong>0 price reductions</strong><br><strong>0 major changes</strong><br>358 qualifying properties currently detected across available sources.</p><h2>NEW SINCE LAST DIGEST</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>No 3, San Nicolas, Aruba, San Nicolas, San Nicolas</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$269,000</div><div><strong>Location:</strong> No 3, San Nicolas, Aruba, San Nicolas, San Nicolas</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 192 m²</div><div><strong>Land area:</strong> 727 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 2 baths</div><p style='margin:12px 0'>House</p><div><strong>Broker/source:</strong> Realtor International Aruba (Realtor International Aruba)</div><div><strong>First detected:</strong> 2026-12-14</div><div style='margin:15px 0'><img src='https://s1.rea.global/img/400x320-fit/realtor_global/aw/917887aacb625bf02907a2b026f9743c.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://www.realtor.com/international/aw/no-3-san-nicolas-aruba-san-nicolas-san-nicolas-310121801918/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Sabana Liber 30 R, Noord, Aruba, Alto Vista, Alto Vista</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$688,000</div><div><strong>Location:</strong> Sabana Liber 30 R, Noord, Aruba, Alto Vista, Alto Vista</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 142 m²</div><div><strong>Land area:</strong> 179 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 2 baths</div><p style='margin:12px 0'>House</p><div><strong>Broker/source:</strong> Realtor International Aruba (Realtor International Aruba)</div><div><strong>First detected:</strong> 2026-12-14</div><div style='margin:15px 0'><img src='https://s1.rea.global/img/400x320-fit/realtor_global/aw/21b7c53c41d30a58a752fdb9a7b1b21e.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://www.realtor.com/international/aw/sabana-liber-30-r-noord-aruba-alto-vista-alto-vista-310121801391/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Alto Vista,</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$700,000</div><div><strong>Location:</strong> Alto Vista, </div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 324 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 4 beds · 3 baths</div><p style='margin:12px 0'>House</p><div><strong>Broker/source:</strong> Realtor International Aruba (Realtor International Aruba)</div><div><strong>First detected:</strong> 2026-12-14</div><div style='margin:15px 0'><img src='https://s1.rea.global/img/400x320-fit/realtor_global/aw/a544b8667ca7c1cf8bc4b74e752ed9db.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://www.realtor.com/international/aw/alto-vista-310121834520/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding:14px;background:#f5f5f5;border-radius:6px;font-size:13px'><strong>Source coverage:</strong> 18 sources checked successfully; 26 sources could not be checked during the latest run.</div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "date": "2026-12-14",
-        "activity": {
-          "new": [
-            "4e14c6d5fc079a0eccbec02b1d8db972ca242b183e5cf484ac827b628c7ef336",
-            "3a6773ded82dfaee28f3179e7a4b537bd5bc8181f93da32e4eb0b7ebb1bed59f",
-            "0ba673530fe289bbad159df86ad5e74b433d80ec88f9ced793ae8c2ed71430ce"
-          ],
-          "reductions": [],
-          "major_changes": []
-        }
-      },
-      "created_at": "2026-12-14T21:36:11.276814+00:00"
-    }
-  ],
+  "outbox": [],
   "legacy_queues": {
     "pending_new": [],
     "pending_reductions": [],
@@ -25316,5 +25193,5 @@
       "source": "RES Aruba Realty"
     }
   ],
-  "last_digest_at": "2026-12-13T13:41:47.722620+00:00"
+  "last_digest_at": "2026-12-14T21:36:13.891962+00:00"
 }
