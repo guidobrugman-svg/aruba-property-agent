@@ -17438,58 +17438,7 @@
       "last_seen_at": "2026-12-14T02:43:39.967592+00:00"
     }
   },
-  "pending_new": [
-    {
-      "name": "No 3, San Nicolas, Aruba, San Nicolas, San Nicolas",
-      "url": "https://www.realtor.com/international/aw/no-3-san-nicolas-aruba-san-nicolas-san-nicolas-310121801918/",
-      "price": 269000.0,
-      "location": "No 3, San Nicolas, Aruba, San Nicolas, San Nicolas",
-      "type": "House",
-      "beds": "3",
-      "baths": "2",
-      "size": "",
-      "building_area": "192 m²",
-      "land_area": "727 m²",
-      "image": "https://s1.rea.global/img/400x320-fit/realtor_global/aw/917887aacb625bf02907a2b026f9743c.jpg",
-      "description": "House",
-      "source": "Realtor International Aruba",
-      "mls": "",
-      "status": "available",
-      "detected_at": "2026-12-14T02:43:39.904511+00:00",
-      "source_type": "aggregator",
-      "history_key": "6fdcee095a1900388f1a18a1efba50368e6bfc98",
-      "last_seen_at": "2026-12-14T02:43:39.904531+00:00",
-      "queued_at": "2026-12-14T02:44:42.169080+00:00"
-    },
-    {
-      "name": "Sabana Liber 30 R, Noord, Aruba, Alto Vista, Alto Vista",
-      "url": "https://www.realtor.com/international/aw/sabana-liber-30-r-noord-aruba-alto-vista-alto-vista-310121801391/",
-      "price": 688000.0,
-      "location": "Sabana Liber 30 R, Noord, Aruba, Alto Vista, Alto Vista",
-      "type": "House",
-      "beds": "3",
-      "baths": "2",
-      "size": "",
-      "building_area": "142 m²",
-      "land_area": "179 m²",
-      "image": "https://s1.rea.global/img/400x320-fit/realtor_global/aw/21b7c53c41d30a58a752fdb9a7b1b21e.jpg",
-      "description": "House",
-      "source": "Realtor International Aruba",
-      "mls": "",
-      "status": "available",
-      "detected_at": "2026-12-14T02:43:39.967576+00:00",
-      "source_type": "aggregator",
-      "aliases": [
-        "https://www.realtor.com/international/aw/sabana-liber-30-r-noord-aruba-alto-vista-alto-vista-310121799434",
-        "https://www.realtor.com/international/aw/sabana-liber-30-r-noord-aruba-alto-vista-alto-vista-310121799557",
-        "https://www.realtor.com/international/aw/sabana-liber-30-r-noord-aruba-alto-vista-alto-vista-310121800080",
-        "https://www.realtor.com/international/aw/sabana-liber-30-r-noord-aruba-alto-vista-alto-vista-310121801391"
-      ],
-      "history_key": "2010bd854e724e47db203a2b7715edde9a435988",
-      "last_seen_at": "2026-12-14T02:43:39.967592+00:00",
-      "queued_at": "2026-12-14T02:44:42.169084+00:00"
-    }
-  ],
+  "pending_new": [],
   "pending_reductions": [],
   "pending_major_changes": [],
   "daily_activity": {
@@ -23668,20 +23617,7 @@
       "last_success_at": "2026-11-25T22:47:48.000372+00:00"
     }
   },
-  "outbox": [
-    {
-      "kind": "new",
-      "subject": "Aruba Property Alert — 2 new",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Alert</h1><h2>NEW PROPERTIES</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>No 3, San Nicolas, Aruba, San Nicolas, San Nicolas</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$269,000</div><div><strong>Location:</strong> No 3, San Nicolas, Aruba, San Nicolas, San Nicolas</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 192 m²</div><div><strong>Land area:</strong> 727 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 2 baths</div><p style='margin:12px 0'>House</p><div><strong>Broker/source:</strong> Realtor International Aruba (Realtor International Aruba)</div><div><strong>First detected:</strong> 2026-12-14</div><div style='margin:15px 0'><img src='https://s1.rea.global/img/400x320-fit/realtor_global/aw/917887aacb625bf02907a2b026f9743c.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://www.realtor.com/international/aw/no-3-san-nicolas-aruba-san-nicolas-san-nicolas-310121801918/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Sabana Liber 30 R, Noord, Aruba, Alto Vista, Alto Vista</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$688,000</div><div><strong>Location:</strong> Sabana Liber 30 R, Noord, Aruba, Alto Vista, Alto Vista</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 142 m²</div><div><strong>Land area:</strong> 179 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 2 baths</div><p style='margin:12px 0'>House</p><div><strong>Broker/source:</strong> Realtor International Aruba (Realtor International Aruba)</div><div><strong>First detected:</strong> 2026-12-14</div><div style='margin:15px 0'><img src='https://s1.rea.global/img/400x320-fit/realtor_global/aw/21b7c53c41d30a58a752fdb9a7b1b21e.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://www.realtor.com/international/aw/sabana-liber-30-r-noord-aruba-alto-vista-alto-vista-310121801391/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "pending_new": [
-          "8aefe480f3975e763e56f148fbfbfb81173bb310ff56aa8622806105696fc185",
-          "78f77b49e7c2c5b456253f95a1633908ba6fb152107af868526c1967827325b6"
-        ]
-      },
-      "created_at": "2026-12-14T02:44:42.169528+00:00"
-    }
-  ],
+  "outbox": [],
   "legacy_queues": {
     "pending_new": [],
     "pending_reductions": [],
