@@ -17550,31 +17550,7 @@
       "last_seen_at": "2026-12-15T09:00:03.467341+00:00"
     }
   },
-  "pending_new": [
-    {
-      "name": "Ponton 69E",
-      "url": "https://arubalistings.com/sale/ponton/house-3910-ponton-69e",
-      "price": 705000.0,
-      "location": "Ponton",
-      "type": "House",
-      "beds": "3",
-      "baths": "3",
-      "size": "223 m²",
-      "building_area": "",
-      "land_area": "",
-      "image": "https://arubalistings.com/storage/app/uploads/public/6b2/0ef/146/6b20ef14687c4272850714.webp",
-      "description": "Beautiful Modern Home with Private Apartment and Pool in Ponton This stunning modern-built home in Ponton offers the perfect combination of comfort, privacy, and versatility.",
-      "source": "Aruba Listings",
-      "mls": "",
-      "status": "available",
-      "detected_at": "2026-12-15T09:00:03.467327+00:00",
-      "broker": "Noba Real Estate",
-      "source_type": "aggregator",
-      "history_key": "5fb04e7f2d5251f824d8a4e3fb0d4034676f31b9",
-      "last_seen_at": "2026-12-15T09:00:03.467341+00:00",
-      "queued_at": "2026-12-15T09:01:29.549082+00:00"
-    }
-  ],
+  "pending_new": [],
   "pending_reductions": [
     {
       "property": {
@@ -23849,19 +23825,7 @@
       "last_success_at": "2026-11-25T22:47:48.000372+00:00"
     }
   },
-  "outbox": [
-    {
-      "kind": "new",
-      "subject": "Aruba Property Alert — 1 new",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Alert</h1><h2>NEW PROPERTIES</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Ponton 69E</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$705,000</div><div><strong>Location:</strong> Ponton</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div><strong>Source area (scope unspecified):</strong> 223 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 3 baths</div><p style='margin:12px 0'>Beautiful Modern Home with Private Apartment and Pool in Ponton This stunning modern-built home in Ponton offers the perfect combination of comfort, privacy, and versatility.</p><div><strong>Broker/source:</strong> Noba Real Estate (Aruba Listings)</div><div><strong>First detected:</strong> 2026-12-15</div><div style='margin:15px 0'><img src='https://arubalistings.com/storage/app/uploads/public/6b2/0ef/146/6b20ef14687c4272850714.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://arubalistings.com/sale/ponton/house-3910-ponton-69e' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "pending_new": [
-          "a4ab592aa45bee37d16340faa0c8cdc8ad97fbde28353c2a9dd2d7f2e6c40c4c"
-        ]
-      },
-      "created_at": "2026-12-15T09:01:29.549537+00:00"
-    }
-  ],
+  "outbox": [],
   "legacy_queues": {
     "pending_new": [],
     "pending_reductions": [],
