@@ -17638,45 +17638,7 @@
       "last_seen_at": "2026-12-16T20:28:51.109531+00:00"
     }
   },
-  "pending_new": [
-    {
-      "name": "Buena Vista 420 m2",
-      "url": "https://bhhsaruba.com/listings/buena-vusta-420-m2",
-      "price": 165000.0,
-      "location": "",
-      "type": "Land",
-      "beds": "",
-      "baths": "",
-      "size": "420 M2",
-      "building_area": "",
-      "land_area": "420 m²",
-      "image": "https://bhhsaruba.com/storage/app/uploads/public/671/6de/ba1/thumb_19105_627_470_0_0_crop.webp",
-      "description": "Land For Sale New listing Property type: Land Lot size: 420 M2 For Sale USD 165,000",
-      "source": "Berkshire Hathaway Aruba",
-      "mls": "",
-      "status": "available",
-      "detected_at": "2026-12-16T20:28:51.045944+00:00",
-      "source_type": "direct_broker",
-      "detail_checked_at": "2026-12-16T20:28:47.095014+00:00",
-      "development_evidence": [
-        {
-          "label": "Ownership",
-          "excerpt": "uena Vista 420 m2 - USD 165,000 Property Land for Sale at Buena Vista in Aruba Discover this great parcel property land (eigendomsgrond) for sale in the stunning area of Buena Vista in Aruba! This spacious parcel of",
-          "url": "https://bhhsaruba.com/listings/buena-vusta-420-m2"
-        },
-        {
-          "label": "Ownership",
-          "excerpt": "ista 420 m2 - USD 165,000 Property Land for Sale at Buena Vista in Aruba Discover this great parcel property land (eigendomsgrond) for sale in the stunning area of Buena Vista in Aruba! This spacious parcel of land, measuring 420 m², is perfectly situated close to Simon Antonio and",
-          "url": "https://bhhsaruba.com/listings/buena-vusta-420-m2"
-        }
-      ],
-      "residence_complex": false,
-      "detail_status": "ok",
-      "history_key": "708bca6a69c6bcabbe1b9c883646df4758c8a631",
-      "last_seen_at": "2026-12-16T20:28:51.045962+00:00",
-      "queued_at": "2026-12-16T20:30:01.401003+00:00"
-    }
-  ],
+  "pending_new": [],
   "pending_reductions": [],
   "pending_major_changes": [],
   "daily_activity": {
@@ -23851,19 +23813,7 @@
       "last_success_at": "2026-11-25T22:47:48.000372+00:00"
     }
   },
-  "outbox": [
-    {
-      "kind": "new",
-      "subject": "Aruba Property Alert — 1 new",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Alert</h1><h2>NEW PROPERTIES</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Buena Vista 420 m2</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$165,000</div><div><strong>Location:</strong> Not provided by source</div><div><strong>Property type:</strong> Land</div><div><strong>Building area:</strong> Not applicable — land-only listing</div><div><strong>Land area:</strong> 420 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> uena Vista 420 m2 - USD 165,000 Property Land for Sale at Buena Vista in Aruba Discover this great parcel property land (eigendomsgrond) for sale in the stunning area of Buena Vista in Aruba! This spacious parcel of · ista 420 m2 - USD 165,000 Property Land for Sale at Buena Vista in Aruba Discover this great parcel property land (eigendomsgrond) for sale in the stunning area of Buena Vista in Aruba! This spacious parcel of land, measuring 420 m², is perfectly situated close to Simon Antonio and</div><div><a href='https://bhhsaruba.com/listings/buena-vusta-420-m2'>Source evidence</a></div><div><a href='https://bhhsaruba.com/listings/buena-vusta-420-m2'>Source evidence</a></div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><p style='margin:12px 0'>Land For Sale New listing Property type: Land Lot size: 420 M2 For Sale USD 165,000</p><div><strong>Broker/source:</strong> Berkshire Hathaway Aruba (Berkshire Hathaway Aruba)</div><div><strong>First detected:</strong> 2026-12-16</div><div style='margin:15px 0'><img src='https://bhhsaruba.com/storage/app/uploads/public/671/6de/ba1/thumb_19105_627_470_0_0_crop.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://bhhsaruba.com/listings/buena-vusta-420-m2' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "pending_new": [
-          "d2e6a7ac13bd73ada878bf87966351df644069ff9ec056c1bfc6b076ae64b93f"
-        ]
-      },
-      "created_at": "2026-12-16T20:30:01.401454+00:00"
-    }
-  ],
+  "outbox": [],
   "legacy_queues": {
     "pending_new": [],
     "pending_reductions": [],
