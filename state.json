@@ -17780,123 +17780,11 @@
   "pending_reductions": [],
   "pending_major_changes": [],
   "daily_activity": {
-    "new": [
-      {
-        "name": "Sabana Liber 32 – Townhouse 1, Noord, Aruba",
-        "url": "https://jzrealtyaruba.com/for-sale/sabana-liber-32-townhouse-1-noord-aruba/",
-        "price": 658000.0,
-        "location": "Sabana Liber 32, Noord, Aruba",
-        "type": "Townhouse",
-        "beds": "3",
-        "baths": "2.5",
-        "size": "142 m²",
-        "building_area": "142 m²",
-        "land_area": "",
-        "image": "https://jzrealtyaruba.com/wp-content/uploads/2026/12/sabana-liber-32-front-elevation-584x438.webp",
-        "description": "For Sale For Sale Pre-Construction Sabana Liber 32 $658,000 Sabana Liber 32, Noord, Aruba Beds: 3 Baths: 2.5 142 m²",
-        "source": "JZ Realty Aruba",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-18T01:26:21.712555+00:00",
-        "source_type": "direct_broker",
-        "detail_checked_at": "2026-12-18T01:26:02.839200+00:00",
-        "detail_status": "unavailable",
-        "detail_error": "HTTPSConnectionPool(host='jzrealtyaruba.com', port=443): Read timed out. (read timeout=8)",
-        "history_key": "193794a07e8da98964216e5fe1b921b07e31c6be",
-        "last_seen_at": "2026-12-18T01:26:21.712569+00:00"
-      },
-      {
-        "name": "Sabana Liber 32 – Townhouse 2, Noord, Aruba",
-        "url": "https://jzrealtyaruba.com/for-sale/sabana-liber-32-townhouse-2-noord-aruba/",
-        "price": 598000.0,
-        "location": "Sabana Liber 32, Noord, Aruba",
-        "type": "Townhouse",
-        "beds": "3",
-        "baths": "2.5",
-        "size": "142 m²",
-        "building_area": "142 m²",
-        "land_area": "",
-        "image": "https://jzrealtyaruba.com/wp-content/uploads/2026/12/sabana-liber-32-living-and-dining-room-584x438.webp",
-        "description": "For Sale For Sale Pre-Construction Sabana Liber 32 $598,000 Sabana Liber 32, Noord, Aruba Beds: 3 Baths: 2.5 142 m²",
-        "source": "JZ Realty Aruba",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-18T01:26:21.772120+00:00",
-        "source_type": "direct_broker",
-        "detail_checked_at": "2026-12-18T01:26:02.840001+00:00",
-        "detail_status": "unavailable",
-        "detail_error": "HTTPSConnectionPool(host='jzrealtyaruba.com', port=443): Read timed out. (read timeout=8)",
-        "history_key": "48d2b1b3a75fe9ef9f81f2539b2b2b7f8372689a",
-        "last_seen_at": "2026-12-18T01:26:21.772134+00:00"
-      },
-      {
-        "name": "Sabana Liber 32 – Townhouse 3, Noord, Aruba",
-        "url": "https://jzrealtyaruba.com/for-sale/sabana-liber-32-townhouse-3-noord-aruba/",
-        "price": 598000.0,
-        "location": "Sabana Liber 32, Noord, Aruba",
-        "type": "Townhouse",
-        "beds": "3",
-        "baths": "2.5",
-        "size": "142 m²",
-        "building_area": "142 m²",
-        "land_area": "",
-        "image": "https://jzrealtyaruba.com/wp-content/uploads/2026/12/sabana-liber-32-fitted-kitchen-584x438.webp",
-        "description": "For Sale For Sale Pre-Construction Sabana Liber 32 $598,000 Sabana Liber 32, Noord, Aruba Beds: 3 Baths: 2.5 142 m²",
-        "source": "JZ Realty Aruba",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-18T01:26:21.831794+00:00",
-        "source_type": "direct_broker",
-        "history_key": "c9bea02673c5023355fa9de874a7204c658eccd7",
-        "last_seen_at": "2026-12-18T01:26:21.831807+00:00"
-      },
-      {
-        "name": "Sabana Liber 32 – Townhouse 4, Noord, Aruba",
-        "url": "https://jzrealtyaruba.com/for-sale/sabana-liber-32-townhouse-4-noord-aruba/",
-        "price": 688000.0,
-        "location": "Sabana Liber 32, Noord, Aruba",
-        "type": "Townhouse",
-        "beds": "3",
-        "baths": "2.5",
-        "size": "142 m²",
-        "building_area": "142 m²",
-        "land_area": "",
-        "image": "https://jzrealtyaruba.com/wp-content/uploads/2026/12/sabana-liber-32-private-pools-porches-584x438.webp",
-        "description": "For Sale For Sale Pre-Construction Sabana Liber 32 $688,000 Sabana Liber 32, Noord, Aruba Beds: 3 Baths: 2.5 142 m²",
-        "source": "JZ Realty Aruba",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-18T01:26:21.891747+00:00",
-        "source_type": "direct_broker",
-        "history_key": "0d31dfa6d50d03f65295463426f7b14600a7e089",
-        "last_seen_at": "2026-12-18T01:26:21.891761+00:00"
-      },
-      {
-        "name": "Sabana Liber 32 – Townhouses for Sale in Noord, Aruba",
-        "url": "https://jzrealtyaruba.com/for-sale/sabana-liber-32-townhouses-noord-aruba/",
-        "price": 598000.0,
-        "location": "Sabana Liber 32, Noord, Aruba",
-        "type": "Townhouse",
-        "beds": "3",
-        "baths": "2.5",
-        "size": "142 m²",
-        "building_area": "142 m²",
-        "land_area": "",
-        "image": "https://jzrealtyaruba.com/wp-content/uploads/2026/12/sabana-liber-32-townhouses-noord-aruba-584x438.webp",
-        "description": "For Sale For Sale Pre-Construction Sabana Liber 32 From $598,000 Sabana Liber 32, Noord, Aruba Beds: 3 Baths: 2.5 142 m²",
-        "source": "JZ Realty Aruba",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-18T01:26:21.954267+00:00",
-        "source_type": "direct_broker",
-        "history_key": "fa0b707a0bae2cf791b7692b2144f88a4fa639fb",
-        "last_seen_at": "2026-12-18T01:26:21.954280+00:00"
-      }
-    ],
+    "new": [],
     "reductions": [],
     "major_changes": []
   },
-  "last_digest_date": "2026-12-17",
+  "last_digest_date": "2026-12-18",
   "source_health": {
     "Aruba Brokers": {
       "status": "ok",
@@ -24003,28 +23891,7 @@
       "last_success_at": "2026-11-25T22:47:48.000372+00:00"
     }
   },
-  "outbox": [
-    {
-      "kind": "digest",
-      "subject": "Aruba Property Daily Digest — Dec 18 — 5 new, 0 reductions",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Daily Digest</h1><p style='font-size:16px'><strong>5 new properties</strong><br><strong>0 price reductions</strong><br><strong>0 major changes</strong><br>361 qualifying properties currently detected across available sources.</p><h2>NEW SINCE LAST DIGEST</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Sabana Liber 32 – Townhouse 1, Noord, Aruba</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$658,000</div><div><strong>Location:</strong> Sabana Liber 32, Noord, Aruba</div><div><strong>Property type:</strong> Townhouse</div><div><strong>Building / built-up area:</strong> 142 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 2.5 baths</div><p style='margin:12px 0'>For Sale For Sale Pre-Construction Sabana Liber 32 $658,000 Sabana Liber 32, Noord, Aruba Beds: 3 Baths: 2.5 142 m²</p><div><strong>Broker/source:</strong> JZ Realty Aruba (JZ Realty Aruba)</div><div><strong>First detected:</strong> 2026-12-18</div><div style='margin:15px 0'><img src='https://jzrealtyaruba.com/wp-content/uploads/2026/12/sabana-liber-32-front-elevation-584x438.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://jzrealtyaruba.com/for-sale/sabana-liber-32-townhouse-1-noord-aruba/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Sabana Liber 32 – Townhouse 2, Noord, Aruba</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$598,000</div><div><strong>Location:</strong> Sabana Liber 32, Noord, Aruba</div><div><strong>Property type:</strong> Townhouse</div><div><strong>Building / built-up area:</strong> 142 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 2.5 baths</div><p style='margin:12px 0'>For Sale For Sale Pre-Construction Sabana Liber 32 $598,000 Sabana Liber 32, Noord, Aruba Beds: 3 Baths: 2.5 142 m²</p><div><strong>Broker/source:</strong> JZ Realty Aruba (JZ Realty Aruba)</div><div><strong>First detected:</strong> 2026-12-18</div><div style='margin:15px 0'><img src='https://jzrealtyaruba.com/wp-content/uploads/2026/12/sabana-liber-32-living-and-dining-room-584x438.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://jzrealtyaruba.com/for-sale/sabana-liber-32-townhouse-2-noord-aruba/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Sabana Liber 32 – Townhouse 3, Noord, Aruba</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$598,000</div><div><strong>Location:</strong> Sabana Liber 32, Noord, Aruba</div><div><strong>Property type:</strong> Townhouse</div><div><strong>Building / built-up area:</strong> 142 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 2.5 baths</div><p style='margin:12px 0'>For Sale For Sale Pre-Construction Sabana Liber 32 $598,000 Sabana Liber 32, Noord, Aruba Beds: 3 Baths: 2.5 142 m²</p><div><strong>Broker/source:</strong> JZ Realty Aruba (JZ Realty Aruba)</div><div><strong>First detected:</strong> 2026-12-18</div><div style='margin:15px 0'><img src='https://jzrealtyaruba.com/wp-content/uploads/2026/12/sabana-liber-32-fitted-kitchen-584x438.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://jzrealtyaruba.com/for-sale/sabana-liber-32-townhouse-3-noord-aruba/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Sabana Liber 32 – Townhouse 4, Noord, Aruba</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$688,000</div><div><strong>Location:</strong> Sabana Liber 32, Noord, Aruba</div><div><strong>Property type:</strong> Townhouse</div><div><strong>Building / built-up area:</strong> 142 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 2.5 baths</div><p style='margin:12px 0'>For Sale For Sale Pre-Construction Sabana Liber 32 $688,000 Sabana Liber 32, Noord, Aruba Beds: 3 Baths: 2.5 142 m²</p><div><strong>Broker/source:</strong> JZ Realty Aruba (JZ Realty Aruba)</div><div><strong>First detected:</strong> 2026-12-18</div><div style='margin:15px 0'><img src='https://jzrealtyaruba.com/wp-content/uploads/2026/12/sabana-liber-32-private-pools-porches-584x438.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://jzrealtyaruba.com/for-sale/sabana-liber-32-townhouse-4-noord-aruba/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Sabana Liber 32 – Townhouses for Sale in Noord, Aruba</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$598,000</div><div><strong>Location:</strong> Sabana Liber 32, Noord, Aruba</div><div><strong>Property type:</strong> Townhouse</div><div><strong>Building / built-up area:</strong> 142 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 2.5 baths</div><p style='margin:12px 0'>For Sale For Sale Pre-Construction Sabana Liber 32 From $598,000 Sabana Liber 32, Noord, Aruba Beds: 3 Baths: 2.5 142 m²</p><div><strong>Broker/source:</strong> JZ Realty Aruba (JZ Realty Aruba)</div><div><strong>First detected:</strong> 2026-12-18</div><div style='margin:15px 0'><img src='https://jzrealtyaruba.com/wp-content/uploads/2026/12/sabana-liber-32-townhouses-noord-aruba-584x438.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://jzrealtyaruba.com/for-sale/sabana-liber-32-townhouses-noord-aruba/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding:14px;background:#f5f5f5;border-radius:6px;font-size:13px'><strong>Source coverage:</strong> 16 sources checked successfully; 28 sources could not be checked during the latest run.</div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "date": "2026-12-18",
-        "activity": {
-          "new": [
-            "c03f7d18282db517065f0871ee38f9959c04f3290dfb932fc9f6d52c2227f667",
-            "3bea14f441dc03f7b633aef97c2c74152d76fe0d281feeb79d073505a92f4bf8",
-            "d7d44c48291dc9766321154dd517be3d7d95fc6d65efb82ac0c3f183ba0e1029",
-            "da1b65451fc07497d37ed8c7d300619cf91a261fa3cfbb1953f751bf628e3ee4",
-            "77db123755d6360868063cbf4590f0fdc8820b4993f448e50459281ae3b90b10"
-          ],
-          "reductions": [],
-          "major_changes": []
-        }
-      },
-      "created_at": "2026-12-18T13:42:43.184629+00:00"
-    }
-  ],
+  "outbox": [],
   "legacy_queues": {
     "pending_new": [],
     "pending_reductions": [],
@@ -25568,5 +25435,5 @@
       "source": "ID Realty Group"
     }
   ],
-  "last_digest_at": "2026-12-17T12:55:50.541083+00:00"
+  "last_digest_at": "2026-12-18T13:42:45.991163+00:00"
 }
