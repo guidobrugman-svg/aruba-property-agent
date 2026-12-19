@@ -17781,46 +17781,9 @@
   "daily_activity": {
     "new": [],
     "reductions": [],
-    "major_changes": [
-      {
-        "property": {
-          "name": "Westraat 26,",
-          "url": "https://arubalistings.com/sale/oranjestad/house-3788-westraat-26",
-          "price": 252808.0,
-          "location": "Oranjestad",
-          "type": "House",
-          "beds": "3",
-          "baths": "1",
-          "size": "151 m²",
-          "building_area": "",
-          "land_area": "",
-          "image": "https://arubalistings.com/storage/app/uploads/public/6af/1d8/3de/6af1d83de159c489734528.webp",
-          "description": "Fixer upper Property for Sale – Weststraat 26, Oranjestad, Aruba3-Bedroom Family Home with Separate 1-Bedroom Apartment on 513 m² Property LandLocated in the established resid",
-          "source": "Aruba Listings",
-          "mls": "",
-          "status": "available",
-          "detected_at": "2026-11-09T20:53:08.598065+00:00",
-          "broker": "RE/MAX Aruba",
-          "source_type": "aggregator",
-          "history_key": "160b086cf7833f2362c5e7245181ad0b21525b34",
-          "aliases": [
-            "https://arubalistings.com/sale/oranjestad/house-3788-westraat-26"
-          ]
-        },
-        "changes": {
-          "Bedrooms": {
-            "old": "1",
-            "new": "3"
-          },
-          "Bathrooms": {
-            "old": "3",
-            "new": "1"
-          }
-        }
-      }
-    ]
+    "major_changes": []
   },
-  "last_digest_date": "2026-12-18",
+  "last_digest_date": "2026-12-19",
   "source_health": {
     "Aruba Brokers": {
       "status": "ok",
@@ -23927,24 +23890,7 @@
       "last_success_at": "2026-11-25T22:47:48.000372+00:00"
     }
   },
-  "outbox": [
-    {
-      "kind": "digest",
-      "subject": "Aruba Property Daily Digest — Dec 19 — 0 new, 0 reductions",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Daily Digest</h1><p style='font-size:16px'><strong>0 new properties</strong><br><strong>0 price reductions</strong><br><strong>1 major changes</strong><br>360 qualifying properties currently detected across available sources.</p><h2>MAJOR CHANGES SINCE LAST DIGEST</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;margin-bottom:8px'>MAJOR CHANGES</div><h2 style='margin:0 0 8px;font-size:22px'>Westraat 26,</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$252,808</div><div style='margin-bottom:16px'><strong>What changed:</strong><table style='width:100%;border-collapse:collapse;font-size:14px;margin-top:8px'><thead><tr><th scope='col' style='text-align:left;padding:6px'>Detail</th><th scope='col' style='text-align:left;padding:6px'>Previous</th><th scope='col' style='text-align:left;padding:6px'>Current</th></tr></thead><tbody><tr><th scope='row' style='text-align:left;padding:6px;border-bottom:1px solid #ddd'>Bedrooms</th><td style='padding:6px;border-bottom:1px solid #ddd'>1</td><td style='padding:6px;border-bottom:1px solid #ddd'>3</td></tr><tr><th scope='row' style='text-align:left;padding:6px;border-bottom:1px solid #ddd'>Bathrooms</th><td style='padding:6px;border-bottom:1px solid #ddd'>3</td><td style='padding:6px;border-bottom:1px solid #ddd'>1</td></tr></tbody></table></div><div><strong>Location:</strong> Oranjestad</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div><strong>Source area (scope unspecified):</strong> 151 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 1 baths</div><p style='margin:12px 0'>Fixer upper Property for Sale – Weststraat 26, Oranjestad, Aruba3-Bedroom Family Home with Separate 1-Bedroom Apartment on 513 m² Property LandLocated in the established resid</p><div><strong>Broker/source:</strong> RE/MAX Aruba (Aruba Listings)</div><div><strong>First detected:</strong> 2026-11-09</div><div style='margin:15px 0'><img src='https://arubalistings.com/storage/app/uploads/public/6af/1d8/3de/6af1d83de159c489734528.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://arubalistings.com/sale/oranjestad/house-3788-westraat-26' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding:14px;background:#f5f5f5;border-radius:6px;font-size:13px'><strong>Source coverage:</strong> 16 sources checked successfully; 28 sources could not be checked during the latest run.</div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "date": "2026-12-19",
-        "activity": {
-          "new": [],
-          "reductions": [],
-          "major_changes": [
-            "99bb6f2f7e0ebad03eb4b687c9d09592b80e6af039ae2cbb2afa2b6500f07e8f"
-          ]
-        }
-      },
-      "created_at": "2026-12-19T12:48:20.295908+00:00"
-    }
-  ],
+  "outbox": [],
   "legacy_queues": {
     "pending_new": [],
     "pending_reductions": [],
@@ -25488,5 +25434,5 @@
       "source": "ID Realty Group"
     }
   ],
-  "last_digest_at": "2026-12-18T13:42:45.991163+00:00"
+  "last_digest_at": "2026-12-19T12:48:23.046082+00:00"
 }
