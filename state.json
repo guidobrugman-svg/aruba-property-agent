@@ -17886,117 +17886,11 @@
   "pending_reductions": [],
   "pending_major_changes": [],
   "daily_activity": {
-    "new": [
-      {
-        "name": "CASA Hadrey",
-        "url": "https://arubalistings.com/sale/noord/house-3925-casa-hadrey",
-        "price": 675000.0,
-        "location": "Noord",
-        "type": "House",
-        "beds": "3",
-        "baths": "2",
-        "size": "182 m²",
-        "building_area": "",
-        "land_area": "",
-        "image": "https://arubalistings.com/storage/app/uploads/public/6b2/98d/000/6b298d00010cd413536825.webp",
-        "description": "CAYA HADREY 37 | CONTEMPORARY ISLAND LIVING WITH EXCEPTIONAL POTENTIALFOR SALE | NOORD, ARUBADiscover the perfect combination of modern comfort, privacy, tropical outdoor livi",
-        "source": "Aruba Listings",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-21T22:44:12.463727+00:00",
-        "broker": "The Agency Aruba",
-        "source_type": "aggregator",
-        "history_key": "c00b9e6a5890d9923ec63ec778e59e22b8835cfa",
-        "last_seen_at": "2026-12-21T22:44:12.463743+00:00"
-      },
-      {
-        "name": "Arnhemstraat 5 – Charming Residence with Apartment",
-        "url": "https://arubalistings.com/sale/san-nicolas/house-3926-arnhemstraat-5-charming-residence-with-apartment",
-        "price": 266854.0,
-        "location": "San Nicolas",
-        "type": "House",
-        "beds": "4",
-        "baths": "2",
-        "size": "117 m²",
-        "building_area": "",
-        "land_area": "",
-        "image": "https://arubalistings.com/storage/app/uploads/public/6b2/a25/e99/6b2a25e99d452544553780.webp",
-        "description": "Arnhemstraat 5 – Charming Residence with ApartmentDiscover a wonderful blend of traditional Aruban charm, comfortable interiors and tropical outdoor living at Arnhemstraat 5,",
-        "source": "Aruba Listings",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-22T10:42:50.751746+00:00",
-        "broker": "Realty One Group Aruba",
-        "source_type": "aggregator",
-        "detail_checked_at": "2026-12-22T10:42:46.350463+00:00",
-        "detail_status": "unavailable",
-        "detail_error": "No recognized property-detail sections",
-        "history_key": "c489351d0e9c5810c1e9027bc1d93b151b6a7c34",
-        "last_seen_at": "2026-12-22T10:42:50.751763+00:00"
-      }
-    ],
-    "reductions": [
-      {
-        "property": {
-          "name": "3-Bedroom House for Sale in Pos Chiquito, Aruba",
-          "url": "https://jzrealtyaruba.com/for-sale/3-bedroom-house-for-sale-pos-chiquito-aruba/",
-          "price": 377000.0,
-          "location": "Pos Chiquito, Savaneta, Aruba",
-          "type": "House",
-          "beds": "3",
-          "baths": "2",
-          "size": "185 m²",
-          "building_area": "185 m²",
-          "land_area": "",
-          "image": "https://jzrealtyaruba.com/wp-content/uploads/2026/12/pos-chiquito-aruba-3-bedroom-house-01-paved-courtyard-jz-realty-584x438.webp",
-          "description": "For Sale Featured For Sale New Listing Reduced in price Featured Listings $377,000 Pos Chiquito, Savaneta, Aruba Beds: 3 Baths: 2 185 m²",
-          "source": "JZ Realty Aruba",
-          "mls": "",
-          "status": "available",
-          "detected_at": "2026-12-20T21:23:55.016131+00:00",
-          "source_type": "direct_broker",
-          "detail_checked_at": "2026-12-20T21:23:37.124881+00:00",
-          "detail_status": "unavailable",
-          "history_key": "8394eecbe37dfda912b5102e24db9320487c7aab",
-          "aliases": [
-            "https://jzrealtyaruba.com/for-sale/3-bedroom-house-for-sale-pos-chiquito-aruba"
-          ]
-        },
-        "old": {
-          "name": "3-Bedroom House for Sale in Pos Chiquito, Aruba",
-          "url": "https://jzrealtyaruba.com/for-sale/3-bedroom-house-for-sale-pos-chiquito-aruba/",
-          "price": 414000.0,
-          "location": "Pos Chiquito, Savaneta, Aruba",
-          "type": "House",
-          "beds": "3",
-          "baths": "2",
-          "size": "185 m²",
-          "building_area": "185 m²",
-          "land_area": "",
-          "image": "https://jzrealtyaruba.com/wp-content/uploads/2026/12/pos-chiquito-aruba-3-bedroom-house-01-paved-courtyard-jz-realty-584x438.webp",
-          "description": "For Sale Featured For Sale New Listing Reduced in price Featured Listings $377,000 Pos Chiquito, Savaneta, Aruba Beds: 3 Baths: 2 185 m²",
-          "source": "JZ Realty Aruba",
-          "mls": "",
-          "status": "available",
-          "detected_at": "2026-12-20T21:23:55.016131+00:00",
-          "source_type": "direct_broker",
-          "detail_checked_at": "2026-12-20T21:23:37.124881+00:00",
-          "detail_status": "unavailable",
-          "history_key": "8394eecbe37dfda912b5102e24db9320487c7aab",
-          "aliases": [
-            "https://jzrealtyaruba.com/for-sale/3-bedroom-house-for-sale-pos-chiquito-aruba"
-          ],
-          "change_candidate": {
-            "signature": "410f2e82c755b1f4e17d4ccbf21c998c273b5aa1d3730f894892b614e97aff1a",
-            "observed_at": "2026-12-21T06:13:34.100645+00:00"
-          },
-          "last_seen_at": "2026-12-21T06:13:34.100649+00:00"
-        }
-      }
-    ],
+    "new": [],
+    "reductions": [],
     "major_changes": []
   },
-  "last_digest_date": "2026-12-21",
+  "last_digest_date": "2026-12-22",
   "source_health": {
     "Aruba Brokers": {
       "status": "parser_failed",
@@ -24048,27 +23942,7 @@
       "last_success_at": "2026-11-25T22:47:48.000372+00:00"
     }
   },
-  "outbox": [
-    {
-      "kind": "digest",
-      "subject": "Aruba Property Daily Digest — Dec 22 — 2 new, 1 reductions",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Daily Digest</h1><p style='font-size:16px'><strong>2 new properties</strong><br><strong>1 price reductions</strong><br><strong>0 major changes</strong><br>352 qualifying properties currently detected across available sources.</p><h2>NEW SINCE LAST DIGEST</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>CASA Hadrey</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$675,000</div><div><strong>Location:</strong> Noord</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div><strong>Source area (scope unspecified):</strong> 182 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 2 baths</div><p style='margin:12px 0'>CAYA HADREY 37 | CONTEMPORARY ISLAND LIVING WITH EXCEPTIONAL POTENTIALFOR SALE | NOORD, ARUBADiscover the perfect combination of modern comfort, privacy, tropical outdoor livi</p><div><strong>Broker/source:</strong> The Agency Aruba (Aruba Listings)</div><div><strong>First detected:</strong> 2026-12-21</div><div style='margin:15px 0'><img src='https://arubalistings.com/storage/app/uploads/public/6b2/98d/000/6b298d00010cd413536825.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://arubalistings.com/sale/noord/house-3925-casa-hadrey' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Arnhemstraat 5 – Charming Residence with Apartment</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$266,854</div><div><strong>Location:</strong> San Nicolas</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div><strong>Source area (scope unspecified):</strong> 117 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 4 beds · 2 baths</div><p style='margin:12px 0'>Arnhemstraat 5 – Charming Residence with ApartmentDiscover a wonderful blend of traditional Aruban charm, comfortable interiors and tropical outdoor living at Arnhemstraat 5,</p><div><strong>Broker/source:</strong> Realty One Group Aruba (Aruba Listings)</div><div><strong>First detected:</strong> 2026-12-22</div><div style='margin:15px 0'><img src='https://arubalistings.com/storage/app/uploads/public/6b2/a25/e99/6b2a25e99d452544553780.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://arubalistings.com/sale/san-nicolas/house-3926-arnhemstraat-5-charming-residence-with-apartment' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><h2>PRICE REDUCTIONS SINCE LAST DIGEST</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><h2 style='margin:0 0 8px;font-size:22px'>3-Bedroom House for Sale in Pos Chiquito, Aruba</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$377,000</div><div style='margin-bottom:8px'><strong>PRICE REDUCTION:</strong> $414,000 → $377,000 (8.9% reduction)</div><div><strong>Location:</strong> Pos Chiquito, Savaneta, Aruba</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 185 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 2 baths</div><p style='margin:12px 0'>For Sale Featured For Sale New Listing Reduced in price Featured Listings $377,000 Pos Chiquito, Savaneta, Aruba Beds: 3 Baths: 2 185 m²</p><div><strong>Broker/source:</strong> JZ Realty Aruba (JZ Realty Aruba)</div><div><strong>First detected:</strong> 2026-12-20</div><div style='margin:15px 0'><img src='https://jzrealtyaruba.com/wp-content/uploads/2026/12/pos-chiquito-aruba-3-bedroom-house-01-paved-courtyard-jz-realty-584x438.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://jzrealtyaruba.com/for-sale/3-bedroom-house-for-sale-pos-chiquito-aruba/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding:14px;background:#f5f5f5;border-radius:6px;font-size:13px'><strong>Source coverage:</strong> 11 sources checked successfully; 33 sources could not be checked during the latest run.</div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "date": "2026-12-22",
-        "activity": {
-          "new": [
-            "fb200197987c14f04ec526963e0b09d2d61bf23666878d2d0de122c671bf514b",
-            "7e92898f5dd150d8e2c150af8986f67a20f9d548685e0f46a8aae73e2cf5ad0a"
-          ],
-          "reductions": [
-            "f6de60173d8e2b1b6ac13061d3ecbf097c54393f17703e58f2f397cbd88622c3"
-          ],
-          "major_changes": []
-        }
-      },
-      "created_at": "2026-12-22T17:43:55.567765+00:00"
-    }
-  ],
+  "outbox": [],
   "legacy_queues": {
     "pending_new": [],
     "pending_reductions": [],
@@ -25612,5 +25486,5 @@
       "source": "ID Realty Group"
     }
   ],
-  "last_digest_at": "2026-12-21T15:31:08.370483+00:00"
+  "last_digest_at": "2026-12-22T17:43:58.202360+00:00"
 }
