@@ -17925,90 +17925,15 @@
       "last_seen_at": "2026-12-23T16:40:48.383591+00:00"
     }
   },
-  "pending_new": [
-    {
-      "name": "For Sale: Beautiful 3-Bedroom Home in Pos Chiquito – Covered Terrace & Caribbean Breeze Guarantee forever",
-      "url": "https://homeforeveryonearuba.com/property/for-sale-beautiful-3-bedroom-home-in-pos-chiquito-covered-terrace-caribbean-breeze-guarantee-forever/",
-      "price": 377000.0,
-      "location": "Pos Chiquito",
-      "type": "House",
-      "beds": "3",
-      "baths": "2",
-      "size": "",
-      "building_area": "",
-      "land_area": "",
-      "image": "https://homeforeveryonearuba.com/wp-content/uploads/2026/12/1-584x438.jpg",
-      "description": "House, Residential For Sale Best Deals $377,000 Beds: 3 Baths: 2 House, Residential Details Yoel Robbins 2 hours ago",
-      "source": "Home 4 Everyone",
-      "mls": "",
-      "status": "available",
-      "detected_at": "2026-12-23T16:40:48.383581+00:00",
-      "source_type": "direct_broker",
-      "detail_checked_at": "2026-12-23T16:40:43.305482+00:00",
-      "detail_status": "unavailable",
-      "detail_error": "No recognized property-detail sections",
-      "history_key": "2418523b285555871e55f0cb1774070df83a24cf",
-      "last_seen_at": "2026-12-23T16:40:48.383591+00:00",
-      "queued_at": "2026-12-23T16:42:12.125687+00:00"
-    }
-  ],
+  "pending_new": [],
   "pending_reductions": [],
   "pending_major_changes": [],
   "daily_activity": {
-    "new": [
-      {
-        "name": "Orcuyo 19",
-        "url": "https://kw-aruba.com/listings/orcuyo-19",
-        "price": 407304.0,
-        "location": "Santa Cruz",
-        "type": "House",
-        "beds": "2",
-        "baths": "",
-        "size": "",
-        "building_area": "",
-        "land_area": "",
-        "image": "https://kw-aruba.com/storage/app/uploads/public/6b2/92f/b65/thumb_71546_500_400_0_0_crop.jpg",
-        "description": "For Sale House New Listing Santa Cruz USD 407.304 (AWG 725.001) m² 2 bedroom(s)",
-        "source": "Keller Williams Aruba",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-22T22:29:53.420792+00:00",
-        "source_type": "direct_broker",
-        "detail_checked_at": "2026-12-22T22:29:49.115207+00:00",
-        "detail_status": "unavailable",
-        "detail_error": "No recognized property-detail sections",
-        "history_key": "3e73364b0feedb65cf274a8e67b46abbeb272732",
-        "last_seen_at": "2026-12-22T22:29:53.420802+00:00"
-      },
-      {
-        "name": "For Sale: Beautiful 3-Bedroom Home in Pos Chiquito – Covered Terrace & Caribbean Breeze Guarantee forever",
-        "url": "https://homeforeveryonearuba.com/property/for-sale-beautiful-3-bedroom-home-in-pos-chiquito-covered-terrace-caribbean-breeze-guarantee-forever/",
-        "price": 377000.0,
-        "location": "Pos Chiquito",
-        "type": "House",
-        "beds": "3",
-        "baths": "2",
-        "size": "",
-        "building_area": "",
-        "land_area": "",
-        "image": "https://homeforeveryonearuba.com/wp-content/uploads/2026/12/1-584x438.jpg",
-        "description": "House, Residential For Sale Best Deals $377,000 Beds: 3 Baths: 2 House, Residential Details Yoel Robbins 2 hours ago",
-        "source": "Home 4 Everyone",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-23T16:40:48.383581+00:00",
-        "source_type": "direct_broker",
-        "detail_checked_at": "2026-12-23T16:40:43.305482+00:00",
-        "detail_status": "unavailable",
-        "detail_error": "No recognized property-detail sections",
-        "history_key": "2418523b285555871e55f0cb1774070df83a24cf",
-        "last_seen_at": "2026-12-23T16:40:48.383591+00:00"
-      }
-    ],
+    "new": [],
     "reductions": [],
     "major_changes": []
   },
-  "last_digest_date": "2026-12-22",
+  "last_digest_date": "2026-12-23",
   "source_health": {
     "Aruba Brokers": {
       "status": "ok",
@@ -24144,36 +24069,7 @@
       "last_success_at": "2026-11-25T22:47:48.000372+00:00"
     }
   },
-  "outbox": [
-    {
-      "kind": "new",
-      "subject": "Aruba Property Alert — 1 new",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Alert</h1><h2>NEW PROPERTIES</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>For Sale: Beautiful 3-Bedroom Home in Pos Chiquito – Covered Terrace &amp; Caribbean Breeze Guarantee forever</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$377,000</div><div><strong>Location:</strong> Pos Chiquito</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 2 baths</div><p style='margin:12px 0'>House, Residential For Sale Best Deals $377,000 Beds: 3 Baths: 2 House, Residential Details Yoel Robbins 2 hours ago</p><div><strong>Broker/source:</strong> Home 4 Everyone (Home 4 Everyone)</div><div><strong>First detected:</strong> 2026-12-23</div><div style='margin:15px 0'><img src='https://homeforeveryonearuba.com/wp-content/uploads/2026/12/1-584x438.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://homeforeveryonearuba.com/property/for-sale-beautiful-3-bedroom-home-in-pos-chiquito-covered-terrace-caribbean-breeze-guarantee-forever/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "pending_new": [
-          "680bdac5222fe7751e190e5a5c9284639dd12577d4d6b001b722701ae8b7db85"
-        ]
-      },
-      "created_at": "2026-12-23T16:42:12.126168+00:00"
-    },
-    {
-      "kind": "digest",
-      "subject": "Aruba Property Daily Digest — Dec 23 — 2 new, 0 reductions",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Daily Digest</h1><p style='font-size:16px'><strong>2 new properties</strong><br><strong>0 price reductions</strong><br><strong>0 major changes</strong><br>354 qualifying properties currently detected across available sources.</p><h2>NEW SINCE LAST DIGEST</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Orcuyo 19</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$407,304</div><div><strong>Location:</strong> Santa Cruz</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 2 beds · 1 baths</div><p style='margin:12px 0'>For Sale House New Listing Santa Cruz USD 407.304 (AWG 725.001) m² 2 bedroom(s)</p><div><strong>Broker/source:</strong> Keller Williams Aruba (Keller Williams Aruba)</div><div><strong>First detected:</strong> 2026-12-22</div><div style='margin:15px 0'><img src='https://kw-aruba.com/storage/app/uploads/public/6b2/92f/b65/thumb_71546_500_400_0_0_crop.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://kw-aruba.com/listings/orcuyo-19' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>For Sale: Beautiful 3-Bedroom Home in Pos Chiquito – Covered Terrace &amp; Caribbean Breeze Guarantee forever</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$377,000</div><div><strong>Location:</strong> Pos Chiquito</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 2 baths</div><p style='margin:12px 0'>House, Residential For Sale Best Deals $377,000 Beds: 3 Baths: 2 House, Residential Details Yoel Robbins 2 hours ago</p><div><strong>Broker/source:</strong> Home 4 Everyone (Home 4 Everyone)</div><div><strong>First detected:</strong> 2026-12-23</div><div style='margin:15px 0'><img src='https://homeforeveryonearuba.com/wp-content/uploads/2026/12/1-584x438.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://homeforeveryonearuba.com/property/for-sale-beautiful-3-bedroom-home-in-pos-chiquito-covered-terrace-caribbean-breeze-guarantee-forever/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding:14px;background:#f5f5f5;border-radius:6px;font-size:13px'><strong>Source coverage:</strong> 16 sources checked successfully; 28 sources could not be checked during the latest run.</div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "date": "2026-12-23",
-        "activity": {
-          "new": [
-            "1ebda77cf96380de120bf9ab8cd313166b444ca6b81d35d524d704bf001ed6f5",
-            "250a445d12d9b4a1bf219193146ad14df904ef2fbeca18523e7edba2426900d1"
-          ],
-          "reductions": [],
-          "major_changes": []
-        }
-      },
-      "created_at": "2026-12-23T16:42:12.126883+00:00"
-    }
-  ],
+  "outbox": [],
   "legacy_queues": {
     "pending_new": [],
     "pending_reductions": [],
@@ -25717,5 +25613,5 @@
       "source": "ID Realty Group"
     }
   ],
-  "last_digest_at": "2026-12-22T17:43:58.202360+00:00"
+  "last_digest_at": "2026-12-23T16:42:14.841168+00:00"
 }
