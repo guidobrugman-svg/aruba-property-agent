@@ -185,7 +185,7 @@
       "mls": "",
       "status": "ineligible",
       "detected_at": "2026-09-30T02:27:03.199149+00:00",
-      "last_checked_at": "2026-12-23T21:36:42.243794+00:00"
+      "last_checked_at": "2026-12-24T01:52:18.511237+00:00"
     },
     "f4d0a70acaa310671edda3e34c08de63eb893606": {
       "name": "Apartment Complex for Sale",
@@ -433,7 +433,7 @@
       "mls": "",
       "status": "ineligible",
       "detected_at": "2026-09-30T02:27:03.205757+00:00",
-      "last_checked_at": "2026-12-23T21:36:18.807978+00:00"
+      "last_checked_at": "2026-12-24T01:51:58.740772+00:00"
     },
     "5ab527fb7348a6b831b862f9e6bd3e3074454524": {
       "name": "Madiki 85-E",
@@ -467,7 +467,7 @@
       "mls": "",
       "status": "ineligible",
       "detected_at": "2026-09-30T02:27:03.206714+00:00",
-      "last_checked_at": "2026-12-23T21:36:42.179831+00:00"
+      "last_checked_at": "2026-12-24T01:52:18.457560+00:00"
     },
     "09d95efb972c4c73d05daf0ad3e4f9a8fad5f8e0": {
       "name": "Modern New Homes for Sale in the Heart of Paradera",
@@ -493,7 +493,7 @@
       "aliases": [
         "https://arubapalmsrealtors.com/properties/for-sale-in-the-heart-of-paradera"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.350850+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538310+00:00"
     },
     "4c5cedb98ce1b474bea91499b53c5803df3cc645": {
       "name": "Modular Homes",
@@ -654,7 +654,7 @@
       "mls": "",
       "status": "ineligible",
       "detected_at": "2026-09-30T02:27:03.211828+00:00",
-      "last_checked_at": "2026-12-23T21:36:42.180260+00:00"
+      "last_checked_at": "2026-12-24T01:52:18.457955+00:00"
     },
     "fafa976e221f5dee32da6a0f8b943c7f1b62d7ca": {
       "name": "Oranjestad – Modern Gated Community Inspired by Aruba’s Culture and Global Living",
@@ -771,7 +771,7 @@
       "mls": "",
       "status": "ineligible",
       "detected_at": "2026-09-30T02:27:03.215093+00:00",
-      "last_checked_at": "2026-12-23T21:36:42.305754+00:00"
+      "last_checked_at": "2026-12-24T01:52:18.563795+00:00"
     },
     "82cdd699b595e53a932be26effcf750b83f49e46": {
       "name": "Paradera – 2-Bedroom, 2-Bathroom Modern Residences",
@@ -788,7 +788,7 @@
       "mls": "",
       "status": "ineligible",
       "detected_at": "2026-09-30T02:27:03.215560+00:00",
-      "last_checked_at": "2026-12-23T21:36:42.179514+00:00"
+      "last_checked_at": "2026-12-24T01:52:18.457291+00:00"
     },
     "deffbc811d0925b52e773358f89077d948076dfc": {
       "name": "Paradera – Brand New Private Residences",
@@ -850,7 +850,7 @@
       "detail_status": "unavailable",
       "history_key": "d5b5c436850525addb7a1c810a29baeaa52d74c1",
       "last_seen_at": "2026-12-16T20:28:51.111597+00:00",
-      "last_checked_at": "2026-12-23T21:36:18.807623+00:00"
+      "last_checked_at": "2026-12-24T01:51:58.740444+00:00"
     },
     "fda444f2848323b93624cae5cf5c1adad6a34965": {
       "name": "Price Reduced",
@@ -934,7 +934,7 @@
       "mls": "",
       "status": "ineligible",
       "detected_at": "2026-09-30T02:27:03.219342+00:00",
-      "last_checked_at": "2026-12-23T21:36:18.925310+00:00"
+      "last_checked_at": "2026-12-24T01:51:58.838986+00:00"
     },
     "54f6504b827e9a4341f20bc8f1738b702764691e": {
       "name": "Rooi Santo Residences",
@@ -1086,7 +1086,7 @@
       "mls": "",
       "status": "ineligible",
       "detected_at": "2026-09-30T02:27:03.223170+00:00",
-      "last_checked_at": "2026-12-23T21:36:18.924982+00:00"
+      "last_checked_at": "2026-12-24T01:51:58.838708+00:00"
     },
     "a703a9561b2714a3462d313ca4c932b2591dc486": {
       "name": "Single Family Home",
@@ -1105,38 +1105,30 @@
       "detected_at": "2026-09-30T02:27:03.223633+00:00"
     },
     "e835fced4d5c54ccbc76351305c2130e897aeebc": {
-      "name": "Summerside III – Townhomes in Noord",
-      "url": "https://www.arubabrokers.com/property/summerside-iii-townhomes-in-noord/",
+      "name": "Summerside III - Townhomes in Noord",
+      "url": "https://arubalistings.com/sale/noord/condominium-2443-summerside-iii-townhomes-in-noord",
       "price": 539000.0,
-      "location": "Noord 40",
+      "location": "Noord",
       "type": "Townhouse",
       "beds": "2",
-      "baths": "2",
+      "baths": "3",
       "size": "100 m²",
       "building_area": "",
       "land_area": "",
-      "image": "https://www.arubabrokers.com/wp-content/uploads/2025/11/IMG-20251112-WA0016-850x550.jpg",
-      "description": "Condos/Apartments , Single Family Home For Sale New Construction $ 539,000 Condos/Apartments , Single Family Home Noord 40 Beds: 2 Baths: 2 Juan Sonensein 1 year ago",
-      "source": "Aruba Brokers",
+      "image": "https://arubalistings.com/storage/app/uploads/public/6a7/89d/477/6a789d4773ab8411954033.webp",
+      "description": "Summerside III: An Elevated Living Experience in NoordSummerside III represents our third iteration in meticulously planned developments, seamlessly blending contemporary arch",
+      "source": "Aruba Listings",
       "mls": "",
       "status": "available",
       "detected_at": "2026-09-22T23:32:21.791263+00:00",
-      "source_type": "direct_broker",
-      "development_evidence": [
-        {
-          "label": "Apartment construction",
-          "excerpt": "ondos/Apartments , Single Family Home For Sale New Construction $ 539,000 Condos/Apartments , Single Family Home Noord 40 Beds: 2 Baths: 2 Juan Sonensein 1 year ago",
-          "url": "https://www.arubabrokers.com/property/summerside-iii-townhomes-in-noord/"
-        }
-      ],
-      "detail_checked_at": "2026-12-23T02:49:18.564917+00:00",
-      "detail_status": "unavailable",
+      "broker": "Aruba Brokers",
+      "source_type": "aggregator",
       "history_key": "e835fced4d5c54ccbc76351305c2130e897aeebc",
       "aliases": [
         "https://arubalistings.com/sale/noord/condominium-2443-summerside-iii-townhomes-in-noord",
         "https://www.arubabrokers.com/property/summerside-iii-townhomes-in-noord"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.354951+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546811+00:00"
     },
     "5acc2fcc80aa5188dcab19861aaecc76833f8225": {
       "name": "Tanki Leendert Cozy Home",
@@ -1272,7 +1264,7 @@
       "aliases": [
         "https://benarubarealestate.com/sale/washington-gardens-new-development"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.355386+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541757+00:00"
     },
     "c735864dfe455ac4647c6b023bde4f7506b7d4e9": {
       "name": "best deals",
@@ -2280,7 +2272,7 @@
         "https://arubalistings.com/sale/noord/land-lease-2814-alto-vista-1234-m2-land",
         "https://century21aruba.com/en/d/alto-vista-1-234-m2-land-vacant-land-for-sale-alto-vista-noord-1165703"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.355764+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541966+00:00"
     },
     "dcb19ee33af3a08e028c9e058bf2a30c3e8a8b88": {
       "name": "Bona Vista Hills Full Ownership Land With Distant Ocean Views Alto Vista (Noord) Vacant Land",
@@ -2333,7 +2325,7 @@
       "detail_checked_at": "2026-10-10T10:55:32.461559+00:00",
       "detail_status": "unavailable",
       "history_key": "ed91aaff772ea2274d8b86fc21ca75e7b9d37155",
-      "last_seen_at": "2026-12-23T21:36:18.348045+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536613+00:00"
     },
     "bebde81d513e9430861ca433dcf9e4a2546d1791": {
       "name": "Calabas 9C Noord - 3 bedrooms 2 bathrooms with private pool",
@@ -2362,7 +2354,7 @@
       "detail_checked_at": "2026-12-17T17:22:24.534674+00:00",
       "detail_status": "unavailable",
       "history_key": "bebde81d513e9430861ca433dcf9e4a2546d1791",
-      "last_seen_at": "2026-12-23T21:36:18.348097+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536657+00:00"
     },
     "8192601e65e5614540cd7ee164b52ed06829a23d": {
       "name": "Caribbean Town - Villa Nausau",
@@ -2388,7 +2380,7 @@
       "aliases": [
         "https://kw-aruba.com/listings/caribbean-town-villa-nausau"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.348146+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536716+00:00"
     },
     "cfcd942de46d13a8348b766847f2c27e97200a5c": {
       "name": "Caribbean Town - Villa Nevis",
@@ -2414,7 +2406,7 @@
       "aliases": [
         "https://kw-aruba.com/listings/caribbean-town-villa-nevis"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.348192+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536758+00:00"
     },
     "b89875f332e55f1466f6f51e73255ef35a4038e8": {
       "name": "Cas Ariba 37C",
@@ -2441,7 +2433,7 @@
         "https://kw-aruba.com/listings/cas-aruba-37c-new-2-2"
       ],
       "last_seen_at": "2026-10-26T17:43:18.142345+00:00",
-      "last_checked_at": "2026-12-23T21:36:46.458542+00:00"
+      "last_checked_at": "2026-12-24T01:52:20.377629+00:00"
     },
     "77fce5b3979cfc3241a4156697346c148199cccc": {
       "name": "Commercial or Residential Property Land in Tanki Leendert",
@@ -2665,7 +2657,7 @@
       "aliases": [
         "https://www.coldwellbanker.aw/index.php?action=listingview&listingID=1794"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.349509+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537455+00:00"
     },
     "d84d4d94b51e526ee73bce0ce23fa1d732586d03": {
       "name": "Harbour House 401",
@@ -2692,7 +2684,7 @@
         "https://kw-aruba.com/listings/harbour-house-401"
       ],
       "last_seen_at": "2026-11-12T00:36:28.761376+00:00",
-      "last_checked_at": "2026-12-23T21:36:28.039435+00:00"
+      "last_checked_at": "2026-12-24T01:52:06.525794+00:00"
     },
     "d9f9f12231eb2c52e5b1209a80721431762ce8ab": {
       "name": "Hooiberg 14 - A Hooiberg (Santa Cruz) Single Family Homes",
@@ -2902,7 +2894,7 @@
       "aliases": [
         "https://kw-aruba.com/listings/new-built"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.351090+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538479+00:00"
     },
     "8eaaf7329f0fc77249665ac40b998d08c16503e1": {
       "name": "Noord Cura Cabai 45C",
@@ -2928,7 +2920,7 @@
       "aliases": [
         "https://kw-aruba.com/listings/noord-cura-cabai-45c"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.351524+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538741+00:00"
     },
     "43df17638e33d594f5281ae61b063a23b71cea61": {
       "name": "Noord Cura Cabai 49J",
@@ -2954,7 +2946,7 @@
       "aliases": [
         "https://kw-aruba.com/listings/noord-cura-cabai-49j"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.351568+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538780+00:00"
     },
     "a1d4b6eef8cf9f8215834b8756a2898f88da4ecf": {
       "name": "Orcuyo 24 – Tranquility, Views and Future Potential",
@@ -3034,7 +3026,7 @@
       "detail_checked_at": "2026-10-11T03:53:55.621628+00:00",
       "detail_status": "unavailable",
       "history_key": "8b89b450ff384356bbeb64d9c99879cef83c9b5d",
-      "last_seen_at": "2026-12-23T21:36:18.352194+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539272+00:00"
     },
     "d285b11ce96d13250cbf72968457d376bd99fceb": {
       "name": "Pastoor Hendrikstraat 1691m2 Property Land",
@@ -3061,7 +3053,7 @@
       "detail_checked_at": "2026-10-11T04:07:27.949643+00:00",
       "detail_status": "unavailable",
       "history_key": "d285b11ce96d13250cbf72968457d376bd99fceb",
-      "last_seen_at": "2026-12-23T21:36:18.352242+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539311+00:00"
     },
     "c74a716741af1deab50d28a529bfee9ec170616a": {
       "name": "Pavia 12-D",
@@ -3088,7 +3080,7 @@
         "https://kw-aruba.com/listings/pavia-12-d"
       ],
       "last_seen_at": "2026-11-05T08:41:46.938422+00:00",
-      "last_checked_at": "2026-12-23T21:36:45.513660+00:00"
+      "last_checked_at": "2026-12-24T01:52:19.584047+00:00"
     },
     "76ca9b35a6268e5040f338d7bf164ae7e58813c7": {
       "name": "Primavera 85",
@@ -3115,7 +3107,7 @@
       "detail_checked_at": "2026-10-12T21:12:39.903362+00:00",
       "detail_status": "unavailable",
       "history_key": "76ca9b35a6268e5040f338d7bf164ae7e58813c7",
-      "last_seen_at": "2026-12-23T21:36:18.352637+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539595+00:00"
     },
     "446fecfc9d52474e915270f29410ca47412ebea3": {
       "name": "Primavera 86",
@@ -3142,11 +3134,11 @@
         "https://kw-aruba.com/listings/Primavera-86"
       ],
       "last_seen_at": "2026-11-03T07:57:58.467390+00:00",
-      "last_checked_at": "2026-12-23T21:36:47.517873+00:00"
+      "last_checked_at": "2026-12-24T01:52:21.272726+00:00"
     },
     "cfb38877e17a64066b46b6a2c55eb23e10e6d969": {
       "name": "Prime Land for Sale in Bona Vista Hills â€“ Ocean & City Views | 1106 mÂ² with B",
-      "url": "https://www.coldwellbanker.aw/listing-prime-land-for-sale-in-bona-vista-hills-%C3%A2%E2%82%AC%E2%80%9C-ocean-%26-city-views-%7C-1106-m%C3%82%C2%B2-with-b-1781.html",
+      "url": "https://www.coldwellbanker.aw/index.php?action=listingview&listingID=1780",
       "price": 375000.0,
       "location": "Noord",
       "type": "Land",
@@ -3156,12 +3148,13 @@
       "building_area": "",
       "land_area": "",
       "image": "https://www.coldwellbanker.aw/addons/watermarkimg/watermark_img.php?photo=https://www.coldwellbanker.aw/images/listing_photos/1781_57b7dac26e5c454591bafbb356ed040d.jpg&img=sold.png",
-      "description": "For Sale Noord 375000 Price : $375,000 ID: 1781 View Listing Details > PRIVATE PROPERTY LAND for sale in ARUBA Bona Vista Hills. This is a rare opportunity to own a... More Info",
+      "description": "For Sale PRIVATE PROPERTY LAND for sale in ARUBA Bona Vista Hills. This is a rare opportunity to own a beautifully positioned parcel of land in Bona Vista Hills, one of the island most promising residential developments. Measuring 1106 square meters, the property enjoys an elevated location with stunning views stretching across the northern coastline and...",
       "source": "Coldwell Banker Aruba",
       "mls": "",
       "status": "available",
       "detected_at": "2026-10-01T03:13:54.715862+00:00",
       "source_type": "direct_broker",
+      "published_or_updated_at": "Fri, 13 Feb 2026 22:02:25 -0500",
       "aliases": [
         "https://www.coldwellbanker.aw/index.php?action=listingview&listingID=1780",
         "https://www.coldwellbanker.aw/index.php?action=listingview&listingID=1781",
@@ -3171,14 +3164,15 @@
       "development_evidence": [
         {
           "label": "Ownership",
-          "excerpt": "or Sale Noord 375000 Price : $375,000 ID: 1781 View Listing Details > PRIVATE PROPERTY LAND for sale in ARUBA Bona Vista Hills",
-          "url": "https://www.coldwellbanker.aw/listing-prime-land-for-sale-in-bona-vista-hills-%C3%A2%E2%82%AC%E2%80%9C-ocean-%26-city-views-%7C-1106-m%C3%82%C2%B2-with-b-1781.html"
+          "excerpt": "or Sale PRIVATE PROPERTY LAND for sale in ARUBA Bona Vista Hills",
+          "url": "https://www.coldwellbanker.aw/index.php?action=listingview&listingID=1780"
         }
       ],
-      "detail_checked_at": "2026-12-22T22:29:49.116430+00:00",
+      "detail_checked_at": "2026-12-24T01:51:40.494009+00:00",
       "detail_status": "unavailable",
+      "detail_error": "No recognized property-detail sections",
       "history_key": "cfb38877e17a64066b46b6a2c55eb23e10e6d969",
-      "last_seen_at": "2026-12-23T21:36:18.352741+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539723+00:00"
     },
     "0d37f9c97ffe2934dc791e050f5dfeb8cd6368d3": {
       "name": "Property Owned Land in Schelpstraat Oranjestad",
@@ -3205,7 +3199,7 @@
       "detail_checked_at": "2026-10-12T22:38:55.689832+00:00",
       "detail_status": "unavailable",
       "history_key": "0d37f9c97ffe2934dc791e050f5dfeb8cd6368d3",
-      "last_seen_at": "2026-12-23T21:36:18.352935+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539853+00:00"
     },
     "7b4a84706502407ef90881d3d3bff990190e9a5f": {
       "name": "Quaststraat Corner Lot- 522m2",
@@ -3266,7 +3260,7 @@
       "detail_checked_at": "2026-11-25T22:47:49.470114+00:00",
       "detail_status": "unavailable",
       "history_key": "ed99ab413a5a473d25678a97f3cd4004c8e200f3",
-      "last_seen_at": "2026-12-23T21:36:18.353169+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540093+00:00"
     },
     "39c0b048d6511c6e88716bfd78aa66a71e07ffa5": {
       "name": "Sabania Abow",
@@ -3293,7 +3287,7 @@
         "https://kw-aruba.com/listings/sabania-abow"
       ],
       "last_seen_at": "2026-10-06T18:44:54.280655+00:00",
-      "last_checked_at": "2026-12-23T21:36:47.488426+00:00"
+      "last_checked_at": "2026-12-24T01:52:21.248300+00:00"
     },
     "55e5420c9bd9a51d7642d78d23751489e95a6312": {
       "name": "Saliña Property Land",
@@ -3320,7 +3314,7 @@
       "detail_checked_at": "2026-10-15T20:33:06.362133+00:00",
       "detail_status": "unavailable",
       "history_key": "55e5420c9bd9a51d7642d78d23751489e95a6312",
-      "last_seen_at": "2026-12-23T21:36:18.353565+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540538+00:00"
     },
     "35419a6c35ca9ef1c0043cb05f32d6e870890dce": {
       "name": "San Fuego Full Ownership Land 1348m2 Santa Cruz (Santa Cruz) Vacant Land",
@@ -3373,7 +3367,7 @@
         "https://century21aruba.com/en/d/savaneta-39-c-single-family-homes-for-sale-pos-chiquito-savaneta-1161043"
       ],
       "last_seen_at": "2026-12-13T03:23:41.844741+00:00",
-      "last_checked_at": "2026-12-23T21:36:29.176094+00:00"
+      "last_checked_at": "2026-12-24T01:52:07.493924+00:00"
     },
     "19d0d9bcaec8f870cac257804c71af77f4e7de40": {
       "name": "Sero Pita 45B with Ocean View",
@@ -3400,7 +3394,7 @@
         "https://kw-aruba.com/listings/sero-pita-45b-ocean-view"
       ],
       "last_seen_at": "2026-12-05T04:31:03.761407+00:00",
-      "last_checked_at": "2026-12-23T21:36:27.905015+00:00"
+      "last_checked_at": "2026-12-24T01:52:06.412216+00:00"
     },
     "4e69fa37212f80d7f791ffe2aeae1bc20089c5a5": {
       "name": "Seroe Alejandro 37",
@@ -3427,7 +3421,7 @@
       "detail_checked_at": "2026-11-26T04:32:22.262241+00:00",
       "detail_status": "unavailable",
       "history_key": "4e69fa37212f80d7f791ffe2aeae1bc20089c5a5",
-      "last_seen_at": "2026-12-23T21:36:18.354383+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541057+00:00"
     },
     "1a025f21bbeb2c1ab235f9cd4667c7e29b207101": {
       "name": "Seroe Janchi 52 - C Full Ownership Land Seroe Janchi (Noord) Vacant Land",
@@ -3545,7 +3539,7 @@
         "https://arubalistings.com/sale/santa-cruz/house-1652-siribana-santa-cruz-360",
         "https://kw-aruba.com/listings/santa-cruz-360"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.354754+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541312+00:00"
     },
     "a219a0769ceb0009ae2fe37e96ce16bac532d650": {
       "name": "Tamarijn Land - Lot 1",
@@ -3605,7 +3599,7 @@
       "detail_checked_at": "2026-11-26T14:19:47.895620+00:00",
       "detail_status": "unavailable",
       "history_key": "2ecbee828ffd530c8204e1f93fbf169e09ec8f9e",
-      "last_seen_at": "2026-12-23T21:36:18.355042+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541491+00:00"
     },
     "2a664f3dc351c51f047ff813780016d412218153": {
       "name": "Townhouse Napa Valley",
@@ -3632,7 +3626,7 @@
         "https://kw-aruba.com/listings/townhouse-Napa Valley"
       ],
       "last_seen_at": "2026-11-30T09:42:16.498551+00:00",
-      "last_checked_at": "2026-12-23T21:36:48.759922+00:00"
+      "last_checked_at": "2026-12-24T01:52:22.317831+00:00"
     },
     "b0ef2d9c7e167a2c1c661c6b868daf84b25edba0": {
       "name": "Turibana Dreams - Lot 1 Full Ownership Land Alto Vista (Noord) Vacant Land",
@@ -3894,7 +3888,7 @@
       "aliases": [
         "https://bhhsaruba.com/listings/home-barcadera"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.347706+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536320+00:00"
     },
     "37ddffaf26cf7b1d28803093c67007fd37ac9a82": {
       "name": "Brazil 5980 m2",
@@ -3933,7 +3927,7 @@
         "https://arubalistings.com/sale/savaneta/land-freehold-1933-brazil-5980-m2",
         "https://bhhsaruba.com/listings/5980m2-property-land-brazil"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.347901+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536487+00:00"
     },
     "b542527c6684c53e2ab3a23115be5cb3e2c04d4a": {
       "name": "Caribbean Town Project",
@@ -3959,7 +3953,7 @@
       "aliases": [
         "https://bhhsaruba.com/listings/caribbean-town-project"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.348238+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536797+00:00"
     },
     "504fd391337d26c6ae79a6a7b711ae6ea3160c52": {
       "name": "Casa Hato",
@@ -4019,7 +4013,7 @@
         "https://arubalistings.com/sale/oranjestad/house-1910-cuquisastraat-22-a",
         "https://bhhsaruba.com/listings/cuquisastraat-22-"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.348642+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537012+00:00"
     },
     "94402ac06fa551cb6940a772c0f681b1d170d87f": {
       "name": "Dominicanessenstraat 30",
@@ -4046,7 +4040,7 @@
         "https://arubalistings.com/sale/oranjestad/house-1871-dominicanessenstraat-30",
         "https://bhhsaruba.com/listings/Villa-Dominicanessenstraat"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.348772+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537053+00:00"
     },
     "6729a8a717262ebc6246fbcb6255544578413ca9": {
       "name": "Fahrenheitstraat 2",
@@ -4073,7 +4067,7 @@
         "https://rogaruba.com/listings/fahrenheitstraat-2"
       ],
       "last_seen_at": "2026-10-06T15:11:09.263278+00:00",
-      "last_checked_at": "2026-12-23T21:37:00.914828+00:00"
+      "last_checked_at": "2026-12-24T01:52:32.598565+00:00"
     },
     "03d59db589e3f9697b373365436c083cac8c1216": {
       "name": "Fixer-Upper Opportunity in Esso Heights",
@@ -4099,7 +4093,7 @@
       "aliases": [
         "https://rogaruba.com/listings/fixer-upper-opportunity-esso-heights"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.349166+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537277+00:00"
     },
     "43697ffa4417f25589c74e9e435dac95d60a10d1": {
       "name": "Home at Tanki Leendert",
@@ -4132,7 +4126,7 @@
       "aliases": [
         "https://bhhsaruba.com/listings/home-tanki-leendert-8"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.349750+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537632+00:00"
     },
     "bb99879258f9c30c2b54b8157ebdb055b868f2df": {
       "name": "House For Sale - Rooi Taki 3",
@@ -4158,7 +4152,7 @@
       "aliases": [
         "https://www.objective-realty.com/properties/house-for-sale-rooi-taki-3"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.349923+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537689+00:00"
     },
     "b5603bae981ac37cc883fa5e196871cfa08ddb3c": {
       "name": "Jamanota 18",
@@ -4184,7 +4178,7 @@
       "aliases": [
         "https://rogaruba.com/listings/jamanota-18"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.349970+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537733+00:00"
     },
     "e7d36a67c751fcd112acc0690ff2af9e1615cc1e": {
       "name": "Kolibristraat 14",
@@ -4218,7 +4212,7 @@
         "https://arubalistings.com/sale/oranjestad/house-1887-kolibristraat-14",
         "https://bhhsaruba.com/listings/kolibristraat-14"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.350204+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537937+00:00"
     },
     "9837f23ebe21685a78b99180305ba7750b0ee411": {
       "name": "Land for Sale | Mon Pos",
@@ -4270,7 +4264,7 @@
       "aliases": [
         "https://arubahappyhomes.com/listings/matadera-9-u"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.350707+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538188+00:00"
     },
     "48ba79e3833023d1dee73d4036d274809b3eb5a9": {
       "name": "Moko 1.726 m²",
@@ -4309,7 +4303,7 @@
         "https://bhhsaruba.com/listings/1726-m-property-land-eigendom-moko-aruba"
       ],
       "last_seen_at": "2026-11-19T01:11:11.885411+00:00",
-      "last_checked_at": "2026-12-23T21:36:27.503209+00:00"
+      "last_checked_at": "2026-12-24T01:52:06.072372+00:00"
     },
     "393961edce12378dd85cba34bf6649c1391999e5": {
       "name": "Papilon 32",
@@ -4349,7 +4343,7 @@
         "https://arubalistings.com/sale/santa-cruz/land-freehold-2031-papilon-32",
         "https://bhhsaruba.com/listings/papilon-32"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.359442+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545095+00:00"
     },
     "661521d7b1fb8a54bd94e199ae3f9b0b8da54e39": {
       "name": "Pavia 1155 m2",
@@ -4402,7 +4396,7 @@
       "detail_checked_at": "2026-10-11T05:19:06.354852+00:00",
       "detail_status": "unavailable",
       "history_key": "1568786070e8bdb703711aaa65d206c2d97b8142",
-      "last_seen_at": "2026-12-23T21:36:18.352293+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539351+00:00"
     },
     "88a11e53e9696cbdb38b10a755110a5b5e6597d5": {
       "name": "Pavia 181",
@@ -4428,7 +4422,7 @@
         "https://arubalistings.com/sale/hooiberg/house-2857-pavia-181",
         "https://bhhsaruba.com/listings/pavia-181"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.359536+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545176+00:00"
     },
     "3c3261215fe2f9aa5d63b0f0125f187ae2b94973": {
       "name": "Pavia 182",
@@ -4454,7 +4448,7 @@
         "https://arubalistings.com/sale/hooiberg/house-2856-pavia-182",
         "https://bhhsaruba.com/listings/pavia-182"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.359586+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545216+00:00"
     },
     "223286cde43fc8ef58920f3b8da680fbc25fd310": {
       "name": "Pos Chikito 263 L",
@@ -4493,7 +4487,7 @@
         "https://arubalistings.com/sale/pos-chiquito/house-2023-pos-chikito-263-l",
         "https://bhhsaruba.com/listings/pos-chikito-263-l"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.352543+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539515+00:00"
     },
     "b506ae793c42faa7843b694be1656a66ab72ff13": {
       "name": "Pos Chikito 69B",
@@ -4527,7 +4521,7 @@
         "https://bhhsaruba.com/listings/pos-chikito-69"
       ],
       "last_seen_at": "2026-10-01T13:10:44.600327+00:00",
-      "last_checked_at": "2026-12-23T21:36:57.347613+00:00"
+      "last_checked_at": "2026-12-24T01:52:29.572517+00:00"
     },
     "3abf40d199321685d7140066ab9f793136767794": {
       "name": "Prime 2.286m² Property Land in Tanki Leendert",
@@ -4553,7 +4547,7 @@
       "aliases": [
         "https://rogaruba.com/listings/Prime-2.128m%C2%B2-Property-Land-in-Tanki-Leendert"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.352689+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539638+00:00"
     },
     "6fd438bedb3844c9a2cfede9e53364a3e9133c01": {
       "name": "Purun Oasis",
@@ -4580,7 +4574,7 @@
         "https://rogaruba.com/listings/purun-oasis-2"
       ],
       "last_seen_at": "2026-10-28T17:28:54.321001+00:00",
-      "last_checked_at": "2026-12-23T21:37:00.188929+00:00"
+      "last_checked_at": "2026-12-24T01:52:31.980674+00:00"
     },
     "a9b85857fe22bc634063d317bcc3e42e281e380c": {
       "name": "Reina Sophia Residence",
@@ -4607,7 +4601,7 @@
         "https://bhhsaruba.com/listings/reina-sophia-residence"
       ],
       "last_seen_at": "2026-10-06T03:59:06.287681+00:00",
-      "last_checked_at": "2026-12-23T21:36:56.237110+00:00"
+      "last_checked_at": "2026-12-24T01:52:28.631863+00:00"
     },
     "3ee6a7a0b88cf5521ffa4b498f9b3c399583cb20": {
       "name": "Sabana Basora 89",
@@ -4634,7 +4628,7 @@
       "detail_checked_at": "2026-11-08T08:06:40.297092+00:00",
       "detail_status": "ok",
       "history_key": "3ee6a7a0b88cf5521ffa4b498f9b3c399583cb20",
-      "last_seen_at": "2026-12-23T21:36:18.353378+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540211+00:00"
     },
     "5bf7f730f7e722937a01af3e46bba7d33c2f13b0": {
       "name": "Sabana Basora Noord 148",
@@ -4660,7 +4654,7 @@
       "aliases": [
         "https://bhhsaruba.com/listings/sabana-basora-noord-148"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.353426+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540252+00:00"
     },
     "f46ff018ff8d31f2843b953fd840cb589774a8a4": {
       "name": "San Nicolas Villa",
@@ -4687,7 +4681,7 @@
       "detail_checked_at": "2026-11-08T17:17:16.788817+00:00",
       "detail_status": "ok",
       "history_key": "f46ff018ff8d31f2843b953fd840cb589774a8a4",
-      "last_seen_at": "2026-12-23T21:36:18.353806+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540775+00:00"
     },
     "86bbd913b3a27dab10aa15e6aa6e1eca2a175400": {
       "name": "Santa Cruz 230",
@@ -4726,7 +4720,7 @@
       "detail_checked_at": "2026-11-08T17:17:16.789742+00:00",
       "detail_status": "ok",
       "history_key": "86bbd913b3a27dab10aa15e6aa6e1eca2a175400",
-      "last_seen_at": "2026-12-23T21:36:18.353851+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540815+00:00"
     },
     "dc874c61b08eb622d121043dd525884f7fbf7178": {
       "name": "Santa Helenastraat 13",
@@ -4766,7 +4760,7 @@
         "https://bhhsaruba.com/listings/santa-helenastraat-13"
       ],
       "last_seen_at": "2026-12-13T03:23:41.831190+00:00",
-      "last_checked_at": "2026-12-23T21:36:54.343809+00:00"
+      "last_checked_at": "2026-12-24T01:52:27.032610+00:00"
     },
     "40d8e4e80cbb61b44d6f84828a6c5558b63fd5d9": {
       "name": "Seroe Janchi 120—Modern Property",
@@ -4827,7 +4821,7 @@
         "https://arubalistings.com/sale/santa-cruz/land-lease-1969-shete-19",
         "https://bhhsaruba.com/listings/shete-19"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.354622+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541266+00:00"
     },
     "8ab64085763567d1d4b97cb643a3c57d1128eab6": {
       "name": "Spacious Family Home - Hooiberg 18",
@@ -4854,7 +4848,7 @@
         "https://www.objective-realty.com/properties/spacious-family-home-hooiberg-18"
       ],
       "last_seen_at": "2026-11-19T17:44:47.506892+00:00",
-      "last_checked_at": "2026-12-23T21:37:09.142184+00:00"
+      "last_checked_at": "2026-12-24T01:52:38.302776+00:00"
     },
     "2e8e0384653a27cba57cc3c3dd564cf4d11e5a64": {
       "name": "Spacious Family Retreat with Gazebo & Outdoor Living in Oranjestad",
@@ -4880,34 +4874,40 @@
       "aliases": [
         "https://rogaruba.com/listings/Spacious-Family-Retreat-with-Gazebo-&-Outdoor-Living-in-Oranjestad"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.354853+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541403+00:00"
     },
     "48a04edada97cf6f0a97ab5618bdb1674e63bb29": {
       "name": "Wayaca Duplex Property – For Sale",
-      "url": "https://hkgrealestatearuba.com/property/wayaca-duplex-property-for-sale/",
+      "url": "https://arubalistings.com/sale/wayaca/house-2753-wayaca-duplex-property-for-sale",
       "price": 625000.0,
       "location": "Wayaca",
       "type": "House",
       "beds": "4",
-      "baths": "3",
-      "size": "240 m2",
+      "baths": "2",
+      "size": "240 m²",
       "building_area": "240 m²",
       "land_area": "",
-      "image": "https://hkgrealestatearuba.com/wp-content/uploads/2026/05/Image-55-584x438.jpg",
-      "description": "For Sale Residential For Sale $625,000 Beds: 4 Baths: 3 240 m2",
-      "source": "HKG Real Estate Aruba",
+      "image": "https://arubalistings.com/storage/app/uploads/public/6a7/8cf/1ec/6a78cf1ec2169673025188.webp",
+      "description": "Wayaca Duplex Property – For Sale Price: $625,000 USD | AWG 1,112,500 Ownership: Eigendom (Full Ownership) Land Size: 700 m² Built-Up Area: 240 m² Located in the",
+      "source": "Aruba Listings",
       "mls": "",
       "status": "available",
       "detected_at": "2026-10-01T04:55:29.530243+00:00",
-      "source_type": "direct_broker",
+      "broker": "HKG Real Estate Aruba",
+      "source_type": "aggregator",
+      "development_evidence": [
+        {
+          "label": "Ownership",
+          "excerpt": "ayaca Duplex Property – For Sale Price: $625,000 USD | AWG 1,112,500 Ownership: Eigendom (Full Ownership) Land Size: 700 m² Built-Up Area: 240 m² Located in the",
+          "url": "https://arubalistings.com/sale/wayaca/house-2753-wayaca-duplex-property-for-sale"
+        }
+      ],
+      "history_key": "48a04edada97cf6f0a97ab5618bdb1674e63bb29",
       "aliases": [
         "https://arubalistings.com/sale/wayaca/house-2753-wayaca-duplex-property-for-sale",
         "https://hkgrealestatearuba.com/property/wayaca-duplex-property-for-sale"
       ],
-      "detail_checked_at": "2026-12-23T09:14:12.694658+00:00",
-      "detail_status": "unavailable",
-      "history_key": "48a04edada97cf6f0a97ab5618bdb1674e63bb29",
-      "last_seen_at": "2026-12-23T21:36:18.355479+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.547486+00:00"
     },
     "cb2ec16468e8bea6e8a4d561de96d28dde0d9e74": {
       "name": "2 Bedroom Townhouse for Sale in Noord, Aruba – $299,000",
@@ -4933,7 +4933,7 @@
       "aliases": [
         "https://www.mpgaruba.com/property/residential-641-2-bedroom-townhouse-for-sale-in-noord-aruba-299000"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.347121+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.535994+00:00"
     },
     "3c17bb11c71f3227deaa75d699f462e3666d2352": {
       "name": "Fixer upper for sale with appartment in San Nicolas",
@@ -4997,7 +4997,7 @@
       "aliases": [
         "https://www.mpgaruba.com/property/property-land-531-property-land-at-morgenster"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.352889+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539813+00:00"
     },
     "e7d9c0af521709c0f60ea4f8f38ef0850d566fad": {
       "name": "Stylish Duplex Home in Noord",
@@ -5023,7 +5023,7 @@
       "aliases": [
         "https://www.mpgaruba.com/property/residential-647-stylish-duplex-home-in-noord"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.354903+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541447+00:00"
     },
     "6e1ca4a99428556455a8e3a30acac31149c78c56": {
       "name": "Villa Baranca 19",
@@ -5049,7 +5049,7 @@
       "aliases": [
         "https://www.mpgaruba.com/property/residential-620-villa-baranca-19"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.355280+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541658+00:00"
     },
     "ed33a8d2b3b94dcf31dff2d55a0857aa05d7506b": {
       "name": "Bakval 3A – For sale Home",
@@ -5325,34 +5325,35 @@
         "https://kw-aruba.com/listings/montana-townhouses-30-j"
       ],
       "last_seen_at": "2026-12-22T03:32:48.729699+00:00",
-      "last_checked_at": "2026-12-23T21:36:27.000068+00:00"
+      "last_checked_at": "2026-12-24T01:52:05.647598+00:00"
     },
     "e055d48665f73398075085015459c44345dc8f0a": {
-      "name": "7 Studio Apartments in Moko",
-      "url": "https://www.arubabrokers.com/property/7-studio-apartments-in-moko/",
+      "name": "7 Studio Apartments for Sale in Moko Aruba",
+      "url": "https://jzrealtyaruba.com/for-sale/7-studio-apartments-moko-aruba-for-sale/",
       "price": 695000.0,
       "location": "Moko, Catiri, Aruba, Netherlands",
       "type": "Apartment Complex",
       "beds": "7",
       "baths": "7",
-      "size": "7 m2",
+      "size": "252 m²",
       "building_area": "252 m²",
       "land_area": "",
-      "image": "https://www.arubabrokers.com/wp-content/uploads/2024/07/WhatsApp-Image-2024-07-08-at-1.29.11-PM-4-1-850x550.jpeg",
-      "description": "Condos/Apartments For Sale $ 695,000 Condos/Apartments Moko, Catiri, Aruba, Netherlands Beds: 7 Baths: 7 m2: 750 Geremi Halley 2 years ago",
-      "source": "Aruba Brokers",
+      "image": "https://jzrealtyaruba.com/wp-content/uploads/2026/05/7-studio-apartments-bedroom-air-conditioning-aruba-real-estate-for-sale-584x438.jpg",
+      "description": "For Sale For Sale $695,000 Moko, Catiri, Aruba, Netherlands Beds: 7 Baths: 7 252 m²",
+      "source": "JZ Realty Aruba",
       "mls": "",
       "status": "available",
       "detected_at": "2026-10-04T22:33:03.830340+00:00",
       "source_type": "direct_broker",
-      "detail_checked_at": "2026-12-22T22:29:49.113573+00:00",
+      "detail_checked_at": "2026-12-24T01:51:40.492657+00:00",
       "detail_status": "unavailable",
+      "detail_error": "HTTPSConnectionPool(host='jzrealtyaruba.com', port=443): Read timed out. (read timeout=8)",
       "history_key": "e055d48665f73398075085015459c44345dc8f0a",
       "aliases": [
         "https://jzrealtyaruba.com/for-sale/7-studio-apartments-moko-aruba-for-sale",
         "https://www.arubabrokers.com/property/7-studio-apartments-in-moko"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.347316+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536148+00:00"
     },
     "bb317841e3f15c2a089afb458371e767d0b19d7c": {
       "name": "Alto Vista 52 G - Villa Sofia",
@@ -5386,7 +5387,7 @@
       "detail_checked_at": "2026-10-11T23:18:46.178642+00:00",
       "detail_status": "ok",
       "history_key": "bb317841e3f15c2a089afb458371e767d0b19d7c",
-      "last_seen_at": "2026-12-23T21:36:18.347417+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536194+00:00"
     },
     "f7eb6c50950b7e04828b4abed3eb242b3b1a2427": {
       "name": "For Sale | Santa Cruz 360",
@@ -5439,7 +5440,7 @@
       "detail_checked_at": "2026-10-13T05:48:09.779655+00:00",
       "detail_status": "unavailable",
       "history_key": "bc48ea0f55aaf5a818037045f74fd162560b5f48",
-      "last_seen_at": "2026-12-23T21:36:18.349556+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537501+00:00"
     },
     "c58f2352d45b1f4e8a7d96ced733c6d43618d24c": {
       "name": "Home at Kas Paloma",
@@ -5472,7 +5473,7 @@
       "aliases": [
         "https://bhhsaruba.com/listings/home-at-kas-paloma"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.349650+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537587+00:00"
     },
     "7a0f91c5e6c2e6c1924576d55a993ed286879d30": {
       "name": "Home in Turibana For Sale",
@@ -5524,7 +5525,7 @@
       "aliases": [
         "https://www.mpgaruba.com/property/residential-636-kas-paloma"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.350017+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537775+00:00"
     },
     "7d817c412fdef15726652aeb11b1c68fd9911fc5": {
       "name": "Koeri Boeri Land",
@@ -5550,7 +5551,7 @@
       "aliases": [
         "https://rogaruba.com/listings/koeri-boeri-commercial-land"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.350155+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537895+00:00"
     },
     "69c034eea7615e4b0aa3e97c973fbddbeea5862c": {
       "name": "Matadera 19 J",
@@ -5583,7 +5584,7 @@
       "aliases": [
         "https://bhhsaruba.com/listings/matadera-19-j"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.350661+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538149+00:00"
     },
     "9f1f7592853a983645d61ca3943d5ba9517558a9": {
       "name": "Modern 4-bedroom Home for Sale in the Heart of Paradera",
@@ -5609,7 +5610,7 @@
       "aliases": [
         "https://arubapalmsrealtors.com/properties/modern-4-bedroom-home-for-sale-in-the-heart-of-paradera"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.350802+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538269+00:00"
     },
     "55ca586f35e0a3c35428ac0a8ed7eff540677697": {
       "name": "Noord 2482 m2",
@@ -5643,7 +5644,7 @@
       "detail_checked_at": "2026-10-12T02:00:59.695004+00:00",
       "detail_status": "ok",
       "history_key": "55ca586f35e0a3c35428ac0a8ed7eff540677697",
-      "last_seen_at": "2026-12-23T21:36:18.351429+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538646+00:00"
     },
     "228e9d0bb4256db47c30646fb1d4158d6f496209": {
       "name": "Noord 98 W",
@@ -5677,7 +5678,7 @@
       "detail_checked_at": "2026-10-12T03:00:11.890257+00:00",
       "detail_status": "ok",
       "history_key": "228e9d0bb4256db47c30646fb1d4158d6f496209",
-      "last_seen_at": "2026-12-23T21:36:18.351478+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538699+00:00"
     },
     "21182bd3d0b09c959a6c820ce1b4066a5258c97e": {
       "name": "Nuñe 16 - J Paradera (Paradera) Single Family Homes",
@@ -5737,7 +5738,7 @@
         "https://arubalistings.com/sale/noord/house-2030-opal-114",
         "https://bhhsaruba.com/listings/opal-114"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.351763+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538943+00:00"
     },
     "60cf454e124a84a427f43d2599ad195554751428": {
       "name": "Palm Beach 74",
@@ -5764,7 +5765,7 @@
       "detail_checked_at": "2026-11-25T20:45:38.283654+00:00",
       "detail_status": "unavailable",
       "history_key": "60cf454e124a84a427f43d2599ad195554751428",
-      "last_seen_at": "2026-12-23T21:36:18.352000+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539149+00:00"
     },
     "8f0f66e2723f2556bd7e9cee9a53d8aae3a0f7c7": {
       "name": "Paradera 227 Paradera (Paradera) Single Family Homes",
@@ -5816,7 +5817,7 @@
       "aliases": [
         "https://arubapalmsrealtors.com/properties/oranjestad-3-bedroom-spacious-family-home-with-an-apartment-for-sale"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.352052+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539191+00:00"
     },
     "6c3968fe663465b9e676fd71ffd1de07e517d506": {
       "name": "Paseo de Playa lot 26 - Incl. building plans for luxury villa - Tierra del Sol",
@@ -5843,7 +5844,7 @@
       "detail_checked_at": "2026-10-13T16:41:57.341112+00:00",
       "detail_status": "unavailable",
       "history_key": "6c3968fe663465b9e676fd71ffd1de07e517d506",
-      "last_seen_at": "2026-12-23T21:36:18.352148+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539233+00:00"
     },
     "296f9272365323168927af922dee5f2dd7885476": {
       "name": "Ponton Full ownership Land",
@@ -5881,7 +5882,7 @@
       "aliases": [
         "https://www.mpgaruba.com/property/property-land-644-ponton-full-ownership-land"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.352398+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539432+00:00"
     },
     "55d5640310fb3e711c9715aa4090cd95ba9f1b67": {
       "name": "Ponton property land",
@@ -5919,7 +5920,7 @@
       "aliases": [
         "https://www.mpgaruba.com/property/property-land-381-ponton-property-land"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.352446+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539474+00:00"
     },
     "6210ba8b92d5c1b169f3793e0be6d4dc3a1004c9": {
       "name": "Rooi Bosal 24E",
@@ -5946,7 +5947,7 @@
       "detail_checked_at": "2026-11-25T22:47:49.469174+00:00",
       "detail_status": "unavailable",
       "history_key": "6210ba8b92d5c1b169f3793e0be6d4dc3a1004c9",
-      "last_seen_at": "2026-12-23T21:36:18.353123+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540014+00:00"
     },
     "0f8fc65430fbe0971bc787233a6e2856671e81f1": {
       "name": "San Barbola 63",
@@ -6006,7 +6007,7 @@
         "https://bhhsaruba.com/listings/seneblar1"
       ],
       "last_seen_at": "2026-10-16T22:32:19.717530+00:00",
-      "last_checked_at": "2026-12-23T21:36:53.299022+00:00"
+      "last_checked_at": "2026-12-24T01:52:26.150120+00:00"
     },
     "959ded0621ecf61ae33fdd1b856d969408ae4956": {
       "name": "Seroe Biento 2",
@@ -6033,7 +6034,7 @@
       "detail_checked_at": "2026-11-26T04:32:22.262776+00:00",
       "detail_status": "unavailable",
       "history_key": "959ded0621ecf61ae33fdd1b856d969408ae4956",
-      "last_seen_at": "2026-12-23T21:36:18.354429+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541096+00:00"
     },
     "d719da90cc0401546284d5208f5ce72eb2667c58": {
       "name": "Seroe Blanco 165 - A Sero Blanco (Oranjestad West) Single Family Homes",
@@ -6086,7 +6087,7 @@
         "https://rogaruba.com/listings/Spacious-Family-Home-with-Separate-Apartment-in-Wayaca-Residence"
       ],
       "last_seen_at": "2026-10-06T03:59:06.289515+00:00",
-      "last_checked_at": "2026-12-23T21:37:00.186724+00:00"
+      "last_checked_at": "2026-12-24T01:52:31.978823+00:00"
     },
     "cc357cfd0cad00a8969da3cc81a43540d24faa7b": {
       "name": "Tanki Leendert 2995 m2",
@@ -6120,7 +6121,7 @@
       "detail_checked_at": "2026-10-12T05:26:22.294976+00:00",
       "detail_status": "ok",
       "history_key": "cc357cfd0cad00a8969da3cc81a43540d24faa7b",
-      "last_seen_at": "2026-12-23T21:36:18.355091+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541533+00:00"
     },
     "6b3572a4eb232621c770bf0e1d246568c7d1c065": {
       "name": "Villa Sabana Líber 13 H, Noord Aruba with a Pool!",
@@ -6146,7 +6147,7 @@
       "aliases": [
         "https://www.mpgaruba.com/property/residential-655-villa-sabana-liber-13-h-noord-aruba-with-a-pool"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.355340+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541716+00:00"
     },
     "d0ff004a84f1028b4e0aa3699b93b9359c7525c0": {
       "name": "Matadera Land",
@@ -6251,7 +6252,7 @@
       "detail_checked_at": "2026-10-10T06:39:36.288366+00:00",
       "detail_status": "unavailable",
       "history_key": "0b2c4598784c28e82dab2a1401b3b79179104c21",
-      "last_seen_at": "2026-12-23T21:36:18.349602+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537543+00:00"
     },
     "b5718329fa4cc9d514dc61e442ce6dfcbeca9272": {
       "name": "Sero Preto 8 - B Other (San Nicolas) Single Family Homes",
@@ -6303,7 +6304,7 @@
       "aliases": [
         "https://arubarealestatebrokers.com/property/for-sale-3-bedroom-home-with-pool-in-bloemond"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.347248+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536054+00:00"
     },
     "e37ff6daf14e1bf9642e16803b6947f589ba4182": {
       "name": "Avenida Milio Croes 91",
@@ -6440,7 +6441,7 @@
       "aliases": [
         "https://altovistarealestate.com/properties/666-Address-not-available"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.352591+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539555+00:00"
     },
     "c0cb04a5f82f09d77271b3d26086608e167ffb1b": {
       "name": "Commercial Property With Apartments in San Nicolas, (New Listing’26)",
@@ -6499,7 +6500,7 @@
       "aliases": [
         "https://jzrealtyaruba.com/for-sale/container-house-santa-cruz-for-sale"
       ],
-      "last_seen_at": "2026-12-23T18:17:46.492244+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536969+00:00"
     },
     "fc175cfb0a8d0d9df58d2c2cac9ace530368be07": {
       "name": "Elegant 3-Bedroom Villa in Palma Real, Poolside Living in Palm Beach",
@@ -6584,7 +6585,7 @@
       "aliases": [
         "https://altovistarealestate.com/properties/514-Rooi-Kochi-Aruba-34-C"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.348968+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537180+00:00"
     },
     "bac0239d5cdf6c1dad03fb91f50839c6c61445f1": {
       "name": "Five Minutes from Eagle Beach, 3BR Home in Noord!",
@@ -6611,7 +6612,7 @@
         "https://arubarealestatebrokers.com/property/live-minutes-from-eagle-beach-3br-home-in-noord",
         "https://arubarealestatebrokers.com/property/live-minutes-from-eagle-beach-3br-home-in-noord-2"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.349016+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537222+00:00"
     },
     "e49a2bbda7a8b5ab551753bfc97464bcdc44cd89": {
       "name": "Fixer Upper · Large 4 Bedroom Home with 3 Rental Apartments in Rooi Bosal - AWG 850,000",
@@ -6686,7 +6687,7 @@
         "https://bold.realestate/properties/full-ownership-land-in-moko"
       ],
       "last_seen_at": "2026-10-20T12:16:46.195287+00:00",
-      "last_checked_at": "2026-12-23T21:37:16.521396+00:00"
+      "last_checked_at": "2026-12-24T01:52:43.876518+00:00"
     },
     "efcc3af93a35a148d18bb6efca69ec37c35b944f": {
       "name": "Guido Gizellestraat 4A and 6 House and Land",
@@ -6892,7 +6893,7 @@
       "aliases": [
         "https://www.casyestilo.com/properties-1/la-colina-28-lot"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.350251+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538024+00:00"
     },
     "eeee4d85353ba3e6bd678e1e04354107deb39322": {
       "name": "LAND FOR SALE IN TANKI LEENDERT",
@@ -6944,7 +6945,7 @@
       "aliases": [
         "https://altovistarealestate.com/properties/137-Shaba-Aruba"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.350378+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538066+00:00"
     },
     "58cc953714a1b4b79a9dbf9cb876535536edaa7f": {
       "name": "Luxury Living in Palma Real, 2-Bedroom Villa with Prime Location",
@@ -6996,7 +6997,7 @@
       "aliases": [
         "https://kermitaruba.com/property/montana-23-noord-aruba"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.350945+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538394+00:00"
     },
     "2f522788eba5bd94198b3c6505af488dc6c45e71": {
       "name": "Multi-Unit Residential Property-Tanki Leendert 59E",
@@ -7023,7 +7024,7 @@
       "detail_checked_at": "2026-12-21T15:30:00.617413+00:00",
       "detail_status": "unavailable",
       "history_key": "2f522788eba5bd94198b3c6505af488dc6c45e71",
-      "last_seen_at": "2026-12-23T21:36:18.350997+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538439+00:00"
     },
     "cce129a58759b3029eeccb4699d8d29323dac612": {
       "name": "Property Land Santa Cruz",
@@ -7075,7 +7076,7 @@
       "aliases": [
         "https://altovistarealestate.com/properties/609-Kibrahachastraat"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.353030+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539934+00:00"
     },
     "0908974c62f668efb14fa325d11ab80d2dc24bda": {
       "name": "Property land for sale-Morgenster",
@@ -7113,7 +7114,7 @@
       "aliases": [
         "https://altovistarealestate.com/properties/637-Address-not-available"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.353077+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539974+00:00"
     },
     "9ede8d2bf880d05704ceb6763bde4ba098db4df1": {
       "name": "Sabana Liber 32 – Land Development Opportunity in Noord",
@@ -7269,7 +7270,7 @@
       "aliases": [
         "https://kermitaruba.com/property/nijhoffstraat-san-nicolaas-just-became-one-to-watch"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.354804+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541358+00:00"
     },
     "881c21969a50b44f248100bb4a182aa4c123616a": {
       "name": "121 Tanki Leendert, Oranjestad, Oranjestad",
@@ -7429,7 +7430,7 @@
       "detail_checked_at": "2026-10-14T06:10:07.184840+00:00",
       "detail_status": "unavailable",
       "history_key": "0a47a2505f32bdb30bba9914cc09b14e3ae41b1f",
-      "last_seen_at": "2026-12-23T21:36:18.347802+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536401+00:00"
     },
     "9587a5c3b691d050003b8c97960de3357d7800b0": {
       "name": "Bushiri House with 4 apartment",
@@ -7572,7 +7573,7 @@
         "https://arubalistings.com/sale/oranjestad/house-3723-casa-cayena"
       ],
       "last_seen_at": "2026-11-25T13:42:01.950514+00:00",
-      "last_checked_at": "2026-12-23T21:36:24.082616+00:00"
+      "last_checked_at": "2026-12-24T01:52:03.189104+00:00"
     },
     "51d054bbfa88e5fd621c7df9439edacabc67aec7": {
       "name": "Home at Rooi Taki 3",
@@ -7636,7 +7637,7 @@
       "aliases": [
         "https://altovistarealestate.com/properties/527-Cas-Paloma-18-B"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.350066+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537819+00:00"
     },
     "e3d2a3821e67465122a8c6e97dccb5857e3e0402": {
       "name": "Land in Cura Cabai",
@@ -7985,7 +7986,7 @@
       "detail_checked_at": "2026-10-12T09:14:31.541048+00:00",
       "detail_status": "unavailable",
       "history_key": "0ea65a22294054a6142046b0562a628e95fd50ff",
-      "last_seen_at": "2026-12-23T21:36:18.353993+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540898+00:00"
     },
     "4f86b6311532abb333382f349701893b15b57fa1": {
       "name": "Savaneta 333",
@@ -8012,7 +8013,7 @@
         "https://www.ccrealestatearuba.com/properties-1/savaneta-294",
         "https://www.ccrealestatearuba.com/properties-1/savaneta-333"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.360778+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546269+00:00"
     },
     "d2183d07299a37e031003279895832b63fb3ad55": {
       "name": "St. John I 1 Bedroom Unit - Caribbean Town",
@@ -8064,7 +8065,7 @@
         "https://arubalistings.com/sale/noord/house-2519-tanki-flip-14-g-noord-next-to-the-main-road",
         "https://www.ccrealestatearuba.com/properties-1/tanki-flip-14-g%2C-noord%2C-next-to-the-main-road"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.361417+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546855+00:00"
     },
     "b738382f43cc6727ecd851c75f6286466e8246c2": {
       "name": "Tanki Leendert 143-L, Noord",
@@ -8090,7 +8091,7 @@
         "https://arubalistings.com/sale/noord/house-2525-tanki-leendert-143-l-noord",
         "https://www.ccrealestatearuba.com/properties-1/tanki-leendert-143-l%2C-noord"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.361465+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546896+00:00"
     },
     "ade272c511d82e7cce9618381e6b4aa66cc05957": {
       "name": "Wayaca 151",
@@ -8204,7 +8205,7 @@
         "https://arubalistings.com/sale/san-nicolas/house-2488-caya-haarlem-19-san-nicolaas",
         "https://www.ccrealestatearuba.com/properties-1/caya-haarlem-19%2C-san-nicolaas"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.356797+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542870+00:00"
     },
     "12927579cf5ad81938990886e34dd4167fc18894": {
       "name": "Port Au Prince 2 Bedroom Unit - Caribbean Town",
@@ -8826,7 +8827,7 @@
         "https://arubalistings.com/sale/noord/land-freehold-2820-prime-lot-in-noord",
         "https://realestatearuba.com/property-details/230265PP"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.359865+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545476+00:00"
     },
     "d9aa68aad7047dd1e4fe748343b9b7855084e288": {
       "name": "Prime lots in Ponton",
@@ -8919,7 +8920,7 @@
       "aliases": [
         "https://arubalistings.com/sale/oranjestad/condominium-2251-harbour-house-610"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357994+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543884+00:00"
     },
     "f86c9f5d0a81ebd1ca7d98eae85e2dc3bf8934a8": {
       "name": "Spacious Family Retreat with Gazebo & Outdoor Living in Oranjestad",
@@ -8953,7 +8954,7 @@
       "aliases": [
         "https://arubalistings.com/sale/oranjestad/house-29-spacious-family-retreat-with-gazebo-outdoor-living-in-oranjestad"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.361368+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546771+00:00"
     },
     "d8fa6b710268f7896ac5a573f952cc85a62284fe": {
       "name": "For Sale – Property Land in Purun, Aruba",
@@ -8992,7 +8993,7 @@
       "aliases": [
         "https://arubalistings.com/sale/tanki-leendert/land-freehold-2270-for-sale-property-land-in-purun-aruba"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357668+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543587+00:00"
     },
     "365870798f52257df4cd8f192919c9eb457fbf44": {
       "name": "Land for Sale Ponton (Building Permit Approved)",
@@ -9098,7 +9099,7 @@
       "aliases": [
         "https://arubalistings.com/sale/paradera/house-3667-nune-16-j"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.359394+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545054+00:00"
     },
     "6f1a2c355d3469650a3959696c2ae7fc4f2067ce": {
       "name": "San Fuego full ownership land 1348m2",
@@ -9136,7 +9137,7 @@
         "https://arubalistings.com/sale/santa-cruz/land-3688-san-fuego-full-ownership-land-1348m2",
         "https://arubalistings.com/sale/santa-cruz/land-3843-san-fuego-full-ownership-land-1348m2"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.360590+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546107+00:00"
     },
     "b7d333571fce704894fbd1436a132aa2f32bf1e6": {
       "name": "Beautiful 3-Bedroom Townhouse at Gold Coast Aruba – Diamante 90",
@@ -9163,7 +9164,7 @@
       "aliases": [
         "https://arubalistings.com/sale/malmok/condominium-2719-beautiful-3-bedroom-townhouse-at-gold-coast-aruba-diamante-90"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.356107+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542256+00:00"
     },
     "948633568f9c36f5430e1354ce87c8cddb9a898a": {
       "name": "Charming 2-Bedroom Townhouse in Gold Coast – Diamante 52",
@@ -9193,7 +9194,7 @@
         "https://arubalistings.com/sale/malmok/condominium-2699-charming-2-bedroom-townhouse-in-gold-coast-diamante-52"
       ],
       "last_seen_at": "2026-10-28T08:27:38.265108+00:00",
-      "last_checked_at": "2026-12-23T21:36:36.479902+00:00"
+      "last_checked_at": "2026-12-24T01:52:13.671871+00:00"
     },
     "6f205f70a909213d00219c8b81b703c3850bab44": {
       "name": "For Sale | Charming 2-Story Home in Turibana",
@@ -9250,7 +9251,7 @@
       "aliases": [
         "https://arubalistings.com/sale/oranjestad/house-3651-sero-blanco-209"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.360922+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546385+00:00"
     },
     "6aca66fb1e0fb3a761bcb3ec8eed34a57699a7c9": {
       "name": "Jamanota 18",
@@ -9277,7 +9278,7 @@
       "aliases": [
         "https://arubalistings.com/sale/santa-cruz/house-23-jamanota-18"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.358188+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544044+00:00"
     },
     "cdf3b1aed09aac3b8d887333edd4f5f8649d259f": {
       "name": "CASA Modanza",
@@ -9394,7 +9395,7 @@
         "https://arubalistings.com/sale/oranjestad/land-freehold-1657-primavera-86"
       ],
       "last_seen_at": "2026-10-28T15:21:15.896932+00:00",
-      "last_checked_at": "2026-12-23T21:36:33.575117+00:00"
+      "last_checked_at": "2026-12-24T01:52:11.212219+00:00"
     },
     "4e4ccfcef3fbc3d5067ea9b592ea470f4e49f53c": {
       "name": "Seroe Biento 25 B",
@@ -9494,7 +9495,7 @@
       "aliases": [
         "https://arubalistings.com/sale/malmok/land-freehold-2315-build-ready-property-land-in-malmok-with-views-of-the-salina-mins-from-malmok-arashi-beach"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.356405+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542499+00:00"
     },
     "4bfd7470153d49379f96fea1bd97b97dd034a9ac": {
       "name": "Savaneta 81L",
@@ -9666,7 +9667,7 @@
     },
     "4ff8018630c9f51c794d570b995ed13881dbf9f5": {
       "name": "Casibari Family Home",
-      "url": "https://hkgrealestatearuba.com/property/casibari-family-home/",
+      "url": "https://arubalistings.com/sale/piedra-plat/house-2833-casibari-family-home",
       "price": 610000.0,
       "location": "Piedra Plat",
       "type": "House",
@@ -9675,21 +9676,32 @@
       "size": "574 m2",
       "building_area": "",
       "land_area": "574 m²",
-      "image": "https://hkgrealestatearuba.com/wp-content/uploads/2026/06/Image-32-584x438.jpg",
-      "description": "For Sale Residential For Sale $610,000 Beds: 3 Baths: 2",
-      "source": "HKG Real Estate Aruba",
+      "image": "https://arubalistings.com/storage/app/uploads/public/6aa/17a/9d3/6aa17a9d3880e352497895.webp",
+      "description": "For Sale | Spacious Home in CasibariAsking Price: US$ 610,000 574 m2 Ownership Land/ Eigendom / New Pool in the makingLocated in the peaceful area of Casibari, this spaci",
+      "source": "Aruba Listings",
       "mls": "",
       "status": "available",
       "detected_at": "2026-10-07T09:43:41.492840+00:00",
-      "source_type": "direct_broker",
-      "detail_checked_at": "2026-12-22T22:29:49.114342+00:00",
-      "detail_status": "unavailable",
+      "broker": "HKG Real Estate Aruba",
+      "source_type": "aggregator",
+      "development_evidence": [
+        {
+          "label": "Ownership",
+          "excerpt": "or Sale | Spacious Home in CasibariAsking Price: US$ 610,000 574 m2 Ownership Land/ Eigendom / New Pool in the makingLocated in the peaceful area of Casibari, this spaci",
+          "url": "https://arubalistings.com/sale/piedra-plat/house-2833-casibari-family-home"
+        },
+        {
+          "label": "Ownership",
+          "excerpt": "or Sale | Spacious Home in CasibariAsking Price: US$ 610,000 574 m2 Ownership Land/ Eigendom / New Pool in the makingLocated in the peaceful area of Casibari, this spaci",
+          "url": "https://arubalistings.com/sale/piedra-plat/house-2833-casibari-family-home"
+        }
+      ],
       "history_key": "4ff8018630c9f51c794d570b995ed13881dbf9f5",
       "aliases": [
         "https://arubalistings.com/sale/piedra-plat/house-2833-casibari-family-home",
         "https://hkgrealestatearuba.com/property/casibari-family-home"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.348289+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542744+00:00"
     },
     "2897fc398d8d747d2ce54bcc4e464cc4ee75af5d": {
       "name": "Diamante 94, Gold Coast Aruba",
@@ -9827,7 +9839,7 @@
       "detail_checked_at": "2026-11-03T07:57:55.105257+00:00",
       "detail_status": "unavailable",
       "history_key": "b5c9df46775fc5dbbf38c639446a7d38c013ee51",
-      "last_seen_at": "2026-12-23T21:36:18.351271+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538520+00:00"
     },
     "bbae189d0914308e70e779eec7ec103218e819fa": {
       "name": "New-Build Townhouse with Private Pool in Noord • Unit B10",
@@ -9854,7 +9866,7 @@
       "detail_checked_at": "2026-11-03T15:57:47.443782+00:00",
       "detail_status": "unavailable",
       "history_key": "bbae189d0914308e70e779eec7ec103218e819fa",
-      "last_seen_at": "2026-12-23T21:36:18.351330+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538564+00:00"
     },
     "eee3488ba957e70c3ffbeed9a26c2e6d03ed3129": {
       "name": "Seroe Biento, Oranjestad, Oranjestad",
@@ -9983,7 +9995,7 @@
       "aliases": [
         "https://arubalistings.com/sale/paradera/land-3694-marawiel-1294m2-full-ownership-land"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.358859+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544594+00:00"
     },
     "336daaa613d32be3c677c45835e33b5f75577bf5": {
       "name": "Tamarijn 61-F, Paradera, Aruba, Paradera, Aruba",
@@ -10047,7 +10059,7 @@
       "aliases": [
         "https://rogaruba.com/listings/sero-pita-23"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.354276+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540979+00:00"
     },
     "32d478aefda2c2c5241454036c40b7d42079e399": {
       "name": "Tamarijn 61E, Paradera, Aruba, Paradera, Paradera",
@@ -10176,7 +10188,7 @@
         "https://www.objective-realty.com/properties/property-land-savaneta-937m2"
       ],
       "last_seen_at": "2026-11-19T17:44:47.438975+00:00",
-      "last_checked_at": "2026-12-23T21:37:08.905348+00:00"
+      "last_checked_at": "2026-12-24T01:52:38.100545+00:00"
     },
     "8a5c6d96dc7d6b8993c3b75e1a9623ee3989cbc2": {
       "name": "GXW3+6RQ, Noord, Aruba, Noord, Noord",
@@ -10325,7 +10337,7 @@
       "aliases": [
         "https://arubarealestatebrokers.com/property/affordable-luxury-awaits-modern-townhouses-for-sale"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.355616+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541837+00:00"
     },
     "319fddc642b45312db0cb64c06d3ebe9950ed9d4": {
       "name": "Opal 132, Noord, Aruba, Noord, Noord",
@@ -10398,7 +10410,7 @@
         "https://arubalistings.com/sale/rooi-santo/house-3730-opal-home-with-pool-rooftop",
         "https://bhhsaruba.com/listings/turnkey-home-opal-private-rooftop"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.351812+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538985+00:00"
     },
     "a946e4879db720b2431de87ebeee002ce2ce2993": {
       "name": "Savaneta Land",
@@ -10425,7 +10437,7 @@
         "https://kw-aruba.com/listings/savaneta-land"
       ],
       "last_seen_at": "2026-10-30T23:15:28.678862+00:00",
-      "last_checked_at": "2026-12-23T21:36:47.665937+00:00"
+      "last_checked_at": "2026-12-24T01:52:21.396950+00:00"
     },
     "2da852f2ee2441faff9d84b8bce7e49c1e5dea31": {
       "name": "Multi unit property for sale Weg Kustbatterij 21 A & B",
@@ -10452,7 +10464,7 @@
       "aliases": [
         "https://arubalistings.com/sale/san-nicolas/apartment-complex-2839-multi-unit-property-for-sale-weg-kustbatterij-21-a-b"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.359149+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544855+00:00"
     },
     "9734ea7fafa653d7c9c8850d676eb39341654261": {
       "name": "Seroe Blanco 45D",
@@ -10665,7 +10677,7 @@
       "detail_checked_at": "2026-10-16T23:46:51.780807+00:00",
       "detail_status": "unavailable",
       "history_key": "306b62d99e7972c59b263acfe33cdd11527003e0",
-      "last_seen_at": "2026-12-23T21:36:18.351860+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539027+00:00"
     },
     "43f6b4bced888d29f04a47bd2cf3000a47c43f4e": {
       "name": "Savaneta",
@@ -10691,7 +10703,7 @@
       "aliases": [
         "https://www.ccrealestatearuba.com/properties-1/noord-cura-cabai-52-savaneta"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.353944+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540855+00:00"
     },
     "7f6dda68994b5ade352c76b398cb36c9e6e34dbe": {
       "name": "Noord",
@@ -10720,7 +10732,7 @@
       "detail_checked_at": "2026-12-21T20:29:52.818971+00:00",
       "detail_status": "unavailable",
       "history_key": "7f6dda68994b5ade352c76b398cb36c9e6e34dbe",
-      "last_seen_at": "2026-12-23T21:36:18.351381+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538606+00:00"
     },
     "c9071f419226da8f4ab48287922518bd13f77fc1": {
       "name": "San Nicolaas",
@@ -10747,7 +10759,7 @@
         "https://www.ccrealestatearuba.com/properties-1/caya-haarlem-19-san-nicolaas",
         "https://www.realtor.com/international/aw/san-nicolaas-310121818585"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.353757+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540731+00:00"
     },
     "a1d65cd54f26e8f02afeb48b12405e1df32a5906": {
       "name": "Yoo Aruba",
@@ -10773,7 +10785,7 @@
       "aliases": [
         "https://benarubarealestate.com/sale/yoo-aruba"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.355568+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541795+00:00"
     },
     "89153e560353811381667b8adba9100bffc2ed9a": {
       "name": "Sero Preto 8-B",
@@ -10798,7 +10810,7 @@
       "aliases": [
         "https://arubalistings.com/sale/san-nicolas/house-3687-sero-preto-8-b"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.361017+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546465+00:00"
     },
     "866071faa2dd04378cd2201e89e3660c6b9f7787": {
       "name": "🌴 An Aruba Oasis Fully Renovated| $265K – No HOA",
@@ -11074,7 +11086,7 @@
         "https://arubalistings.com/sale/noord/house-267-alto-vista-120-e",
         "https://century21aruba.com/en/d/alto-vista-120-e-single-family-homes-for-sale-alto-vista-noord-1160600"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.355811+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542006+00:00"
     },
     "6c61df75fa8016d274ef1537f7166bdef6634651": {
       "name": "Rooi Prikichi Fixer Upper",
@@ -11100,7 +11112,7 @@
       "aliases": [
         "https://rogaruba.com/listings/rooi-prikichi-fixer-upper"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.353217+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540133+00:00"
     },
     "2d60618a24a7ee687f169d74d8af83d435fb7a4e": {
       "name": "3,746 m² Property Land with Authentic Cunucu House in Tanki Leendert",
@@ -11134,7 +11146,7 @@
       "aliases": [
         "https://arubalistings.com/sale/tanki-leendert/land-freehold-3760-3746-m2-property-land-with-authentic-cunucu-house-in-tanki-leendert"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.355716+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541925+00:00"
     },
     "4d647d54aebe3e1bda3e670e30a97731ced7fa8c": {
       "name": "Seroe Patrishi 36 - Z Paradera (Paradera) Single Family Homes",
@@ -11225,7 +11237,7 @@
         "https://www.mpgaruba.com/property/property-land-670-property-land-with-permits-at-zuidstraat-34"
       ],
       "last_seen_at": "2026-11-13T22:52:33.079762+00:00",
-      "last_checked_at": "2026-12-23T21:37:02.475142+00:00"
+      "last_checked_at": "2026-12-24T01:52:32.602886+00:00"
     },
     "7dc123e35e66e9e9f5d4776d6792c3759571d81c": {
       "name": "Matadera 9-U | Fixer-Upper Property for Sale in Aruba",
@@ -11250,7 +11262,7 @@
       "aliases": [
         "https://arubalistings.com/sale/sabana-liber/house-632-matadera-9-u-fixer-upper-property-for-sale-in-aruba"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.359004+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544731+00:00"
     },
     "f3d8591ea70edbbe2619ebbe8062388be82f2895": {
       "name": "Noord, Napa Valley – Exquisite 2-Bedroom Duplex for Sale",
@@ -11276,7 +11288,7 @@
       "aliases": [
         "https://arubapalmsrealtors.com/properties/napa-valley-exquisite-2-bedroom-duplex-for-sale"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.351618+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538822+00:00"
     },
     "09bc64355c721e2521d5e9dde0cc3f92970320a9": {
       "name": "Noord, Napa Valley – Exquisite 2-Bedroom Duplex with Pool",
@@ -11302,7 +11314,7 @@
       "aliases": [
         "https://arubapalmsrealtors.com/properties/napa-valley-exquisite-2-bedroom-duplex-for-sale-2"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.351716+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538903+00:00"
     },
     "c188769e1210f6dbeb2ab93b8cf3879364b09fe4": {
       "name": "Kerkstraat 6, Oranjestad, Aruba, Oranjestad, Aruba",
@@ -11388,7 +11400,7 @@
         "https://arubalistings.com/sale/noord/house-2027-turibana-13e",
         "https://bhhsaruba.com/listings/turibana13e"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.355139+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541576+00:00"
     },
     "c2cdfd169817703326c8d310616495a9b0094829": {
       "name": "San Barbola 160, Oranjestad, Aruba, Oranjestad, Aruba",
@@ -11807,7 +11819,7 @@
       "aliases": [
         "https://arubapalmsrealtors.com/properties/oranjestad-modern-gated-community-inspired-by-arubas-culture-and-global-living-2"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.351909+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539070+00:00"
     },
     "c868d908e70863f2ea776e374e20760a7c860d81": {
       "name": "San Barbola 277, Oranjestad, Aruba, Oranjestad, Aruba",
@@ -12026,7 +12038,7 @@
       "detail_checked_at": "2026-11-07T17:03:08.115874+00:00",
       "detail_status": "ok",
       "history_key": "28d113d5230e8cefebfb443f52b94d0e5b833a34",
-      "last_seen_at": "2026-12-23T21:36:18.347467+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536237+00:00"
     },
     "e89e70115e17c9dbf76f1ba6960fd15a03551a01": {
       "name": "Brasil 2044m2/2204m2 Property land",
@@ -12053,7 +12065,7 @@
       "detail_checked_at": "2026-11-08T23:08:01.270447+00:00",
       "detail_status": "unavailable",
       "history_key": "e89e70115e17c9dbf76f1ba6960fd15a03551a01",
-      "last_seen_at": "2026-12-23T21:36:18.347852+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536445+00:00"
     },
     "204b1b2cd23bc9c5ac4add159ec665d1c320e8bb": {
       "name": "Bucutiweg 5",
@@ -12080,7 +12092,7 @@
       "detail_checked_at": "2026-11-08T23:08:01.270675+00:00",
       "detail_status": "unavailable",
       "history_key": "204b1b2cd23bc9c5ac4add159ec665d1c320e8bb",
-      "last_seen_at": "2026-12-23T21:36:18.347948+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536529+00:00"
     },
     "4f6f815978a491d53870369616f3416ace906fc7": {
       "name": "EXCLUSIVE FREEHOLD LAND FOR SALE – OPAL, ARUBA",
@@ -12107,7 +12119,7 @@
       "detail_checked_at": "2026-11-08T23:08:01.271883+00:00",
       "detail_status": "unavailable",
       "history_key": "4f6f815978a491d53870369616f3416ace906fc7",
-      "last_seen_at": "2026-12-23T21:36:18.348868+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537095+00:00"
     },
     "b15aba87a378661f4c596737125501abd1a0301c": {
       "name": "Exclusive Land Opportunity in Pavia Country Club Aruba",
@@ -12134,7 +12146,7 @@
       "detail_checked_at": "2026-11-08T23:08:01.272634+00:00",
       "detail_status": "unavailable",
       "history_key": "b15aba87a378661f4c596737125501abd1a0301c",
-      "last_seen_at": "2026-12-23T21:36:18.348918+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537136+00:00"
     },
     "565a17e7dd431a676676290c021adec34f9a0d89": {
       "name": "Full Ownership Land with Dwelling for Sale in Savaneta",
@@ -12161,7 +12173,7 @@
       "detail_checked_at": "2026-11-09T02:38:31.464207+00:00",
       "detail_status": "unavailable",
       "history_key": "565a17e7dd431a676676290c021adec34f9a0d89",
-      "last_seen_at": "2026-12-23T21:36:18.349422+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537371+00:00"
     },
     "1baabe4f1fde150ee5f32a2239c4de3acc70fd4a": {
       "name": "Monserat 18-F",
@@ -12188,7 +12200,7 @@
       "detail_checked_at": "2026-11-09T02:38:31.464533+00:00",
       "detail_status": "unavailable",
       "history_key": "1baabe4f1fde150ee5f32a2239c4de3acc70fd4a",
-      "last_seen_at": "2026-12-23T21:36:18.350896+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538351+00:00"
     },
     "b75e332bd64bd2f986a59126291f668c7f0fcefa": {
       "name": "Picaron 12",
@@ -12215,7 +12227,7 @@
       "detail_checked_at": "2026-11-09T02:38:31.465888+00:00",
       "detail_status": "unavailable",
       "history_key": "b75e332bd64bd2f986a59126291f668c7f0fcefa",
-      "last_seen_at": "2026-12-23T21:36:18.352349+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539390+00:00"
     },
     "16769ca3b501e9e6a462bd57a7564fd0e91dd6c3": {
       "name": "Full Ownership Land",
@@ -12243,7 +12255,7 @@
       "detail_checked_at": "2026-11-09T10:20:33.817039+00:00",
       "detail_status": "unavailable",
       "history_key": "16769ca3b501e9e6a462bd57a7564fd0e91dd6c3",
-      "last_seen_at": "2026-12-23T21:36:18.349374+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537325+00:00"
     },
     "c4fc18a0bbdb9f2098b84e0bf2b2538c5962e698": {
       "name": "Property Land Noord Cura Cabai",
@@ -12269,7 +12281,7 @@
       "aliases": [
         "https://remaxaruba.com/property/details/property-land-noord-cura-cabai"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.352789+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539768+00:00"
     },
     "d7d28c72429b267ac8a0b98a1de515d1052d290c": {
       "name": "San Barbola Residence 277",
@@ -12296,7 +12308,7 @@
       "detail_checked_at": "2026-11-09T20:53:04.614880+00:00",
       "detail_status": "unavailable",
       "history_key": "d7d28c72429b267ac8a0b98a1de515d1052d290c",
-      "last_seen_at": "2026-12-23T21:36:18.353661+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540617+00:00"
     },
     "703e2168ef11a77544709a59c7e2fb859c554cd2": {
       "name": "Seroe Alejandro 18-D",
@@ -12323,7 +12335,7 @@
       "detail_checked_at": "2026-11-10T11:01:05.162769+00:00",
       "detail_status": "unavailable",
       "history_key": "703e2168ef11a77544709a59c7e2fb859c554cd2",
-      "last_seen_at": "2026-12-23T21:36:18.354335+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541019+00:00"
     },
     "2a87da852a54ee29c35ab56449c8b18ad551b559": {
       "name": "Seroe Noka Property Land (4,068 m2 - Lot B)",
@@ -12350,7 +12362,7 @@
       "detail_checked_at": "2026-11-10T18:36:48.280180+00:00",
       "detail_status": "unavailable",
       "history_key": "2a87da852a54ee29c35ab56449c8b18ad551b559",
-      "last_seen_at": "2026-12-23T21:36:18.354522+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541175+00:00"
     },
     "e60e4cb2b03beab9f5780296d7f984580bb5d9e9": {
       "name": "Seroe Noka Property Land (4,068 m2- Lot A)",
@@ -12377,7 +12389,7 @@
       "detail_checked_at": "2026-11-10T23:42:34.338886+00:00",
       "detail_status": "unavailable",
       "history_key": "e60e4cb2b03beab9f5780296d7f984580bb5d9e9",
-      "last_seen_at": "2026-12-23T21:36:18.354571+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541216+00:00"
     },
     "93e4321d97e060276d9d82497d356441dd718af4": {
       "name": "2 Bedroom Townhouse for Sale in Noord, Aruba – $299,000",
@@ -12404,7 +12416,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/house-2201-2-bedroom-townhouse-for-sale-in-noord-aruba-299000"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.355664+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541880+00:00"
     },
     "4eeb509606e84c4fc81f0bf375a073dcaf6f7fa6": {
       "name": "Bakval 2A",
@@ -12432,7 +12444,7 @@
         "https://arubalistings.com/sale/noord/house-799-bakval-2a"
       ],
       "last_seen_at": "2026-11-23T03:18:24.944617+00:00",
-      "last_checked_at": "2026-12-23T21:36:32.283311+00:00"
+      "last_checked_at": "2026-12-24T01:52:10.116475+00:00"
     },
     "ae485b3e8edbe9a22b78b170dc04effb8c708f7a": {
       "name": "Barcadera 21-F",
@@ -12459,7 +12471,7 @@
       "aliases": [
         "https://arubalistings.com/sale/santa-cruz/villa-1807-barcadera-21-f"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.356009+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542172+00:00"
     },
     "278fd1542937f0a686127cb697c8b7251fa739ca": {
       "name": "Barcadera Private Estate | Spacious Home on a 1,313 m² Private Lot",
@@ -12486,7 +12498,7 @@
       "aliases": [
         "https://arubalistings.com/sale/oranjestad/house-2770-barcadera-private-estate-spacious-home-on-a-1313-m2-private-lot"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.356059+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542214+00:00"
     },
     "a770317c1b0844f4006b88c944e6d3ee3d02f796": {
       "name": "Boegoeroei 36-H, Noord",
@@ -12520,7 +12532,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/house-2523-boegoeroei-36-h-noord"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.356153+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542295+00:00"
     },
     "da99d02bce2880bf50710b3b2d2f3b076d56a0c8": {
       "name": "Bona Vista Hills full ownership land with distant ocean views",
@@ -12555,7 +12567,7 @@
         "https://arubalistings.com/sale/noord/land-3907-bona-vista-hills-full-ownership-land-with-distant-ocean-views",
         "https://arubalistings.com/sale/noord/land-freehold-245-bona-vista-hills-full-ownership-land-with-distant-ocean-views"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.356200+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542336+00:00"
     },
     "b4b860c8477e90375c0c915a63e9d0d6f5982ace": {
       "name": "Boylestraat #1.",
@@ -12582,7 +12594,7 @@
       "aliases": [
         "https://arubalistings.com/sale/oranjestad/house-2249-boylestraat-1"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.356246+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542376+00:00"
     },
     "01266435910861df3bb14e413a7d19d21f1485de": {
       "name": "Bubali, Noord – 4-Bedroom, 2-Bath Townhome",
@@ -12609,7 +12621,7 @@
       "aliases": [
         "https://arubalistings.com/sale/bubali/townhouse-3634-bubali-noord-4-bedroom-2-bath-townhome"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.356302+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542416+00:00"
     },
     "278dfd8f23c9797db8ac35fa71228fd11d030df6": {
       "name": "Bushiri DREAMS - full ownership lots",
@@ -12643,7 +12655,7 @@
       "aliases": [
         "https://arubalistings.com/sale/oranjestad/development-240-bushiri-dreams-full-ownership-lots"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.356499+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542576+00:00"
     },
     "c3400c15fa6b9a632cec1cba9fcdb9c54f1cc575": {
       "name": "CASA De Frances",
@@ -12676,7 +12688,7 @@
         "https://arubalistings.com/sale/oranjestad/house-3769-casa-de-frances"
       ],
       "last_seen_at": "2026-11-18T10:48:20.060349+00:00",
-      "last_checked_at": "2026-12-23T21:36:22.746820+00:00"
+      "last_checked_at": "2026-12-24T01:52:02.049330+00:00"
     },
     "77d990ab07fc84dbfcaed402ba2093f4b08c2b11": {
       "name": "CASA Tropicana",
@@ -12703,7 +12715,7 @@
       "aliases": [
         "https://arubalistings.com/sale/wayaca/house-3710-casa-tropicana"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.356646+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542708+00:00"
     },
     "45b3a01ca7a455ac4706bcdd2756830167a9b1ef": {
       "name": "Caya Juancho Kock 34",
@@ -12730,7 +12742,7 @@
       "aliases": [
         "https://arubalistings.com/sale/oranjestad/house-1957-caya-juancho-kock-34"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.356846+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542910+00:00"
     },
     "e44e264db137a5a7fddaac712dffad3eba37dcd8": {
       "name": "Charming 4-bedroom home in Savaneta",
@@ -12784,7 +12796,7 @@
       "aliases": [
         "https://arubalistings.com/sale/santa-cruz/house-2309-colina-sta-martha-home-with-studio-casita-on-728-m2-land-in-santa-cruz"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357001+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543037+00:00"
     },
     "a48f6452464ed927b45c065a46311a33141f7e49": {
       "name": "Cuquisastraat 30 A",
@@ -12809,7 +12821,7 @@
       "aliases": [
         "https://arubalistings.com/sale/oranjestad/house-2617-cuquisastraat-30-a"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357047+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543074+00:00"
     },
     "213815059496aeb8702e7a614c0749fa7fd8331b": {
       "name": "Curiburi Estates full ownership land Lot 4",
@@ -12834,7 +12846,7 @@
       "aliases": [
         "https://arubalistings.com/sale/paradera/land-freehold-251-curiburi-estates-full-ownership-land-lot-4"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357093+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543114+00:00"
     },
     "66a37c288c6e96f3574067a8fcd218bef7427af0": {
       "name": "Curiburi Estates full ownership land Lot 6",
@@ -12860,7 +12872,7 @@
         "https://arubalistings.com/sale/paradera/land-freehold-250-curiburi-estates-full-ownership-land-lot-6"
       ],
       "last_seen_at": "2026-11-24T00:55:16.310675+00:00",
-      "last_checked_at": "2026-12-23T21:36:34.881372+00:00"
+      "last_checked_at": "2026-12-24T01:52:12.317642+00:00"
     },
     "be6719e8e942a68b186aa416feaedd92f4c603be": {
       "name": "Curiburi Estates full ownership land Lot 8",
@@ -12885,7 +12897,7 @@
       "aliases": [
         "https://arubalistings.com/sale/paradera/land-freehold-248-curiburi-estates-full-ownership-land-lot-8"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357139+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543153+00:00"
     },
     "8b8fa5b72294eda5a2e001abb20dc25f1d1aa7e1": {
       "name": "Curiburi Estates full ownership land Lot 9",
@@ -12910,7 +12922,7 @@
       "aliases": [
         "https://arubalistings.com/sale/paradera/land-freehold-247-curiburi-estates-full-ownership-land-lot-9"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357185+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543192+00:00"
     },
     "aac5ed7a0ecfa39db7e2ef26867af12e75117b5e": {
       "name": "Diamante 151",
@@ -12935,7 +12947,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/house-2795-diamante-151"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357230+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543230+00:00"
     },
     "65478e1f0f1928ba408ef5bfb2ea01be702b77bc": {
       "name": "Eigendom Lot in Williamstraat, Oranjestad-West",
@@ -12972,7 +12984,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/land-3775-eigendom-lot-in-williamstraat-oranjestad-west"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357276+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543268+00:00"
     },
     "60865999306303cc7304dd2d61eec446d623d5bc": {
       "name": "Elegant 3-Bedroom Villa in Palma Real | Poolside Living in Palm Beach",
@@ -12997,7 +13009,7 @@
       "aliases": [
         "https://arubalistings.com/sale/palm-beach/house-2262-elegant-3-bedroom-villa-in-palma-real-poolside-living-in-palm-beach"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357334+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543308+00:00"
     },
     "6cd170034090cdd156b4e63beb2ca5d752c71306": {
       "name": "Executive Estate near the Beach",
@@ -13022,7 +13034,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/house-2370-executive-estate-near-the-beach"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357381+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543348+00:00"
     },
     "a38e95a0e7915954bc4b0f2be66c9bae7eb3a11e": {
       "name": "FOR SALE – Fully fenced lot with main house + separate studio unit",
@@ -13047,7 +13059,7 @@
       "aliases": [
         "https://arubalistings.com/sale/savaneta/house-456-for-sale-fully-fenced-lot-with-main-house-separate-studio-unit"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357429+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543388+00:00"
     },
     "7a5c495eb0dd670b43738633efc2419b30086098": {
       "name": "Family Home Playa",
@@ -13072,7 +13084,7 @@
       "aliases": [
         "https://arubalistings.com/sale/oranjestad/house-2373-family-home-playa"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357475+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543427+00:00"
     },
     "d4222cee8d5fa4b664b3eea04198641b9d4301a3": {
       "name": "Figaroastraat 16",
@@ -13129,7 +13141,7 @@
       "aliases": [
         "https://arubalistings.com/sale/balashi/house-2310-fixer-upper-large-4-bedroom-home-with-3-rental-apartments-in-rooi-bosal"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357524+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543468+00:00"
     },
     "b7921608477641d219f2d9354da561670b9da541": {
       "name": "Fixer-Upper Bernardstraat 59",
@@ -13154,7 +13166,7 @@
       "aliases": [
         "https://arubalistings.com/sale/san-nicolas/house-936-fixer-upper-bernardstraat-59"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357571+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543507+00:00"
     },
     "ae1659d7d8f0ff3b8f9afe38029f034f085eebfc": {
       "name": "Fixer-Upper Opportunity in Esso Heights",
@@ -13179,7 +13191,7 @@
       "aliases": [
         "https://arubalistings.com/sale/san-nicolas/house-2812-fixer-upper-opportunity-in-esso-heights"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357619+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543546+00:00"
     },
     "7dfdf1844a92bbf17e7e0d354e1e162601f8c095": {
       "name": "Full ownership land Seroe Blanco",
@@ -13236,7 +13248,7 @@
       "aliases": [
         "https://arubalistings.com/sale/san-nicolas/house-2417-golfweg-1ocean-view-and-close-to-baby-beach"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357716+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543628+00:00"
     },
     "e267c90331196c3628dc6fe3292242d1d3c52d12": {
       "name": "Gold Coast Andicuri",
@@ -13261,7 +13273,7 @@
       "aliases": [
         "https://arubalistings.com/sale/malmok/development-2266-gold-coast-andicuri"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357762+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543678+00:00"
     },
     "f1a3e528923defcd9ca628a795768930ef700d11": {
       "name": "Gold Coast Boca Grandi 1 & 2",
@@ -13286,7 +13298,7 @@
       "aliases": [
         "https://arubalistings.com/sale/malmok/development-2265-gold-coast-boca-grandi-1-2"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357807+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543722+00:00"
     },
     "6dcee045ed7d4da8f4b73fba51adba6430efe647": {
       "name": "Gold Coast Boca Prins 1",
@@ -13311,7 +13323,7 @@
       "aliases": [
         "https://arubalistings.com/sale/malmok/development-2263-gold-coast-boca-prins-1"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357852+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543763+00:00"
     },
     "c6d1ec165774131cd200450cef566644482a8ba4": {
       "name": "Gold Coast Boca Prins 2",
@@ -13336,7 +13348,7 @@
       "aliases": [
         "https://arubalistings.com/sale/malmok/development-2264-gold-coast-boca-prins-2"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357897+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543801+00:00"
     },
     "d531d91a88e5a35b77ff0060cad00f60afe6a431": {
       "name": "Gold Coast Villa Daimari",
@@ -13361,7 +13373,7 @@
       "aliases": [
         "https://arubalistings.com/sale/malmok/development-2267-gold-coast-villa-daimari"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.357944+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543842+00:00"
     },
     "8f155bfdb0c55a8d7730d4baad3943645a4178a0": {
       "name": "Harbour House 305",
@@ -13436,7 +13448,7 @@
       "aliases": [
         "https://arubalistings.com/sale/oranjestad/house-2362-home-in-morgenster"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.358042+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543924+00:00"
     },
     "b384713c73fe743e3fd1fad20c9cd0c3f311d59b": {
       "name": "House On The Hill - Fort Heuvelstraat 51",
@@ -13461,7 +13473,7 @@
       "aliases": [
         "https://arubalistings.com/sale/san-nicolas/house-1579-house-on-the-hill-fort-heuvelstraat-51"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.358091+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.543965+00:00"
     },
     "cc6bc8e1f5a8c49f50c2b27eb140256033b053e8": {
       "name": "Inviting Home in Noord",
@@ -13486,7 +13498,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/house-2371-inviting-home-in-noord"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.358138+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544003+00:00"
     },
     "c0a813ee7ea571509d1e610ac35268a7e6746057": {
       "name": "Jardines Del Mar 13",
@@ -13511,7 +13523,7 @@
       "aliases": [
         "https://arubalistings.com/sale/eagle-beach/townhouse-3764-jardines-del-mar-13"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.358236+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544083+00:00"
     },
     "52af17c3e0cd2eca20783d65d323aa831a81ece3": {
       "name": "Kamay full ownership land",
@@ -13544,7 +13556,7 @@
         "https://arubalistings.com/sale/noord/land-3906-kamay-full-ownership-land",
         "https://arubalistings.com/sale/noord/land-freehold-259-kamay-full-ownership-land"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.358281+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544122+00:00"
     },
     "fefa12b53602e2ad9a730442312f55dea5dcc34c": {
       "name": "Kanariestraat❤️4",
@@ -13581,7 +13593,7 @@
       "aliases": [
         "https://arubalistings.com/sale/oranjestad/house-2409-kanariestraat4"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.358341+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544162+00:00"
     },
     "b9cb29a439bb8f60039612740cf6b2b0de99fbc2": {
       "name": "Kas di Paloma 18 B",
@@ -13608,7 +13620,7 @@
         "https://arubalistings.com/sale/oranjestad/house-828-kas-di-paloma-18-b",
         "https://remaxaruba.com/property/details/Kas%20di%20paloma-18-b"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.350109+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537855+00:00"
     },
     "03c052f3f618f51a25e4bfcdf5dd1c2fad8b2e89": {
       "name": "Koyari❤️Island Retreat",
@@ -13633,7 +13645,7 @@
       "aliases": [
         "https://arubalistings.com/sale/bakval/house-2410-koyariisland-retreat"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.358389+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544201+00:00"
     },
     "ad55476021f78e51260309ef9a40857dcebf97ac": {
       "name": "Kurimiauw 7L",
@@ -13658,7 +13670,7 @@
       "aliases": [
         "https://arubalistings.com/sale/alto-vista/house-2499-kurimiauw-7l"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.358483+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544280+00:00"
     },
     "5344182a83cdc98c7536d2b798b39625f8cd6c01": {
       "name": "LA COLINA Lot 28",
@@ -13683,7 +13695,7 @@
       "aliases": [
         "https://arubalistings.com/sale/tierra-del-sol/land-lease-2296-la-colina-lot-28"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.358529+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544319+00:00"
     },
     "e18706f60e87a9d506ca40aa27c90db2f3ed3351": {
       "name": "Land Alto Vista",
@@ -13709,7 +13721,7 @@
         "https://arubalistings.com/sale/noord/land-freehold-2374-land-alto-vista",
         "https://arubalistings.com/sale/noord/land-freehold-3833-land-alto-vista"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.358626+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544398+00:00"
     },
     "62f0135ce885b11b9adfd024900eea4a3201430a": {
       "name": "Land For Sale",
@@ -13734,7 +13746,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/land-freehold-597-land-for-sale"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.358670+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544435+00:00"
     },
     "810b3471538b3993e48cf44e0837d4ea60bb61a7": {
       "name": "Land for Sale | Mon Pos, Santa Cruz",
@@ -13766,7 +13778,7 @@
       "aliases": [
         "https://arubalistings.com/sale/santa-cruz/land-freehold-2807-land-for-sale-mon-pos-santa-cruz"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.358717+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544475+00:00"
     },
     "8c95c4c3b042b19b221b9877e372aefdd88efd19": {
       "name": "Madiki Kavel 56",
@@ -13791,7 +13803,7 @@
       "aliases": [
         "https://arubalistings.com/sale/eagle-beach/house-815-madiki-kavel-56"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.358764+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544514+00:00"
     },
     "3f31e43890ab287368878f87a331fed5e93eb29b": {
       "name": "Marawiel 1000m2 full ownership land",
@@ -13823,7 +13835,7 @@
       "aliases": [
         "https://arubalistings.com/sale/paradera/land-freehold-2803-marawiel-1000m2-full-ownership-land"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.358811+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544553+00:00"
     },
     "e4587effd0e0fef3eca8dbd1f52510dc26210d10": {
       "name": "Matadera 19 J",
@@ -13848,7 +13860,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/house-2013-matadera-19-j"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.358905+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544633+00:00"
     },
     "d4dc8c197feefea010c18bf4bbe9eac5119c7362": {
       "name": "Matadera 8-G | 4 Apartments",
@@ -13873,7 +13885,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/house-3747-matadera-8-g-4-apartments"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.358952+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544684+00:00"
     },
     "bf7dff99206c2591197cc36527e98935ba15bd03": {
       "name": "Modern Two-Story Townhouse – Unit 239 at Gold Coast Aruba",
@@ -13898,7 +13910,7 @@
       "aliases": [
         "https://arubalistings.com/sale/westpunt/townhouse-323-modern-two-story-townhouse-unit-239-at-gold-coast-aruba"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.359051+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544772+00:00"
     },
     "0cdb08074fa9c54ad3cb17c1b00d7ef3a0d7785b": {
       "name": "Montaña 23, Noord, Aruba",
@@ -13923,7 +13935,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/house-38-montana-23-noord-aruba"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.359097+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544812+00:00"
     },
     "6e395029a01a5e1585505dd5cade319ddf7248d6": {
       "name": "Newest development in Bubali - Noord",
@@ -13948,7 +13960,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/development-335-newest-development-in-bubali-noord"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.359196+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544895+00:00"
     },
     "3fc68651b6a017962f6f2f32444f53a512e3e140": {
       "name": "Noord Cura Cabai 45C",
@@ -13973,7 +13985,7 @@
       "aliases": [
         "https://arubalistings.com/sale/savaneta/house-1730-noord-cura-cabai-45c"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.359243+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544934+00:00"
     },
     "ff95d6f9731cb527173fca278731d1ecceafc091": {
       "name": "Noord Cura Cabai 49J",
@@ -14005,7 +14017,7 @@
       "aliases": [
         "https://arubalistings.com/sale/san-nicolas/house-3663-noord-cura-cabai-49j"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.359290+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544973+00:00"
     },
     "cc2eb2b074a08d705f596f6430cd4ff222187e76": {
       "name": "Noord Cura Cabai 52, Savaneta",
@@ -14042,7 +14054,7 @@
       "aliases": [
         "https://arubalistings.com/sale/savaneta/house-2476-noord-cura-cabai-52-savaneta"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.359347+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545012+00:00"
     },
     "b95a646f1d6cd89bf5d9de4a47483dd3339aa680": {
       "name": "Papilon 60-H",
@@ -14068,7 +14080,7 @@
         "https://arubalistings.com/sale/santa-cruz/house-851-papilon-60-h"
       ],
       "last_seen_at": "2026-11-19T17:44:47.517834+00:00",
-      "last_checked_at": "2026-12-23T21:36:27.538288+00:00"
+      "last_checked_at": "2026-12-24T01:52:06.100866+00:00"
     },
     "8de4f0153836880a90d38d79ff67399af7e1a8cc": {
       "name": "Paramira Opportunity",
@@ -14094,7 +14106,7 @@
         "https://arubalistings.com/sale/oranjestad/house-3781-paramira-opportunity"
       ],
       "history_key": "8de4f0153836880a90d38d79ff67399af7e1a8cc",
-      "last_seen_at": "2026-12-23T21:36:18.359488+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545136+00:00"
     },
     "90db6d79208a3f462d29fcfaaa777a914cf50b09": {
       "name": "Pavia Villa",
@@ -14119,7 +14131,7 @@
       "aliases": [
         "https://arubalistings.com/sale/paradera/house-2601-pavia-villa"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.359632+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545263+00:00"
     },
     "6b96af46ab8bca8c743ef51ca358001cd668f3af": {
       "name": "Ponton Full ownership Land",
@@ -14144,7 +14156,7 @@
       "aliases": [
         "https://arubalistings.com/sale/ponton/land-freehold-2204-ponton-full-ownership-land"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.359724+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545350+00:00"
     },
     "257b6829e358d3b811c6ff7e183c32d1b3b536ef": {
       "name": "Pos Abou House - 2 bedroom home",
@@ -14169,7 +14181,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/house-2723-pos-abou-house-2-bedroom-home"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.359771+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545393+00:00"
     },
     "1fee565124771beb4313071c4dc13d3901f199ec": {
       "name": "Prime 2.128m² Property Land in Tanki Leendert",
@@ -14238,7 +14250,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/land-freehold-2637-property-land-shaba-noord"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.359913+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545520+00:00"
     },
     "a0fadba0a34fc95282f3908e76d7bf5b634f644e": {
       "name": "Property Land Noord Cura Cabai",
@@ -14263,7 +14275,7 @@
       "aliases": [
         "https://arubalistings.com/sale/savaneta/land-963-property-land-noord-cura-cabai"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.359961+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545565+00:00"
     },
     "656e57727d626b639451bcbdb712977c4f416c08": {
       "name": "Property Land with Permits at Zuidstraat 34",
@@ -14289,7 +14301,7 @@
         "https://arubalistings.com/sale/oranjestad/land-freehold-3765-property-land-with-permits-at-zuidstraat-34"
       ],
       "last_seen_at": "2026-11-13T22:52:33.135600+00:00",
-      "last_checked_at": "2026-12-23T21:36:22.865105+00:00"
+      "last_checked_at": "2026-12-24T01:52:02.150507+00:00"
     },
     "1d9a9ada3fb3987b5366782f28c443dc5fb886fc": {
       "name": "Property land for sale-Morgenster",
@@ -14326,7 +14338,7 @@
       "aliases": [
         "https://arubalistings.com/sale/santa-cruz/land-freehold-349-property-land-for-sale-morgenster"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.360010+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545606+00:00"
     },
     "49ad73379780761dafb5ac744e2aaf6cc208e87e": {
       "name": "ROI Investment in Seroe Blanco",
@@ -14351,7 +14363,7 @@
       "aliases": [
         "https://arubalistings.com/sale/oranjestad/house-2326-roi-investment-in-seroe-blanco"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.360058+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545646+00:00"
     },
     "eb7a1a5b81a9edd09c92695e935d65a4c134a87e": {
       "name": "Rooi Kochi 31-A",
@@ -14377,7 +14389,7 @@
         "https://arubalistings.com/sale/savaneta/house-2415-rooi-kochi-31-a",
         "https://resarubarealty.com/property/rooi-kochi-for-sale"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.360151+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545744+00:00"
     },
     "792cbe939e24a448f520dc12e50165898e4ffd03": {
       "name": "Sabana Basora Noord 148",
@@ -14402,7 +14414,7 @@
       "aliases": [
         "https://arubalistings.com/sale/pos-chiquito/land-lease-2010-sabana-basora-noord-148"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.360200+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545786+00:00"
     },
     "df18c025ce9febf13996f2e1c930cc78033b84fd": {
       "name": "Sabana Basora Z/N",
@@ -14434,7 +14446,7 @@
       "aliases": [
         "https://arubalistings.com/sale/savaneta/house-2589-sabana-basora-z-n"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.360246+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545826+00:00"
     },
     "e094d38e33e0842ff55234d97211e4cfe7dfcf47": {
       "name": "San Barbola Residence 160",
@@ -14459,7 +14471,7 @@
       "aliases": [
         "https://arubalistings.com/sale/oranjestad/house-3763-san-barbola-residence-160"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.360541+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546065+00:00"
     },
     "4a55bf843fd0f9ab5392efb6c5096768b3b5a911": {
       "name": "Santa Cruz 358",
@@ -14484,7 +14496,7 @@
       "aliases": [
         "https://arubalistings.com/sale/santa-cruz/house-2619-santa-cruz-358"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.360683+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546188+00:00"
     },
     "97bd61a370f5694081b0ad95b2d0a8fea6fa21c5": {
       "name": "Santa Cruz Family Home ( Freehold Land )",
@@ -14516,7 +14528,7 @@
       "aliases": [
         "https://arubalistings.com/sale/piedra-plat/house-3677-santa-cruz-family-home-freehold-land"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.360730+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546227+00:00"
     },
     "4e12b34c21fb85b331e0134d8103b3b2c900226b": {
       "name": "Savaneta 341-a",
@@ -14553,7 +14565,7 @@
       "aliases": [
         "https://arubalistings.com/sale/savaneta/house-848-savaneta-341-a"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.360825+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546307+00:00"
     },
     "3102c07c81823438c90f01338082a45f3892172f": {
       "name": "Sero Blanco 215",
@@ -14579,7 +14591,7 @@
         "https://arubalistings.com/sale/oranjestad/house-2414-sero-blanco-215",
         "https://resarubarealty.com/property/sero-blanco-for-sale"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.360969+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546425+00:00"
     },
     "d3efe581c88266fb6d12800b0dd2a9607b8cde3d": {
       "name": "Seroe Blanco 165-A",
@@ -14611,7 +14623,7 @@
       "aliases": [
         "https://arubalistings.com/sale/oranjestad/house-3647-seroe-blanco-165-a"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.361062+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546504+00:00"
     },
     "5ed2eb48708d60ccec697a5acb4dbcf07269af9d": {
       "name": "Seroe Janchi 52-C Full ownership land",
@@ -14644,7 +14656,7 @@
         "https://arubalistings.com/sale/noord/land-freehold-260-seroe-janchi-52-c-full-ownership-land"
       ],
       "last_seen_at": "2026-11-26T04:32:27.232386+00:00",
-      "last_checked_at": "2026-12-23T21:36:25.253108+00:00"
+      "last_checked_at": "2026-12-24T01:52:04.183767+00:00"
     },
     "da871fa3a879a640392ac8d1dd39fef9e0adfedf": {
       "name": "Single Family Home in a peaceful setting at Lago Heights",
@@ -14669,7 +14681,7 @@
       "aliases": [
         "https://arubalistings.com/sale/san-nicolas/villa-832-single-family-home-in-a-peaceful-setting-at-lago-heights"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.361112+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546546+00:00"
     },
     "dfad802a6bc32e5545a4f23cc9dd6c02337435f0": {
       "name": "Spaans Lagoenweg 93 near Mangel Halto Beach",
@@ -14694,7 +14706,7 @@
       "aliases": [
         "https://arubalistings.com/sale/savaneta/house-2475-spaans-lagoenweg-93-near-mangel-halto-beach"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.361209+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546626+00:00"
     },
     "444ecf74e767dc017f8e0eed2557ebba088fdf59": {
       "name": "Spacious 4-Bedroom Family Home with Sea View, Nijhoffstraat, San Nicolaas",
@@ -14719,7 +14731,7 @@
       "aliases": [
         "https://arubalistings.com/sale/san-nicolas/house-40-spacious-4-bedroom-family-home-with-sea-view-nijhoffstraat-san-nicolaas"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.361318+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546726+00:00"
     },
     "806db4845d71f0ca1520d8f49dddcf0eb40322a5": {
       "name": "Tamarijn 61-F",
@@ -14752,7 +14764,7 @@
         "https://arubalistings.com/sale/paradera/house-3693-tamarijn-61-f"
       ],
       "last_seen_at": "2026-11-12T19:14:40.168337+00:00",
-      "last_checked_at": "2026-12-23T21:36:24.695598+00:00"
+      "last_checked_at": "2026-12-24T01:52:03.710231+00:00"
     },
     "e399e4866210505f7189c41063df03c9cdba12b0": {
       "name": "Turibana DREAMS full ownership lots",
@@ -14784,7 +14796,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/land-freehold-241-turibana-dreams-full-ownership-lots"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.361511+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546935+00:00"
     },
     "0b6a97ae2213cc4af234735d4793fbc822a63f4f": {
       "name": "Turibana Dreams - Lot 1 Full ownership land",
@@ -14809,7 +14821,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/land-freehold-276-turibana-dreams-lot-1-full-ownership-land"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.361557+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546975+00:00"
     },
     "f92168d0d5e8cd9198a362071adc8178e53771dc": {
       "name": "Turibana Hills",
@@ -14834,7 +14846,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/house-3639-turibana-hills"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.361739+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.547130+00:00"
     },
     "33156996084b618ee8441097866394f8d1a5eb0b": {
       "name": "Verano 17, Morgenster.",
@@ -14859,7 +14871,7 @@
       "aliases": [
         "https://arubalistings.com/sale/hooiberg/house-3613-verano-17-morgenster"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.361931+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.547289+00:00"
     },
     "82ffb49d4049682a7c8fd125d3f28032c8383185": {
       "name": "Villa Baranca 19",
@@ -14884,7 +14896,7 @@
       "aliases": [
         "https://arubalistings.com/sale/paradera/house-3671-villa-baranca-19"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.361978+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.547328+00:00"
     },
     "6b7de49e16c5f75b92981b8fe39cbbb877134f3c": {
       "name": "Villa Sabana Líber 13 H, Noord Aruba with a Pool!",
@@ -14909,7 +14921,7 @@
       "aliases": [
         "https://arubalistings.com/sale/sabana-liber/house-2208-villa-sabana-liber-13-h-noord-aruba-with-a-pool"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.362026+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.547368+00:00"
     },
     "6db8883e71aff9c764608e2c8e74a71fba2e5804": {
       "name": "Walishali 49 Cozy & Charming Family Home",
@@ -14946,7 +14958,7 @@
       "aliases": [
         "https://arubalistings.com/sale/oranjestad/house-2732-walishali-49-cozy-charming-family-home"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.362118+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.547450+00:00"
     },
     "94e401eeaa7f8806d574056941406cd770e4cb8a": {
       "name": "Washington 50-A",
@@ -14973,7 +14985,7 @@
         "https://arubalistings.com/sale/noord/house-3820-washington-50-a"
       ],
       "last_seen_at": "2026-12-11T04:51:32.060786+00:00",
-      "last_checked_at": "2026-12-23T21:36:21.436248+00:00"
+      "last_checked_at": "2026-12-24T01:52:00.936261+00:00"
     },
     "4f45788b38616374e68dfa22f693680e5f07161a": {
       "name": "Westpunt 19A",
@@ -14998,7 +15010,7 @@
       "aliases": [
         "https://arubalistings.com/sale/malmok/house-2858-westpunt-19a"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.362164+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.547527+00:00"
     },
     "bda6922616f44ce8c398c8e063eca0fb93125173": {
       "name": "Zumbo full ownership land",
@@ -15035,8 +15047,8 @@
     },
     "0a04d969c5f8ff439dec25b1c9bca324f33facf7": {
       "name": "San Fuego, a private Sanctuary Surrounded by Nature.",
-      "url": "https://www.coldwellbanker.aw/listing-san-fuego%2C-a-private-sanctuary-surrounded-by-nature.-1813.html",
-      "price": 716373.0,
+      "url": "https://www.coldwellbanker.aw/index.php?action=listingview&listingID=1813",
+      "price": 716372.0,
       "location": "Noord",
       "type": "Land",
       "beds": "",
@@ -15045,21 +15057,23 @@
       "building_area": "",
       "land_area": "",
       "image": "https://www.coldwellbanker.aw/images/listing_photos/1813_1.jpg",
-      "description": "For Sale Sta Cruz 716372.68 Price : $716,373 ID: 1813 View Listing Details > Discover the beauty of peaceful living with this spacious parcel of land, Aruba, nestled within a... More Info",
+      "description": "For Sale Discover the beauty of peaceful living with this spacious parcel of land, Aruba, nestled within a private residential neighborhood and surrounded by the tranquility of nature. Offering a wonderful sense of privacy and serenity, this property is the perfect opportunity for those looking to create a beautiful home away from the busy pace of...",
       "source": "Coldwell Banker Aruba",
       "mls": "",
       "status": "available",
       "detected_at": "2026-11-09T20:53:08.429127+00:00",
       "source_type": "direct_broker",
+      "published_or_updated_at": "Tue, 10 Nov 2026 12:03:08 -0500",
+      "detail_checked_at": "2026-12-24T01:51:40.494681+00:00",
+      "detail_status": "unavailable",
+      "detail_error": "No recognized property-detail sections",
+      "history_key": "0a04d969c5f8ff439dec25b1c9bca324f33facf7",
       "aliases": [
         "https://arubalistings.com/sale/noord/land-3793-san-fuego-a-private-sanctuary-surrounded-by-nature",
         "https://www.coldwellbanker.aw/index.php?action=listingview&listingID=1813",
         "https://www.coldwellbanker.aw/listing-san-fuego%2C-a-private-sanctuary-surrounded-by-nature.-1813.html"
       ],
-      "detail_checked_at": "2026-12-23T02:49:18.564442+00:00",
-      "detail_status": "unavailable",
-      "history_key": "0a04d969c5f8ff439dec25b1c9bca324f33facf7",
-      "last_seen_at": "2026-12-23T21:36:18.353709+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540684+00:00"
     },
     "6e23bc01331a67cecdd23c2a8c7e9dd6abe1966a": {
       "name": "Tuscany Residence Aruba - Kabouri Water Villas",
@@ -15085,7 +15099,7 @@
       "aliases": [
         "https://remaxaruba.com/property/details/tuscany-residence-aruba-kabouri-water-villas"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.355186+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541617+00:00"
     },
     "327fd88904d99b74f679bf457eada6efc97a2b65": {
       "name": "Kamay Lot 1975",
@@ -15203,7 +15217,7 @@
       "aliases": [
         "https://arubalistings.com/sale/oranjestad/house-3788-westraat-26"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.362208+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.547566+00:00"
     },
     "7438ae4fdda7a62cf2aaa158ed6919ad7a082990": {
       "name": "Fort Heuvelstraat 51, Sint Nicolaas, Aruba, Sint Nicolaas, Aruba",
@@ -15252,7 +15266,7 @@
       "aliases": [
         "https://arubalistings.com/sale/ponton/house-3794-walishali-14"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.362071+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.547406+00:00"
     },
     "264ecc6d20dc9e1f457ced624860c709d6124502": {
       "name": "Bushiri, Bushiri, Bushiri",
@@ -15303,7 +15317,7 @@
       "aliases": [
         "https://arubalistings.com/sale/moko/land-3793-san-fuego-a-private-sanctuary-surrounded-by-nature"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.360637+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546148+00:00"
     },
     "c6a60e040dac534a3b8d9cb9c047023813618205": {
       "name": "Westraat 26, Oranjestad, Aruba, Oranjestad, Aruba",
@@ -15377,7 +15391,7 @@
       "detail_checked_at": "2026-11-13T18:50:43.119569+00:00",
       "detail_status": "unavailable",
       "history_key": "1850b564af1f4dcf23d42750111ee391e853faf8",
-      "last_seen_at": "2026-12-23T21:36:18.350428+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538107+00:00"
     },
     "a84504577b13e3f2c74bf2de09d6e7305c1986f3": {
       "name": "Alto Vista 146 – Two-Bedroom Home with Pool & Expansion Potential",
@@ -15404,7 +15418,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/house-3807-alto-vista-146-two-bedroom-home-with-pool-expansion-potential"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.355863+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542048+00:00"
     },
     "19c5c98a4aae80b1676668582c23c88e38785ce1": {
       "name": "LAND SERO PITA 2356 M2",
@@ -15436,7 +15450,7 @@
       "aliases": [
         "https://arubalistings.com/sale/piedra-plat/land-freehold-3808-land-sero-pita-2356-m2"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.358579+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544359+00:00"
     },
     "93eced0b2739e1e01a50589dcd49d0780cea5c60": {
       "name": "Tuscany Residence Aruba, Noord, Aruba, Noord, Aruba",
@@ -15486,7 +15500,7 @@
       "aliases": [
         "https://arubarealestatebrokers.com/property/noord-napa-valley-exquisite-2-bedroom-duplex-for-sale"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.351667+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538862+00:00"
     },
     "5cdc54f35dfa79a74a7a34fe1f03668eae05b85a": {
       "name": "Address not available, Noord, Aruba, Noord, Aruba",
@@ -15550,7 +15564,7 @@
       "aliases": [
         "https://rogaruba.com/listings/caya-ernesto-o-petronia-50"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.348400+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536883+00:00"
     },
     "e18c90a3df28d3f2a4d81a6d8e0846564bc3f5e2": {
       "name": "Sabana Basora 154-D, Pos Chikito, Aruba, Pos Chikito, Aruba",
@@ -15601,7 +15615,7 @@
       "aliases": [
         "https://arubalistings.com/sale/oranjestad/house-3812-caya-ernesto-o-petronia-50"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.356744+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542827+00:00"
     },
     "939b57bdf23aea72af8198218b4a7f0c8c0621bc": {
       "name": "Catiri 12-K",
@@ -15627,7 +15641,7 @@
       "aliases": [
         "https://rogaruba.com/listings/catiri-12-k"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.348349+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536840+00:00"
     },
     "6bebdf397bf7864316308496a3152aa95e9254ce": {
       "name": "CASA Tumba Oasis",
@@ -15653,7 +15667,7 @@
         "https://arubalistings.com/sale/eagle-beach/house-3817-casa-tumba-oasis"
       ],
       "last_seen_at": "2026-11-19T01:11:11.883729+00:00",
-      "last_checked_at": "2026-12-23T21:36:21.499156+00:00"
+      "last_checked_at": "2026-12-24T01:52:00.988982+00:00"
     },
     "d2c1bbaa77a27a88eddd056b3168f4b4b9a3604e": {
       "name": "Catiri 12-K",
@@ -15687,7 +15701,7 @@
       "aliases": [
         "https://arubalistings.com/sale/tanki-leendert/house-3819-catiri-12-k"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.356696+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542787+00:00"
     },
     "91304038ee95bf2d5bf9909755e927f9249faa48": {
       "name": "Ruby Lot for Sale",
@@ -15730,7 +15744,7 @@
       "aliases": [
         "https://bhhsaruba.com/listings/ruby-lot-sale"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.353329+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540171+00:00"
     },
     "886a174e1fd1d63d41cc51bf1d98a7b7f1e80419": {
       "name": "Property at Sabana Basora for sale",
@@ -15756,7 +15770,7 @@
       "aliases": [
         "https://remaxaruba.com/property/details/property-at-sabana-basora-for-sale"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.352984+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539894+00:00"
     },
     "928d879eea8a4ebced82e4e60961cbfba2e8b2b4": {
       "name": "Pavia Country Club, Oranjestad, Aruba, Oranjestad, Aruba",
@@ -15913,7 +15927,7 @@
       "aliases": [
         "https://arubalistings.com/sale/san-nicolas/house-3832-van-der-lindenstraat-7"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.361885+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.547250+00:00"
     },
     "004e696c4d5aa7a584726774adb16cea362849f0": {
       "name": "Nieuwe Weg 6A, Sint Nicolaas, Aruba, Sint Nicolaas, Aruba",
@@ -15962,7 +15976,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/house-3836-kudawecha-69"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.358435+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.544241+00:00"
     },
     "18727b10e7539bf4f451999ecb08bdbfe7ffefb8": {
       "name": "Bakval 3N",
@@ -15996,7 +16010,7 @@
         "https://arubalistings.com/sale/washington/house-3852-bakval-3n",
         "https://bhhsaruba.com/listings/bakval-3n-2"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.347658+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536279+00:00"
     },
     "beb8f99017945a40cb718ecbf514086f5537a7b7": {
       "name": "Malmokweg 22R | 7 Bedrooms",
@@ -16151,7 +16165,7 @@
       "aliases": [
         "https://rogaruba.com/listings/savaneta-residence"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.354182+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540939+00:00"
     },
     "a31df2b51d909a19a58a5c33ae3228e64aa25974": {
       "name": "Prime 2.286m² Property Land in Tanki Leendert",
@@ -16188,7 +16202,7 @@
       "aliases": [
         "https://arubalistings.com/sale/tanki-leendert/land-freehold-3609-prime-2286m2-property-land-in-tanki-leendert"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.359818+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545435+00:00"
     },
     "9b237559bb3940bc0b20f25b98b2293d054dbdb1": {
       "name": "Savaneta Residence",
@@ -16213,7 +16227,7 @@
       "aliases": [
         "https://arubalistings.com/sale/savaneta/house-3842-savaneta-residence"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.360872+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546346+00:00"
     },
     "90ed29d0c0ede6a151d8c07edc6e3965e14fbaf5": {
       "name": "Two-Apartment complex Katalina",
@@ -16239,7 +16253,7 @@
         "https://bhhsaruba.com/listings/apartment-complex-ponton"
       ],
       "last_seen_at": "2026-12-22T22:29:53.426102+00:00",
-      "last_checked_at": "2026-12-23T21:37:20.295892+00:00"
+      "last_checked_at": "2026-12-24T01:52:45.447381+00:00"
     },
     "4677ebb43beabe86812b631cea200347c0b21e45": {
       "name": "Caya Soeur Meletia 16, Oranjestad, Aruba, Oranjestad, Aruba",
@@ -16314,7 +16328,7 @@
         "https://rogaruba.com/listings/Cochinilla-Residence-56",
         "https://rogaruba.com/listings/Cochinilla-Residence-56-Aruba"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.348449+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536926+00:00"
     },
     "116d09602e2538fd6cc2145b22e5fcbc2c56913a": {
       "name": "Sabana Liber 97-U, Noord Aruba",
@@ -16341,7 +16355,7 @@
       "detail_checked_at": "2026-12-02T09:19:35.837637+00:00",
       "detail_status": "unavailable",
       "history_key": "116d09602e2538fd6cc2145b22e5fcbc2c56913a",
-      "last_seen_at": "2026-12-23T21:36:18.353518+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540500+00:00"
     },
     "e16c381b46061027f1769cdda65217e6eefbc171": {
       "name": "84b Palm Beach, Palm Beach, Palm Beach",
@@ -16393,7 +16407,7 @@
         "https://arubalistings.com/sale/santa-cruz/house-3851-cochinilla-residence-56",
         "https://arubalistings.com/sale/santa-cruz/house-3866-cochinilla-residence-56"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.356944+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542994+00:00"
     },
     "2139300a94c95a492b66b6a6780329dc8c290088": {
       "name": "F2CQ+J3M, Savaneta, Aruba, Pos Chiquito, Pos Chiquito",
@@ -16610,7 +16624,7 @@
       "aliases": [
         "https://arubalistings.com/sale/oranjestad/commercial-3846-two-apartment-complex-katalina"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.361787+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.547170+00:00"
     },
     "c57a6bac0aa78be32216a39b356e278bce11fcdc": {
       "name": "Seroe patrishi 315",
@@ -16660,7 +16674,7 @@
       "aliases": [
         "https://arubalistings.com/sale/santa-cruz/house-3862-siribana-20-n"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.361158+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546585+00:00"
     },
     "de24797776d6cf9e735c66a722e70e60c73c63c2": {
       "name": "CASA Liber",
@@ -16694,7 +16708,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/house-3864-casa-liber"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.356593+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542656+00:00"
     },
     "76d7708a17d402c824572c8afbc211b7a388c94b": {
       "name": "Spacious 2-Story Residence in Turibana",
@@ -16719,7 +16733,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/house-3865-spacious-2-story-residence-in-turibana"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.361258+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546677+00:00"
     },
     "6ce7f254b603f192c51c3ecf47fb89ce1ba66efc": {
       "name": "Trompstraat 19, San Nicolas, Aruba, San Nicolas, San Nicolas",
@@ -16882,7 +16896,7 @@
       "aliases": [
         "https://arubalistings.com/sale/oranjestad/house-3873-bushiri-110"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.356452+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542537+00:00"
     },
     "b5f5fb749e58779b1fc2ba9b52db7cddfc22f017": {
       "name": "Renovated Celciusstraat 20",
@@ -16907,7 +16921,7 @@
       "aliases": [
         "https://arubalistings.com/sale/oranjestad/house-3875-renovated-celciusstraat-20"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.360106+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545701+00:00"
     },
     "f709df451556e5d698e08bef41fb284b09e311ab": {
       "name": "Seroe Preto 17-B, Paradera, Paradera",
@@ -16958,7 +16972,7 @@
       "aliases": [
         "https://arubalistings.com/sale/oranjestad/house-3878-bucutiweg-31"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.356353+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542455+00:00"
     },
     "b6cfa0139f4bba628efd2531b385707203c505fe": {
       "name": "Nanki Condominiums | 1 Bedroom",
@@ -17008,7 +17022,7 @@
       "aliases": [
         "https://arubalistings.com/sale/paradera/house-3859-two-story-duplex-home-with-2-apartments-in-paradera"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.361836+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.547210+00:00"
     },
     "3b1e8042be823b6a6e6e3467321b3a57013d1b7c": {
       "name": "Paradijsheuvelstraat 18",
@@ -17059,7 +17073,7 @@
       "aliases": [
         "https://arubalistings.com/sale/savaneta/house-979-charming-4-bedroom-home-in-savaneta-freehold-land"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.356896+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542953+00:00"
     },
     "4992d81b6269122ed9195261faf125885795fbae": {
       "name": "Flemmingstraat 6, Oranjestad, Aruba, Oranjestad, Oranjestad",
@@ -17132,7 +17146,7 @@
       "aliases": [
         "https://arubalistings.com/sale/alto-vista/development-3898-sabana-liber-32a"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.360351+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545905+00:00"
     },
     "1eb7627e40a7a72cfe705ed63a9b68ccbf9ba413": {
       "name": "Sabana Liber 32B",
@@ -17157,7 +17171,7 @@
       "aliases": [
         "https://arubalistings.com/sale/alto-vista/villa-3899-sabana-liber-32b"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.360399+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545944+00:00"
     },
     "65a837dbb13efb09937f7be0449b920eee6e10fd": {
       "name": "Sabana Liber 32C",
@@ -17182,7 +17196,7 @@
       "aliases": [
         "https://arubalistings.com/sale/alto-vista/development-3900-sabana-liber-32c"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.360446+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545985+00:00"
     },
     "8b302a35a336e40d016c11ddf6821a70bff0f40c": {
       "name": "Sabana Liber 32D",
@@ -17207,7 +17221,7 @@
       "aliases": [
         "https://arubalistings.com/sale/alto-vista/development-3901-sabana-liber-32d"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.360494+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.546024+00:00"
     },
     "5beac8ee57faed4dc0b70037bd232fccdcc6a902": {
       "name": "Turibana Dreams - Lot 9 Full ownership land",
@@ -17232,7 +17246,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/land-3894-turibana-dreams-lot-9-full-ownership-land"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.361603+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.547014+00:00"
     },
     "e9e557e41a2d22d0fb6eb11381c2706f9eb24c8f": {
       "name": "Turibana Dreams full ownership land lot 13",
@@ -17257,7 +17271,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/land-3896-turibana-dreams-full-ownership-land-lot-13"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.361648+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.547053+00:00"
     },
     "85c5189ba2d81dc515d2633c9e461ffad3de643e": {
       "name": "Turibana Dreams full ownership land lot 14",
@@ -17282,7 +17296,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/land-3895-turibana-dreams-full-ownership-land-lot-14"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.361694+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.547091+00:00"
     },
     "0729fb93feb196b6772084ff0ec695289df42055": {
       "name": "Seroe Blanco 610",
@@ -17309,7 +17323,7 @@
       "detail_checked_at": "2026-12-12T04:37:36.767902+00:00",
       "detail_status": "unavailable",
       "history_key": "0729fb93feb196b6772084ff0ec695289df42055",
-      "last_seen_at": "2026-12-23T21:36:18.354474+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.541134+00:00"
     },
     "e54dd3296baa19671275fdbda2a23f71642a93d7": {
       "name": "Koyari Villa for Sale in Noord, Aruba with Pool and Separate Studio",
@@ -17335,7 +17349,7 @@
       "aliases": [
         "https://jzrealtyaruba.com/for-sale/koyari-villa-pool-studio-noord-aruba"
       ],
-      "last_seen_at": "2026-12-23T18:17:46.493945+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.537982+00:00"
     },
     "7d839040c7d1a77ad751d5f30ab54575b0e32573": {
       "name": "Rooi Kochi 31-A, 7-Bedroom House for Sale in Savaneta, Aruba",
@@ -17361,7 +17375,7 @@
       "aliases": [
         "https://jzrealtyaruba.com/for-sale/rooi-kochi-31-a-house-savaneta-aruba"
       ],
-      "last_seen_at": "2026-12-23T18:17:46.548911+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540055+00:00"
     },
     "04c8119f561b9458d673e72c6e66674fef6e51cd": {
       "name": "Sabana Liber 227",
@@ -17386,7 +17400,7 @@
       "aliases": [
         "https://arubalistings.com/sale/noord/house-3905-sabana-liber-227"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.360292+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545864+00:00"
     },
     "6fdcee095a1900388f1a18a1efba50368e6bfc98": {
       "name": "No 3, San Nicolas, Aruba, San Nicolas, San Nicolas",
@@ -17515,7 +17529,7 @@
       "aliases": [
         "https://www.realtor.com/international/aw/alto-vista-310121834520"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.355912+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542089+00:00"
     },
     "5fb04e7f2d5251f824d8a4e3fb0d4034676f31b9": {
       "name": "Ponton 69E",
@@ -17540,7 +17554,7 @@
       "aliases": [
         "https://arubalistings.com/sale/ponton/house-3910-ponton-69e"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.359678+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.545309+00:00"
     },
     "dbd4d41786b233db8f5f536b482415ca1036e301": {
       "name": "Beautiful Home | Sabana Grandi 78-A",
@@ -17566,7 +17580,7 @@
       "aliases": [
         "https://www.objective-realty.com/properties/beautiful-home-sabana-grandi-78-a"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.347755+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536361+00:00"
     },
     "708bca6a69c6bcabbe1b9c883646df4758c8a631": {
       "name": "Buena Vista 420 m2",
@@ -17605,7 +17619,7 @@
         "https://arubalistings.com/sale/san-barbola/land-3916-buena-vista-420-m2",
         "https://bhhsaruba.com/listings/buena-vusta-420-m2"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.347996+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536571+00:00"
     },
     "4e311d9a4701010150296bd2be38a0a921f6ce34": {
       "name": "Land in Matadera",
@@ -17657,7 +17671,7 @@
       "aliases": [
         "https://jzrealtyaruba.com/for-sale/sabana-liber-32-townhouse-1-noord-aruba"
       ],
-      "last_seen_at": "2026-12-23T18:17:46.549291+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540296+00:00"
     },
     "48d2b1b3a75fe9ef9f81f2539b2b2b7f8372689a": {
       "name": "Sabana Liber 32 – Townhouse 2, Noord, Aruba",
@@ -17683,7 +17697,7 @@
       "aliases": [
         "https://jzrealtyaruba.com/for-sale/sabana-liber-32-townhouse-2-noord-aruba"
       ],
-      "last_seen_at": "2026-12-23T18:17:46.549334+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540338+00:00"
     },
     "c9bea02673c5023355fa9de874a7204c658eccd7": {
       "name": "Sabana Liber 32 – Townhouse 3, Noord, Aruba",
@@ -17709,7 +17723,7 @@
       "aliases": [
         "https://jzrealtyaruba.com/for-sale/sabana-liber-32-townhouse-3-noord-aruba"
       ],
-      "last_seen_at": "2026-12-23T18:17:46.549377+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540380+00:00"
     },
     "0d31dfa6d50d03f65295463426f7b14600a7e089": {
       "name": "Sabana Liber 32 – Townhouse 4, Noord, Aruba",
@@ -17735,7 +17749,7 @@
       "aliases": [
         "https://jzrealtyaruba.com/for-sale/sabana-liber-32-townhouse-4-noord-aruba"
       ],
-      "last_seen_at": "2026-12-23T18:17:46.549420+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540421+00:00"
     },
     "fa0b707a0bae2cf791b7692b2144f88a4fa639fb": {
       "name": "Sabana Liber 32 – Townhouses for Sale in Noord, Aruba",
@@ -17761,7 +17775,7 @@
       "aliases": [
         "https://jzrealtyaruba.com/for-sale/sabana-liber-32-townhouses-noord-aruba"
       ],
-      "last_seen_at": "2026-12-23T18:17:46.549463+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540461+00:00"
     },
     "8394eecbe37dfda912b5102e24db9320487c7aab": {
       "name": "3-Bedroom House for Sale in Pos Chiquito, Aruba",
@@ -17787,7 +17801,7 @@
       "aliases": [
         "https://jzrealtyaruba.com/for-sale/3-bedroom-house-for-sale-pos-chiquito-aruba"
       ],
-      "last_seen_at": "2026-12-23T18:17:46.490888+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.536106+00:00"
     },
     "851a3e943e2e79535a040b3c06679f770c6a0b71": {
       "name": "San Barbola 210",
@@ -17814,7 +17828,7 @@
         "https://arubalistings.com/sale/san-barbola/house-3924-san-barbola-210",
         "https://remaxaruba.com/property/details/San-barbola-210-1"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.353613+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.540578+00:00"
     },
     "c00b9e6a5890d9923ec63ec778e59e22b8835cfa": {
       "name": "CASA Hadrey",
@@ -17840,7 +17854,7 @@
         "https://arubalistings.com/sale/noord/house-3925-casa-hadrey",
         "https://arubalistings.com/sale/noord/house-3931-casa-hadrey"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.356547+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542617+00:00"
     },
     "c489351d0e9c5810c1e9027bc1d93b151b6a7c34": {
       "name": "Arnhemstraat 5 – Charming Residence with Apartment",
@@ -17867,7 +17881,7 @@
       "aliases": [
         "https://arubalistings.com/sale/san-nicolas/house-3926-arnhemstraat-5-charming-residence-with-apartment"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.355962+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.542132+00:00"
     },
     "3e73364b0feedb65cf274a8e67b46abbeb272732": {
       "name": "Orcuyo 19",
@@ -17894,7 +17908,7 @@
       "detail_checked_at": "2026-12-22T22:29:49.115207+00:00",
       "detail_status": "unavailable",
       "history_key": "3e73364b0feedb65cf274a8e67b46abbeb272732",
-      "last_seen_at": "2026-12-23T21:36:18.351955+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.539109+00:00"
     },
     "2418523b285555871e55f0cb1774070df83a24cf": {
       "name": "For Sale: Beautiful 3-Bedroom Home in Pos Chiquito – Covered Terrace & Caribbean Breeze Guarantee forever",
@@ -17946,7 +17960,7 @@
       "aliases": [
         "https://kw-aruba.com/listings/meiveld-29"
       ],
-      "last_seen_at": "2026-12-23T21:36:18.350753+00:00"
+      "last_seen_at": "2026-12-24T01:51:58.538227+00:00"
     }
   },
   "pending_new": [],
@@ -18043,28 +18057,35 @@
   "last_digest_date": "2026-12-23",
   "source_health": {
     "Aruba Brokers": {
-      "status": "ok",
-      "checked_at": "2026-12-23T21:35:11.642246+00:00",
-      "properties_found": 2,
+      "status": "parser_failed",
+      "checked_at": "2026-12-24T01:51:00.035375+00:00",
+      "properties_found": 0,
       "source_revision": "02236456b457fa6d",
-      "cards_seen": 14,
+      "cards_seen": 0,
       "unclassified_cards": 0,
-      "pages_fetched": 1,
+      "pages_fetched": 0,
       "mode": "deep",
       "coverage_limited": false,
       "pagination_limited": false,
-      "duration_seconds": 0.7,
+      "duration_seconds": 0.36,
       "repeated_pages": 0,
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://www.arubabrokers.com/property-status/for-sale/",
+          "status": "parser_failed",
+          "error": "No recognized listing cards; inventory cannot be assumed empty"
+        }
+      ],
       "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": "02236456b457fa6d",
-      "last_success_at": "2026-12-23T21:36:13.423444+00:00",
-      "consecutive_failures": 0
+      "consecutive_failures": 1,
+      "retry_after": "2026-12-24T02:51:39.296617+00:00",
+      "last_success_at": "2026-12-23T21:36:13.423444+00:00"
     },
     "Ben Real Estate": {
       "status": "ok",
-      "checked_at": "2026-12-23T21:35:12.464259+00:00",
+      "checked_at": "2026-12-24T01:51:00.830064+00:00",
       "properties_found": 2,
       "source_revision": "9a059cbc4f77c9e9",
       "cards_seen": 36,
@@ -18073,13 +18094,13 @@
       "mode": "deep",
       "coverage_limited": false,
       "pagination_limited": false,
-      "duration_seconds": 1.52,
+      "duration_seconds": 1.16,
       "repeated_pages": 0,
       "errors": [],
       "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": "9a059cbc4f77c9e9",
-      "last_success_at": "2026-12-23T21:36:13.423514+00:00",
+      "last_success_at": "2026-12-24T01:51:39.296673+00:00",
       "consecutive_failures": 0
     },
     "Bluefin Realtors": {
@@ -18113,7 +18134,7 @@
     },
     "Aruba Listings": {
       "status": "ok",
-      "checked_at": "2026-12-23T21:35:13.975174+00:00",
+      "checked_at": "2026-12-24T01:51:02.376648+00:00",
       "properties_found": 193,
       "source_revision": "5734f5d679accb40",
       "cards_seen": 809,
@@ -18122,18 +18143,18 @@
       "mode": "deep",
       "coverage_limited": false,
       "pagination_limited": false,
-      "duration_seconds": 3.03,
+      "duration_seconds": 2.7,
       "repeated_pages": 0,
       "errors": [],
       "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": "5734f5d679accb40",
-      "last_success_at": "2026-12-23T21:36:13.423540+00:00",
+      "last_success_at": "2026-12-24T01:51:39.296700+00:00",
       "consecutive_failures": 0
     },
     "RE/MAX Aruba": {
       "status": "partial",
-      "checked_at": "2026-12-23T21:35:14.042663+00:00",
+      "checked_at": "2026-12-24T01:51:02.857320+00:00",
       "properties_found": 17,
       "source_revision": "bd501826d2f3b47f",
       "cards_seen": 38,
@@ -18142,13 +18163,13 @@
       "mode": "deep",
       "coverage_limited": false,
       "pagination_limited": false,
-      "duration_seconds": 3.1,
+      "duration_seconds": 3.18,
       "repeated_pages": 2,
       "errors": [],
       "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": "bd501826d2f3b47f",
-      "last_success_at": "2026-12-23T21:36:13.423710+00:00",
+      "last_success_at": "2026-12-24T01:51:39.296808+00:00",
       "consecutive_failures": 0
     },
     "RES Aruba Realty": {
@@ -18206,7 +18227,7 @@
     },
     "Aruba Palms Realtors": {
       "status": "ok",
-      "checked_at": "2026-12-23T21:35:12.074769+00:00",
+      "checked_at": "2026-12-24T01:51:00.480388+00:00",
       "properties_found": 6,
       "source_revision": "45440d73feecce79",
       "cards_seen": 24,
@@ -18215,56 +18236,70 @@
       "mode": "deep",
       "coverage_limited": false,
       "pagination_limited": false,
-      "duration_seconds": 0.43,
+      "duration_seconds": 0.45,
       "repeated_pages": 0,
       "errors": [],
       "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": "45440d73feecce79",
-      "last_success_at": "2026-12-23T21:36:13.423732+00:00",
+      "last_success_at": "2026-12-24T01:51:39.296836+00:00",
       "consecutive_failures": 0
     },
     "Home 4 Everyone": {
-      "status": "ok",
-      "checked_at": "2026-12-23T21:35:13.511605+00:00",
-      "properties_found": 2,
+      "status": "blocked",
+      "checked_at": "2026-12-24T01:51:00.588454+00:00",
+      "properties_found": 0,
       "source_revision": "927761c0c9e9dd32",
-      "cards_seen": 55,
+      "cards_seen": 0,
       "unclassified_cards": 0,
-      "pages_fetched": 5,
+      "pages_fetched": 0,
       "mode": "deep",
       "coverage_limited": false,
       "pagination_limited": false,
-      "duration_seconds": 1.44,
+      "duration_seconds": 0.11,
       "repeated_pages": 0,
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://homeforeveryonearuba.com/status/for-sale/",
+          "status": "blocked",
+          "error": "Public page returned a SiteGround access challenge instead of listings"
+        }
+      ],
       "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": "927761c0c9e9dd32",
       "review_observed_urls": [],
       "type_review_initialized": true,
-      "last_success_at": "2026-12-23T21:36:13.423777+00:00",
-      "consecutive_failures": 0
+      "consecutive_failures": 1,
+      "retry_after": "2026-12-24T02:06:39.296860+00:00",
+      "last_success_at": "2026-12-23T21:36:13.423777+00:00"
     },
     "Smiley Real Estate": {
-      "status": "ok",
-      "checked_at": "2026-12-23T21:35:13.210375+00:00",
-      "properties_found": 1,
+      "status": "blocked",
+      "checked_at": "2026-12-24T01:51:00.903249+00:00",
+      "properties_found": 0,
       "source_revision": "123828e74a9e1809",
-      "cards_seen": 19,
+      "cards_seen": 0,
       "unclassified_cards": 0,
-      "pages_fetched": 1,
+      "pages_fetched": 0,
       "mode": "deep",
       "coverage_limited": false,
       "pagination_limited": false,
-      "duration_seconds": 0.75,
+      "duration_seconds": 0.31,
       "repeated_pages": 0,
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://smileyaruba.com/wp-json/myhome/v1/estates?currency=price",
+          "status": "blocked",
+          "error": "Public page returned a SiteGround access challenge instead of listings"
+        }
+      ],
       "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": "123828e74a9e1809",
-      "last_success_at": "2026-12-23T21:36:13.423795+00:00",
-      "consecutive_failures": 0
+      "consecutive_failures": 1,
+      "retry_after": "2026-12-24T02:06:39.296873+00:00",
+      "last_success_at": "2026-12-23T21:36:13.423795+00:00"
     },
     "Century 21 Aruba": {
       "status": "parser_failed",
@@ -18300,27 +18335,33 @@
     },
     "Coldwell Banker Aruba": {
       "status": "partial",
-      "checked_at": "2026-12-23T21:35:19.727587+00:00",
-      "properties_found": 7,
+      "checked_at": "2026-12-24T01:51:02.422074+00:00",
+      "properties_found": 3,
       "source_revision": "52e13c6003f737d9",
-      "cards_seen": 32,
-      "unclassified_cards": 1,
-      "pages_fetched": 5,
+      "cards_seen": 17,
+      "unclassified_cards": 0,
+      "pages_fetched": 2,
       "mode": "deep",
       "coverage_limited": false,
       "pagination_limited": false,
-      "duration_seconds": 6.52,
-      "repeated_pages": 1,
-      "errors": [],
+      "duration_seconds": 1.59,
+      "repeated_pages": 0,
+      "errors": [
+        {
+          "url": "https://www.coldwellbanker.aw/index.php?action=searchresults&pclass[]=1&pclass[]=2&sortby=listingsdb_id&sorttype=DESC",
+          "status": "parser_failed",
+          "error": "No recognized listing cards; inventory cannot be assumed empty"
+        }
+      ],
       "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": "52e13c6003f737d9",
-      "last_success_at": "2026-12-23T21:36:13.423813+00:00",
+      "last_success_at": "2026-12-24T01:51:39.296881+00:00",
       "consecutive_failures": 0
     },
     "Keller Williams Aruba": {
       "status": "ok",
-      "checked_at": "2026-12-23T21:35:16.887319+00:00",
+      "checked_at": "2026-12-24T01:51:04.326728+00:00",
       "properties_found": 28,
       "source_revision": "bca036b8007e216a",
       "cards_seen": 188,
@@ -18329,7 +18370,7 @@
       "mode": "deep",
       "coverage_limited": false,
       "pagination_limited": false,
-      "duration_seconds": 3.38,
+      "duration_seconds": 3.42,
       "repeated_pages": 0,
       "errors": [],
       "type_review_cache": {
@@ -18477,12 +18518,12 @@
         "https://kw-aruba.com/listings/santa-cruz-248"
       ],
       "type_review_initialized": true,
-      "last_success_at": "2026-12-23T21:36:13.423896+00:00",
+      "last_success_at": "2026-12-24T01:51:39.296914+00:00",
       "consecutive_failures": 0
     },
     "Berkshire Hathaway Aruba": {
       "status": "ok",
-      "checked_at": "2026-12-23T21:35:15.128608+00:00",
+      "checked_at": "2026-12-24T01:51:03.446804+00:00",
       "properties_found": 27,
       "source_revision": "688f00bf07c4a434",
       "cards_seen": 244,
@@ -18491,18 +18532,18 @@
       "mode": "deep",
       "coverage_limited": false,
       "pagination_limited": false,
-      "duration_seconds": 1.15,
+      "duration_seconds": 1.07,
       "repeated_pages": 0,
       "errors": [],
       "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": "688f00bf07c4a434",
-      "last_success_at": "2026-12-23T21:36:13.428560+00:00",
+      "last_success_at": "2026-12-24T01:51:39.296949+00:00",
       "consecutive_failures": 0
     },
     "Realty ONE Group Aruba": {
       "status": "ok",
-      "checked_at": "2026-12-23T21:35:14.797549+00:00",
+      "checked_at": "2026-12-24T01:51:03.686705+00:00",
       "properties_found": 12,
       "source_revision": "71bb04520853fb9c",
       "cards_seen": 36,
@@ -18511,38 +18552,50 @@
       "mode": "deep",
       "coverage_limited": false,
       "pagination_limited": false,
-      "duration_seconds": 0.75,
+      "duration_seconds": 1.26,
       "repeated_pages": 0,
       "errors": [],
       "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": "71bb04520853fb9c",
-      "last_success_at": "2026-12-23T21:36:13.428632+00:00",
+      "last_success_at": "2026-12-24T01:51:39.297063+00:00",
       "consecutive_failures": 0
     },
     "HKG Real Estate Aruba": {
-      "status": "ok",
-      "checked_at": "2026-12-23T21:35:20.535955+00:00",
-      "properties_found": 9,
+      "status": "parser_failed",
+      "checked_at": "2026-12-24T01:51:03.262294+00:00",
+      "properties_found": 0,
       "source_revision": "601f8d1591487f30",
-      "cards_seen": 47,
+      "cards_seen": 0,
       "unclassified_cards": 0,
-      "pages_fetched": 6,
+      "pages_fetched": 0,
       "mode": "deep",
       "coverage_limited": false,
       "pagination_limited": false,
-      "duration_seconds": 5.74,
+      "duration_seconds": 0.4,
       "repeated_pages": 0,
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://hkgrealestatearuba.com/property-type/residential/",
+          "status": "parser_failed",
+          "error": "No recognized listing cards; inventory cannot be assumed empty"
+        },
+        {
+          "url": "https://hkgrealestatearuba.com/property-type/land/",
+          "status": "parser_failed",
+          "error": "No recognized listing cards; inventory cannot be assumed empty"
+        }
+      ],
       "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": "601f8d1591487f30",
-      "last_success_at": "2026-12-23T21:36:13.428657+00:00",
-      "consecutive_failures": 0
+      "consecutive_failures": 1,
+      "retry_after": "2026-12-24T02:51:39.297081+00:00",
+      "last_success_at": "2026-12-23T21:36:13.428657+00:00"
     },
     "MPG Aruba": {
       "status": "ok",
-      "checked_at": "2026-12-23T21:35:23.852562+00:00",
+      "checked_at": "2026-12-24T01:51:11.759712+00:00",
       "properties_found": 8,
       "source_revision": "afaf8b9f4cb2310e",
       "cards_seen": 106,
@@ -18551,18 +18604,18 @@
       "mode": "deep",
       "coverage_limited": false,
       "pagination_limited": false,
-      "duration_seconds": 8.72,
+      "duration_seconds": 8.5,
       "repeated_pages": 0,
       "errors": [],
       "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": "afaf8b9f4cb2310e",
-      "last_success_at": "2026-12-23T21:36:13.428683+00:00",
+      "last_success_at": "2026-12-24T01:51:39.297090+00:00",
       "consecutive_failures": 0
     },
     "Aruba Happy Homes": {
       "status": "ok",
-      "checked_at": "2026-12-23T21:35:17.870168+00:00",
+      "checked_at": "2026-12-24T01:51:05.330649+00:00",
       "properties_found": 1,
       "source_revision": "6dd20900e8d0f4ad",
       "cards_seen": 26,
@@ -18571,7 +18624,7 @@
       "mode": "deep",
       "coverage_limited": false,
       "pagination_limited": false,
-      "duration_seconds": 0.98,
+      "duration_seconds": 1.88,
       "repeated_pages": 0,
       "errors": [],
       "type_review_cache": {
@@ -18589,12 +18642,12 @@
       "coverage_revision": "6dd20900e8d0f4ad",
       "review_observed_urls": [],
       "type_review_initialized": true,
-      "last_success_at": "2026-12-23T21:36:13.428736+00:00",
+      "last_success_at": "2026-12-24T01:51:39.297127+00:00",
       "consecutive_failures": 0
     },
     "Objective Realty Aruba": {
       "status": "ok",
-      "checked_at": "2026-12-23T21:35:19.249104+00:00",
+      "checked_at": "2026-12-24T01:51:04.759248+00:00",
       "properties_found": 2,
       "source_revision": "c3038246417355f5",
       "cards_seen": 15,
@@ -18603,18 +18656,18 @@
       "mode": "deep",
       "coverage_limited": false,
       "pagination_limited": false,
-      "duration_seconds": 1.38,
+      "duration_seconds": 1.07,
       "repeated_pages": 0,
       "errors": [],
       "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": "c3038246417355f5",
-      "last_success_at": "2026-12-23T21:36:13.428769+00:00",
+      "last_success_at": "2026-12-24T01:51:39.297137+00:00",
       "consecutive_failures": 0
     },
     "Alto Vista Real Estate": {
       "status": "partial",
-      "checked_at": "2026-12-23T21:35:22.737615+00:00",
+      "checked_at": "2026-12-24T01:51:08.277813+00:00",
       "properties_found": 7,
       "source_revision": "c48bf559a129330f",
       "cards_seen": 46,
@@ -18623,18 +18676,18 @@
       "mode": "deep",
       "coverage_limited": true,
       "pagination_limited": false,
-      "duration_seconds": 3.49,
+      "duration_seconds": 3.95,
       "repeated_pages": 0,
       "errors": [],
       "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": "c48bf559a129330f",
-      "last_success_at": "2026-12-23T21:36:13.428784+00:00",
+      "last_success_at": "2026-12-24T01:51:39.297145+00:00",
       "consecutive_failures": 0
     },
     "Kermit Real Estate": {
       "status": "ok",
-      "checked_at": "2026-12-23T21:35:20.455986+00:00",
+      "checked_at": "2026-12-24T01:51:07.814761+00:00",
       "properties_found": 2,
       "source_revision": "6d49ba5125484f4d",
       "cards_seen": 16,
@@ -18643,18 +18696,18 @@
       "mode": "deep",
       "coverage_limited": false,
       "pagination_limited": false,
-      "duration_seconds": 0.73,
+      "duration_seconds": 3.06,
       "repeated_pages": 0,
       "errors": [],
       "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": "6d49ba5125484f4d",
-      "last_success_at": "2026-12-23T21:36:13.428802+00:00",
+      "last_success_at": "2026-12-24T01:51:39.297157+00:00",
       "consecutive_failures": 0
     },
     "C & C Real Estate": {
       "status": "partial",
-      "checked_at": "2026-12-23T21:35:21.430920+00:00",
+      "checked_at": "2026-12-24T01:51:06.199536+00:00",
       "properties_found": 5,
       "source_revision": "a4186b13d320bb6c",
       "cards_seen": 67,
@@ -18663,7 +18716,7 @@
       "mode": "deep",
       "coverage_limited": false,
       "pagination_limited": false,
-      "duration_seconds": 0.98,
+      "duration_seconds": 0.87,
       "repeated_pages": 0,
       "errors": [],
       "type_review_cache": {
@@ -18740,7 +18793,7 @@
           "residential_income": false
         },
         "4742df1c02a42b1d2daf9f52": {
-          "checked_at": "2026-12-23T21:35:21.218174+00:00",
+          "checked_at": "2026-12-24T01:51:06.003185+00:00",
           "status": "",
           "price": null,
           "price_meta": {},
@@ -18751,7 +18804,7 @@
           "residential_income": false
         },
         "ec8a4d47f0901fef77935dfd": {
-          "checked_at": "2026-12-23T21:35:21.312403+00:00",
+          "checked_at": "2026-12-24T01:51:06.096121+00:00",
           "status": "",
           "building_area": "249 m²",
           "land_area": "348 m²",
@@ -18838,12 +18891,12 @@
         "https://www.ccrealestatearuba.com/properties-1/tanki-leendert-143-l-noord"
       ],
       "type_review_initialized": true,
-      "last_success_at": "2026-12-23T21:36:13.428899+00:00",
+      "last_success_at": "2026-12-24T01:51:39.297241+00:00",
       "consecutive_failures": 0
     },
     "Cas y Estilo": {
       "status": "ok",
-      "checked_at": "2026-12-23T21:35:22.361546+00:00",
+      "checked_at": "2026-12-24T01:51:06.451429+00:00",
       "properties_found": 1,
       "source_revision": "17fd85d1ef6d9d49",
       "cards_seen": 20,
@@ -18852,7 +18905,7 @@
       "mode": "deep",
       "coverage_limited": false,
       "pagination_limited": false,
-      "duration_seconds": 1.83,
+      "duration_seconds": 0.25,
       "repeated_pages": 0,
       "errors": [],
       "type_review_cache": {
@@ -18866,57 +18919,45 @@
           "residential_income": false
         }
       },
-      "type_review_reads": 1,
+      "type_review_reads": 0,
       "coverage_revision": "17fd85d1ef6d9d49",
       "review_observed_urls": [],
       "type_review_initialized": true,
-      "last_success_at": "2026-12-23T21:36:13.428928+00:00",
+      "last_success_at": "2026-12-24T01:51:39.297275+00:00",
       "consecutive_failures": 0
     },
     "ID Realty Group": {
-      "status": "partial",
-      "checked_at": "2026-12-23T21:35:30.485373+00:00",
-      "properties_found": 9,
+      "status": "connection_error",
+      "checked_at": "2026-12-24T01:51:23.091380+00:00",
+      "properties_found": 0,
       "source_revision": "d1473f9ab285c146",
-      "cards_seen": 63,
+      "cards_seen": 0,
       "unclassified_cards": 0,
-      "pages_fetched": 8,
+      "pages_fetched": 0,
       "mode": "deep",
-      "coverage_limited": true,
-      "pagination_limited": true,
-      "duration_seconds": 9.05,
-      "repeated_pages": 1,
-      "errors": [],
-      "type_review_cache": {
-        "14c505bc06c161a08ab2f1a8": {
-          "checked_at": "2026-12-22T22:29:05.188135+00:00",
-          "status": "",
-          "building_area": "",
-          "land_area": "198 m²",
-          "type": "Development",
-          "excluded": true,
-          "residential_income": false
-        },
-        "63956ff8f97bb485b99468f0": {
-          "checked_at": "2026-12-22T22:29:05.887902+00:00",
-          "status": "",
-          "building_area": "",
-          "land_area": "",
-          "type": "",
-          "excluded": true,
-          "residential_income": false
+      "coverage_limited": false,
+      "pagination_limited": false,
+      "duration_seconds": 16.64,
+      "repeated_pages": 0,
+      "errors": [
+        {
+          "url": "https://www.id297.com/status/for-sale/",
+          "status": "connection_error",
+          "error": "HTTPSConnectionPool(host='www.id297.com', port=443): Max retries exceeded with url: /status/for-sale/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.id297.com', port=443): Failed to establish a new connection: "
         }
-      },
+      ],
+      "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": null,
       "review_observed_urls": [],
       "type_review_initialized": true,
-      "last_success_at": "2026-12-23T21:36:13.428953+00:00",
-      "consecutive_failures": 0
+      "consecutive_failures": 1,
+      "retry_after": "2026-12-24T02:06:39.297290+00:00",
+      "last_success_at": "2026-12-23T21:36:13.428953+00:00"
     },
     "ABLE Realty": {
-      "status": "url_changed",
-      "checked_at": "2026-12-22T22:28:56.658562+00:00",
+      "status": "connection_error",
+      "checked_at": "2026-12-24T01:51:24.468464+00:00",
       "properties_found": 0,
       "source_revision": "c7838a7b87a6304f",
       "cards_seen": 0,
@@ -18925,13 +18966,13 @@
       "mode": "deep",
       "coverage_limited": false,
       "pagination_limited": false,
-      "duration_seconds": 1.18,
+      "duration_seconds": 16.65,
       "repeated_pages": 0,
       "errors": [
         {
           "url": "https://www.ablerealtyaruba.com/status/for-sale/",
-          "status": "url_changed",
-          "error": "404 Client Error: Not Found for url: https://ablerealtyaruba.com/status/for-sale/"
+          "status": "connection_error",
+          "error": "HTTPSConnectionPool(host='www.ablerealtyaruba.com', port=443): Max retries exceeded with url: /status/for-sale/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.ablerealtyaruba.com', port=443): Failed to establis"
         }
       ],
       "type_review_cache": {},
@@ -18951,40 +18992,24 @@
         "https://ablerealtyaruba.com/property/sjabiroeri"
       ],
       "type_review_initialized": true,
-      "consecutive_failures": 72,
-      "retry_after": "2026-12-23T22:29:46.994895+00:00",
+      "consecutive_failures": 73,
+      "retry_after": "2026-12-24T02:06:39.297307+00:00",
       "last_success_at": "2026-10-10T02:36:01.021296+00:00"
     },
     "JZ Realty Aruba": {
-      "status": "timeout",
-      "checked_at": "2026-12-23T21:36:13.404653+00:00",
-      "properties_found": 0,
+      "status": "partial",
+      "checked_at": "2026-12-24T01:51:39.279107+00:00",
+      "properties_found": 10,
       "source_revision": "47af84733794a01e",
-      "cards_seen": 0,
+      "cards_seen": 44,
       "unclassified_cards": 0,
-      "pages_fetched": 0,
+      "pages_fetched": 3,
       "mode": "deep",
       "coverage_limited": true,
       "pagination_limited": false,
-      "duration_seconds": 51.04,
+      "duration_seconds": 31.0,
       "repeated_pages": 0,
-      "errors": [
-        {
-          "url": "https://jzrealtyaruba.com/houses-for-sale-in-aruba/",
-          "status": "timeout",
-          "error": "HTTPSConnectionPool(host='jzrealtyaruba.com', port=443): Read timed out. (read timeout=8)"
-        },
-        {
-          "url": "https://jzrealtyaruba.com/land-for-sale-aruba/",
-          "status": "timeout",
-          "error": "HTTPSConnectionPool(host='jzrealtyaruba.com', port=443): Read timed out. (read timeout=8)"
-        },
-        {
-          "url": "https://jzrealtyaruba.com/commercial-for-sale-in-aruba/",
-          "status": "timeout",
-          "error": "HTTPSConnectionPool(host='jzrealtyaruba.com', port=443): Read timed out. (read timeout=8)"
-        }
-      ],
+      "errors": [],
       "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": "47af84733794a01e",
@@ -18993,13 +19018,12 @@
         "https://jzrealtyaruba.com/for-sale/commercial-building-ooststraat-10a-10b-for-sale-oranjestad-aruba"
       ],
       "type_review_initialized": true,
-      "consecutive_failures": 1,
-      "retry_after": "2026-12-23T21:51:13.428975+00:00",
-      "last_success_at": "2026-12-23T18:17:39.985170+00:00"
+      "last_success_at": "2026-12-24T01:51:39.297325+00:00",
+      "consecutive_failures": 0
     },
     "Bold Properties Aruba": {
       "status": "partial",
-      "checked_at": "2026-12-23T21:35:23.636735+00:00",
+      "checked_at": "2026-12-24T01:51:12.625372+00:00",
       "properties_found": 0,
       "source_revision": "949ec8df03488a71",
       "cards_seen": 29,
@@ -19008,18 +19032,18 @@
       "mode": "deep",
       "coverage_limited": true,
       "pagination_limited": false,
-      "duration_seconds": 0.9,
+      "duration_seconds": 0.87,
       "repeated_pages": 0,
       "errors": [],
       "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": "949ec8df03488a71",
-      "last_success_at": "2026-12-23T21:36:13.428988+00:00",
+      "last_success_at": "2026-12-24T01:51:39.297335+00:00",
       "consecutive_failures": 0
     },
     "All Property Aruba": {
       "status": "partial",
-      "checked_at": "2026-12-23T21:35:24.315236+00:00",
+      "checked_at": "2026-12-24T01:51:12.991284+00:00",
       "properties_found": 2,
       "source_revision": "d6b5f6898ea81e8d",
       "cards_seen": 24,
@@ -19028,7 +19052,7 @@
       "mode": "deep",
       "coverage_limited": true,
       "pagination_limited": false,
-      "duration_seconds": 0.68,
+      "duration_seconds": 0.37,
       "repeated_pages": 0,
       "errors": [],
       "type_review_cache": {
@@ -19096,7 +19120,7 @@
           "residential_income": false
         }
       },
-      "type_review_reads": 2,
+      "type_review_reads": 0,
       "coverage_revision": "d6b5f6898ea81e8d",
       "review_observed_urls": [
         "https://www.allpropertyaruba.com/properties/boylestraat-1",
@@ -19106,28 +19130,35 @@
         "https://www.allpropertyaruba.com/properties/the-moon"
       ],
       "type_review_initialized": true,
-      "last_success_at": "2026-12-23T21:36:13.429012+00:00",
+      "last_success_at": "2026-12-24T01:51:39.297353+00:00",
       "consecutive_failures": 0
     },
     "AJ Real Estate Aruba": {
-      "status": "partial",
-      "checked_at": "2026-12-23T21:35:25.812988+00:00",
-      "properties_found": 5,
+      "status": "connection_error",
+      "checked_at": "2026-12-24T01:51:29.594884+00:00",
+      "properties_found": 0,
       "source_revision": "7febd0aec1afbb3c",
-      "cards_seen": 17,
+      "cards_seen": 0,
       "unclassified_cards": 0,
-      "pages_fetched": 2,
+      "pages_fetched": 0,
       "mode": "deep",
       "coverage_limited": true,
       "pagination_limited": false,
-      "duration_seconds": 1.96,
+      "duration_seconds": 16.6,
       "repeated_pages": 0,
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://ajrealestatearuba.com/properties/?offer-type=sale",
+          "status": "connection_error",
+          "error": "HTTPSConnectionPool(host='ajrealestatearuba.com', port=443): Max retries exceeded with url: /properties/?offer-type=sale (Caused by NewConnectionError(\"HTTPSConnection(host='ajrealestatearuba.com', port=443): Failed to e"
+        }
+      ],
       "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": "7febd0aec1afbb3c",
-      "last_success_at": "2026-12-23T21:36:13.429023+00:00",
-      "consecutive_failures": 0
+      "consecutive_failures": 1,
+      "retry_after": "2026-12-24T02:06:39.297362+00:00",
+      "last_success_at": "2026-12-23T21:36:13.429023+00:00"
     },
     "Prima Casa Real Estate": {
       "status": "parser_failed",
@@ -19192,7 +19223,7 @@
     },
     "Casnan Real Estate": {
       "status": "partial",
-      "checked_at": "2026-12-23T21:35:34.603592+00:00",
+      "checked_at": "2026-12-24T01:51:33.729999+00:00",
       "properties_found": 0,
       "source_revision": "660c6aa7072dce00",
       "cards_seen": 10,
@@ -19201,24 +19232,24 @@
       "mode": "deep",
       "coverage_limited": true,
       "pagination_limited": false,
-      "duration_seconds": 10.29,
+      "duration_seconds": 10.64,
       "repeated_pages": 0,
       "errors": [],
       "type_review_cache": {
         "78a4b228e3743175d452b093": {
-          "checked_at": "2026-12-23T21:35:25.254760+00:00",
+          "checked_at": "2026-12-24T01:51:24.153843+00:00",
           "error": "No recognized listing description for type review"
         },
         "a13594dfefdd1ee84b2b6b55": {
-          "checked_at": "2026-12-23T21:35:26.128429+00:00",
+          "checked_at": "2026-12-24T01:51:25.063915+00:00",
           "error": "No recognized listing description for type review"
         },
         "35a4de7a5beeb37b355c4d9b": {
-          "checked_at": "2026-12-23T21:35:27.081274+00:00",
+          "checked_at": "2026-12-24T01:51:26.051251+00:00",
           "error": "No recognized listing description for type review"
         },
         "e00aa0e5fdf15cb5d332e57d": {
-          "checked_at": "2026-12-23T21:35:27.982999+00:00",
+          "checked_at": "2026-12-24T01:51:26.962991+00:00",
           "status": "",
           "price": null,
           "price_meta": {},
@@ -19229,15 +19260,15 @@
           "residential_income": false
         },
         "23d54e56f0b98c3e3c174f9c": {
-          "checked_at": "2026-12-23T21:35:29.031409+00:00",
+          "checked_at": "2026-12-24T01:51:27.912959+00:00",
           "error": "No recognized listing description for type review"
         },
         "58e2397df9929d89fcfcb9d3": {
-          "checked_at": "2026-12-23T21:35:29.861112+00:00",
+          "checked_at": "2026-12-24T01:51:28.772458+00:00",
           "error": "No recognized listing description for type review"
         },
         "3424754dac3b06ff3aea1c01": {
-          "checked_at": "2026-12-23T21:35:30.730418+00:00",
+          "checked_at": "2026-12-24T01:51:29.626619+00:00",
           "status": "",
           "price": null,
           "price_meta": {},
@@ -19248,7 +19279,7 @@
           "residential_income": true
         },
         "1ddb869b076bb57b3e737c7e": {
-          "checked_at": "2026-12-23T21:35:31.601988+00:00",
+          "checked_at": "2026-12-24T01:51:30.536657+00:00",
           "status": "",
           "price": null,
           "price_meta": {},
@@ -19259,11 +19290,11 @@
           "residential_income": false
         },
         "432e591f71073d6800d9cb24": {
-          "checked_at": "2026-12-23T21:35:32.624442+00:00",
+          "checked_at": "2026-12-24T01:51:31.624659+00:00",
           "error": "No recognized listing description for type review"
         },
         "96fae86f0f9902d7f1c1be47": {
-          "checked_at": "2026-12-23T21:35:33.498894+00:00",
+          "checked_at": "2026-12-24T01:51:32.569997+00:00",
           "error": "No recognized listing description for type review"
         }
       },
@@ -19283,7 +19314,7 @@
         "https://casnan.com/property/property-land-shete"
       ],
       "type_review_initialized": true,
-      "last_success_at": "2026-12-23T21:36:13.429120+00:00",
+      "last_success_at": "2026-12-24T01:51:39.297448+00:00",
       "consecutive_failures": 0
     },
     "Maurer Real Estate": {
@@ -19365,7 +19396,7 @@
     },
     "Aruba Home Minders": {
       "status": "empty",
-      "checked_at": "2026-12-23T21:35:26.728284+00:00",
+      "checked_at": "2026-12-24T01:51:24.836579+00:00",
       "properties_found": 0,
       "source_revision": "16afe4cd89d23005",
       "cards_seen": 4,
@@ -19374,18 +19405,18 @@
       "mode": "deep",
       "coverage_limited": false,
       "pagination_limited": false,
-      "duration_seconds": 0.92,
+      "duration_seconds": 0.37,
       "repeated_pages": 0,
       "errors": [],
       "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": "16afe4cd89d23005",
-      "last_success_at": "2026-12-23T21:36:13.429172+00:00",
+      "last_success_at": "2026-12-24T01:51:39.297457+00:00",
       "consecutive_failures": 0
     },
     "Aruba Real Estate Brokers": {
       "status": "partial",
-      "checked_at": "2026-12-23T21:35:27.331954+00:00",
+      "checked_at": "2026-12-24T01:51:25.274738+00:00",
       "properties_found": 4,
       "source_revision": "ba70f8c50e590b3f",
       "cards_seen": 16,
@@ -19394,7 +19425,7 @@
       "mode": "deep",
       "coverage_limited": true,
       "pagination_limited": false,
-      "duration_seconds": 0.6,
+      "duration_seconds": 0.44,
       "repeated_pages": 0,
       "errors": [],
       "type_review_cache": {
@@ -19412,12 +19443,12 @@
       "coverage_revision": "ba70f8c50e590b3f",
       "review_observed_urls": [],
       "type_review_initialized": true,
-      "last_success_at": "2026-12-23T21:36:13.429185+00:00",
+      "last_success_at": "2026-12-24T01:51:39.297469+00:00",
       "consecutive_failures": 0
     },
     "Realtor International Aruba": {
       "status": "partial",
-      "checked_at": "2026-12-23T21:35:29.900195+00:00",
+      "checked_at": "2026-12-24T01:51:26.754569+00:00",
       "properties_found": 1,
       "source_revision": "260e44cb93fad42a",
       "cards_seen": 25,
@@ -19426,164 +19457,37 @@
       "mode": "deep",
       "coverage_limited": true,
       "pagination_limited": false,
-      "duration_seconds": 2.57,
+      "duration_seconds": 1.48,
       "repeated_pages": 0,
       "errors": [],
       "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": "260e44cb93fad42a",
-      "last_success_at": "2026-12-23T21:36:13.429194+00:00",
+      "last_success_at": "2026-12-24T01:51:39.297484+00:00",
       "consecutive_failures": 0
     },
     "Capital Reliance Aruba": {
-      "status": "partial",
-      "checked_at": "2026-12-23T21:35:32.236598+00:00",
-      "properties_found": 6,
+      "status": "parser_failed",
+      "checked_at": "2026-12-24T01:51:26.929464+00:00",
+      "properties_found": 0,
       "source_revision": "6e1f716d2544ccf3",
-      "cards_seen": 46,
-      "unclassified_cards": 20,
-      "pages_fetched": 5,
+      "cards_seen": 0,
+      "unclassified_cards": 0,
+      "pages_fetched": 0,
       "mode": "deep",
       "coverage_limited": true,
       "pagination_limited": false,
-      "duration_seconds": 2.34,
+      "duration_seconds": 0.17,
       "repeated_pages": 0,
-      "errors": [],
-      "type_review_cache": {
-        "32b3763377cb50c7d8cb0ed3": {
-          "checked_at": "2026-12-23T21:35:30.987893+00:00",
-          "status": "",
-          "price": 730337.0,
-          "price_meta": {},
-          "building_area": "",
-          "land_area": "1,894 m²",
-          "type": "Apartment Complex",
-          "excluded": false,
-          "residential_income": true
-        },
-        "96873213e303bf02e693cca7": {
-          "checked_at": "2026-12-23T21:35:31.094435+00:00",
-          "status": "",
-          "price": null,
-          "price_meta": {},
-          "building_area": "505 m²",
-          "land_area": "505 m²",
-          "type": "",
-          "excluded": false,
-          "residential_income": false
-        },
-        "1d3b79fba20d8cae9348689f": {
-          "checked_at": "2026-12-23T21:35:31.192236+00:00",
-          "status": "",
-          "price": 205714.0,
-          "price_meta": {},
-          "building_area": "",
-          "land_area": "",
-          "type": "House",
-          "excluded": false,
-          "residential_income": false
-        },
-        "ca065537eb425c7d5b963024": {
-          "checked_at": "2026-12-23T21:35:31.296972+00:00",
-          "status": "",
-          "price": 441011.0,
-          "price_meta": {},
-          "building_area": "285.86 m²",
-          "land_area": "",
-          "type": "Land",
-          "excluded": false,
-          "residential_income": false
-        },
-        "23dbcf6c089a622d73881c96": {
-          "checked_at": "2026-12-23T21:35:31.399635+00:00",
-          "status": "",
-          "price": 126404.0,
-          "price_meta": {},
-          "building_area": "79 m²",
-          "land_area": "",
-          "type": "",
-          "excluded": false,
-          "residential_income": false
-        },
-        "662c14e056076e9b5a86f4d8": {
-          "checked_at": "2026-12-23T21:35:31.497203+00:00",
-          "status": "",
-          "price": 210674.0,
-          "price_meta": {},
-          "building_area": "",
-          "land_area": "",
-          "type": "House",
-          "excluded": false,
-          "residential_income": false
-        },
-        "77ead151744c72c101d6e8ed": {
-          "checked_at": "2026-12-23T21:35:31.624176+00:00",
-          "status": "",
-          "price": 574157.0,
-          "price_meta": {},
-          "building_area": "",
-          "land_area": "",
-          "type": "Apartment",
-          "excluded": true,
-          "residential_income": false
-        },
-        "69adcd6697ed51a07ff784de": {
-          "checked_at": "2026-12-23T21:35:31.717124+00:00",
-          "status": "",
-          "price": 235955.0,
-          "price_meta": {},
-          "building_area": "",
-          "land_area": "",
-          "type": "House",
-          "excluded": false,
-          "residential_income": false
-        },
-        "853829df55113e4c179f4e4b": {
-          "checked_at": "2026-12-23T21:35:31.817205+00:00",
-          "status": "",
-          "price": 252809.0,
-          "price_meta": {},
-          "building_area": "",
-          "land_area": "",
-          "type": "",
-          "excluded": false,
-          "residential_income": false
-        },
-        "9213ff4f0f65ddc0a02ef345": {
-          "checked_at": "2026-12-23T21:35:31.921109+00:00",
-          "status": "",
-          "price": 1300000.0,
-          "price_meta": {},
-          "building_area": "",
-          "land_area": "",
-          "type": "House",
-          "excluded": false,
-          "residential_income": false
-        },
-        "52c0109acd412e3d5bbcd4b8": {
-          "checked_at": "2026-12-23T21:35:32.041191+00:00",
-          "status": "",
-          "price": 227528.0,
-          "price_meta": {},
-          "building_area": "",
-          "land_area": "",
-          "type": "Apartment",
-          "excluded": true,
-          "residential_income": false
-        },
-        "b85aa07d6f0b8148fbdcf6c0": {
-          "checked_at": "2026-12-23T21:35:32.133834+00:00",
-          "status": "",
-          "price": 482857.0,
-          "price_meta": {},
-          "building_area": "",
-          "land_area": "594 m²",
-          "type": "House",
-          "excluded": false,
-          "residential_income": false
+      "errors": [
+        {
+          "url": "https://www.capitalreliancearuba.com/property/",
+          "status": "parser_failed",
+          "error": "No recognized listing cards; inventory cannot be assumed empty"
         }
-      },
-      "type_review_reads": 12,
+      ],
+      "type_review_cache": {},
+      "type_review_reads": 0,
       "coverage_revision": "6e1f716d2544ccf3",
       "review_observed_urls": [
         "https://www.capitalreliancearuba.com/property/alto-vista-noord-house-for-sale-new-listing",
@@ -19616,28 +19520,36 @@
         "https://www.capitalreliancearuba.com/property/washington-property-land-for-salenew-listing"
       ],
       "type_review_initialized": true,
-      "last_success_at": "2026-12-23T21:36:13.429442+00:00",
-      "consecutive_failures": 0
+      "consecutive_failures": 1,
+      "retry_after": "2026-12-24T02:51:39.297513+00:00",
+      "last_success_at": "2026-12-23T21:36:13.429442+00:00"
     },
     "XCLSV Aruba Realty": {
-      "status": "partial",
-      "checked_at": "2026-12-23T21:35:43.171475+00:00",
-      "properties_found": 4,
+      "status": "parser_failed",
+      "checked_at": "2026-12-24T01:51:27.184930+00:00",
+      "properties_found": 0,
       "source_revision": "36df11648d514cb4",
-      "cards_seen": 25,
-      "unclassified_cards": 3,
-      "pages_fetched": 4,
+      "cards_seen": 0,
+      "unclassified_cards": 0,
+      "pages_fetched": 0,
       "mode": "deep",
       "coverage_limited": false,
       "pagination_limited": false,
-      "duration_seconds": 12.69,
-      "repeated_pages": 1,
-      "errors": [],
+      "duration_seconds": 0.26,
+      "repeated_pages": 0,
+      "errors": [
+        {
+          "url": "https://xclsvarubarealty.com/properties/?sale_rent=for_sale&sort_by=website_listing_date&sort_direction=desc",
+          "status": "parser_failed",
+          "error": "No recognized listing cards; inventory cannot be assumed empty"
+        }
+      ],
       "type_review_cache": {},
       "type_review_reads": 0,
       "coverage_revision": "36df11648d514cb4",
-      "last_success_at": "2026-12-23T21:36:13.429479+00:00",
-      "consecutive_failures": 0
+      "consecutive_failures": 1,
+      "retry_after": "2026-12-24T02:51:39.297525+00:00",
+      "last_success_at": "2026-12-23T21:36:13.429479+00:00"
     },
     "RealLinkr / Aruba MLS": {
       "status": "blocked",
@@ -24273,15 +24185,15 @@
     "baseline_discoveries": 58,
     "preserved_history": 111
   },
-  "last_deep_at": "2026-12-23T21:37:20.296562+00:00",
+  "last_deep_at": "2026-12-24T01:52:45.447520+00:00",
   "last_scan": {
     "mode": "deep",
-    "at": "2026-12-23T21:37:20.296564+00:00",
-    "qualifying_observed": 304,
+    "at": "2026-12-24T01:52:45.447523+00:00",
+    "qualifying_observed": 276,
     "new": 0,
     "reductions": 0,
     "major_changes": 0,
-    "duration_seconds": 129.36
+    "duration_seconds": 105.78
   },
   "coverage_discoveries": [
     {
