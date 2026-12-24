@@ -17955,94 +17955,11 @@
   "pending_reductions": [],
   "pending_major_changes": [],
   "daily_activity": {
-    "new": [
-      {
-        "name": "Meiveld 29-A",
-        "url": "https://kw-aruba.com/listings/meiveld-29",
-        "price": 618000.0,
-        "location": "Oranjestad",
-        "type": "House",
-        "beds": "2",
-        "baths": "",
-        "size": "1489 m²",
-        "building_area": "",
-        "land_area": "",
-        "image": "https://kw-aruba.com/storage/app/uploads/public/6b2/bf6/348/thumb_71598_500_400_0_0_crop.jpg",
-        "description": "For Sale House New Listing Oranjestad USD 618.000 (AWG 1.100.040) 1489 m² 2 bedroom(s)",
-        "source": "Keller Williams Aruba",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-23T18:17:46.546338+00:00",
-        "source_type": "direct_broker",
-        "detail_checked_at": "2026-12-23T18:17:41.517549+00:00",
-        "detail_status": "unavailable",
-        "detail_error": "No recognized property-detail sections",
-        "history_key": "f15e51a92e03dff66602524845cfd5384ac4a7c6",
-        "last_seen_at": "2026-12-23T18:17:46.546348+00:00"
-      }
-    ],
-    "reductions": [
-      {
-        "property": {
-          "name": "Price Reduction - Family House for Sale - Pos Chiquito 263-L",
-          "url": "https://altovistarealestate.com/properties/666-Address-not-available/",
-          "price": 377000.0,
-          "location": "Pos Chiquito",
-          "type": "House",
-          "beds": "3",
-          "baths": "2",
-          "size": "185 m²",
-          "building_area": "185 m²",
-          "land_area": "",
-          "image": "https://altovistarealestate.com/wp-content/uploads/WPL/666/thimg_Streetview-Pos-Chiquito-263-L_350x220.jpg",
-          "description": "For Sale House More Details 3 Bedroom(s) 2 Bathroom(s) 11 Picture(s) 185 m² PRICE REDUCTION – POS CHIQUITO 263-LNow Offered at USD 377,000 | Limited-Time OpportunityNestled in the desirable residential neighborhood of Pos Chiquito, this well-maintained family home offers comfort, convenience, and a relaxed Caribbean lifestyle. $377,000",
-          "source": "Alto Vista Real Estate",
-          "mls": "",
-          "status": "available",
-          "detected_at": "2026-10-06T04:19:45.433348+00:00",
-          "source_type": "direct_broker",
-          "detail_checked_at": "2026-10-11T11:50:57.423250+00:00",
-          "detail_status": "unavailable",
-          "history_key": "5f3ced8263f72b660e72b72351096828e9590447",
-          "aliases": [
-            "https://altovistarealestate.com/properties/666-Address-not-available"
-          ]
-        },
-        "old": {
-          "name": "Price Reduction - Family House for Sale - Pos Chiquito 263-L",
-          "url": "https://altovistarealestate.com/properties/666-Address-not-available/",
-          "price": 399000.0,
-          "location": "Pos Chiquito",
-          "type": "House",
-          "beds": "3",
-          "baths": "2",
-          "size": "185 m²",
-          "building_area": "185 m²",
-          "land_area": "",
-          "image": "https://altovistarealestate.com/wp-content/uploads/WPL/666/thimg_Streetview-Pos-Chiquito-263-L_350x220.jpg",
-          "description": "For Sale House More Details 3 Bedroom(s) 2 Bathroom(s) 11 Picture(s) 185 m² PRICE REDUCTION – POS CHIQUITO 263-LNow Offered at USD 377,000 | Limited-Time OpportunityNestled in the desirable residential neighborhood of Pos Chiquito, this well-maintained family home offers comfort, convenience, and a relaxed Caribbean lifestyle. $377,000",
-          "source": "Alto Vista Real Estate",
-          "mls": "",
-          "status": "available",
-          "detected_at": "2026-10-06T04:19:45.433348+00:00",
-          "source_type": "direct_broker",
-          "detail_checked_at": "2026-10-11T11:50:57.423250+00:00",
-          "detail_status": "unavailable",
-          "history_key": "5f3ced8263f72b660e72b72351096828e9590447",
-          "aliases": [
-            "https://altovistarealestate.com/properties/666-Address-not-available"
-          ],
-          "change_candidate": {
-            "signature": "410f2e82c755b1f4e17d4ccbf21c998c273b5aa1d3730f894892b614e97aff1a",
-            "observed_at": "2026-12-23T16:40:48.388442+00:00"
-          },
-          "last_seen_at": "2026-12-23T16:40:48.388449+00:00"
-        }
-      }
-    ],
+    "new": [],
+    "reductions": [],
     "major_changes": []
   },
-  "last_digest_date": "2026-12-23",
+  "last_digest_date": "2026-12-24",
   "source_health": {
     "Aruba Brokers": {
       "status": "ok",
@@ -24172,26 +24089,7 @@
       "last_success_at": "2026-11-25T22:47:48.000372+00:00"
     }
   },
-  "outbox": [
-    {
-      "kind": "digest",
-      "subject": "Aruba Property Daily Digest — Dec 24 — 1 new, 1 reductions",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Daily Digest</h1><p style='font-size:16px'><strong>1 new properties</strong><br><strong>1 price reductions</strong><br><strong>0 major changes</strong><br>355 qualifying properties currently detected across available sources.</p><h2>NEW SINCE LAST DIGEST</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Meiveld 29-A</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$618,000</div><div><strong>Location:</strong> Oranjestad</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div><strong>Source area (scope unspecified):</strong> 1489 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 2 beds · 3 baths</div><p style='margin:12px 0'>For Sale House New Listing Oranjestad USD 618.000 (AWG 1.100.040) 1489 m² 2 bedroom(s)</p><div><strong>Broker/source:</strong> Keller Williams Aruba (Keller Williams Aruba)</div><div><strong>First detected:</strong> 2026-12-23</div><div style='margin:15px 0'><img src='https://kw-aruba.com/storage/app/uploads/public/6b2/bf6/348/thumb_71598_500_400_0_0_crop.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://kw-aruba.com/listings/meiveld-29' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><h2>PRICE REDUCTIONS SINCE LAST DIGEST</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><h2 style='margin:0 0 8px;font-size:22px'>Price Reduction - Family House for Sale - Pos Chiquito 263-L</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$377,000</div><div style='margin-bottom:8px'><strong>PRICE REDUCTION:</strong> $399,000 → $377,000 (5.5% reduction)</div><div><strong>Location:</strong> Pos Chiquito</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 185 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 2 baths</div><p style='margin:12px 0'>For Sale House More Details 3 Bedroom(s) 2 Bathroom(s) 11 Picture(s) 185 m² PRICE REDUCTION – POS CHIQUITO 263-LNow Offered at USD 377,000 | Limited-Time OpportunityNestled in the desirable residential neighborhood of Pos Chiquito, this well-maintained family home offers comfort, convenience, and a relaxed Caribbean lifestyle. $377,000</p><div><strong>Broker/source:</strong> Alto Vista Real Estate (Alto Vista Real Estate)</div><div><strong>First detected:</strong> 2026-10-06</div><div style='margin:15px 0'><img src='https://altovistarealestate.com/wp-content/uploads/WPL/666/thimg_Streetview-Pos-Chiquito-263-L_350x220.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://altovistarealestate.com/properties/666-Address-not-available/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding:14px;background:#f5f5f5;border-radius:6px;font-size:13px'><strong>Source coverage:</strong> 16 sources checked successfully; 28 sources could not be checked during the latest run.</div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "date": "2026-12-24",
-        "activity": {
-          "new": [
-            "f9399821233a92b6ae98ae3fcc3fe02662c3f034da00df8cef86c49ebae54872"
-          ],
-          "reductions": [
-            "d6187d76127221fe89ca1a22df3442f13f3c5250da0ea9f2341c6e44c37c093b"
-          ],
-          "major_changes": []
-        }
-      },
-      "created_at": "2026-12-24T15:31:14.560033+00:00"
-    }
-  ],
+  "outbox": [],
   "legacy_queues": {
     "pending_new": [],
     "pending_reductions": [],
@@ -25735,5 +25633,5 @@
       "source": "ID Realty Group"
     }
   ],
-  "last_digest_at": "2026-12-23T16:42:14.841168+00:00"
+  "last_digest_at": "2026-12-24T15:31:17.445556+00:00"
 }
