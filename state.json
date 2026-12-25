@@ -17972,66 +17972,10 @@
   "pending_major_changes": [],
   "daily_activity": {
     "new": [],
-    "reductions": [
-      {
-        "property": {
-          "name": "Renovated Celciusstraat 20",
-          "url": "https://arubalistings.com/sale/oranjestad/house-3875-renovated-celciusstraat-20",
-          "price": 377000.0,
-          "location": "Oranjestad",
-          "type": "House",
-          "beds": "2",
-          "baths": "1",
-          "size": "105 m²",
-          "building_area": "",
-          "land_area": "",
-          "image": "https://arubalistings.com/storage/app/uploads/public/6b1/6f2/0bd/6b16f20bd1902385131507.webp",
-          "description": "FOR SALE | Celciusstraat 20, ArubaMove-in-ready 2-bedroom home on 440 m² of privately owned land motivated seller reduced in price.Settle into island life from day one. With a",
-          "source": "Aruba Listings",
-          "mls": "",
-          "status": "available",
-          "detected_at": "2026-12-07T23:21:57.996823+00:00",
-          "broker": "RE/MAX Aruba",
-          "source_type": "aggregator",
-          "history_key": "b5f5fb749e58779b1fc2ba9b52db7cddfc22f017",
-          "aliases": [
-            "https://arubalistings.com/sale/oranjestad/house-3875-renovated-celciusstraat-20"
-          ]
-        },
-        "old": {
-          "name": "Renovated Celciusstraat 20",
-          "url": "https://arubalistings.com/sale/oranjestad/house-3875-renovated-celciusstraat-20",
-          "price": 390000.0,
-          "location": "Oranjestad",
-          "type": "House",
-          "beds": "2",
-          "baths": "1",
-          "size": "105 m²",
-          "building_area": "",
-          "land_area": "",
-          "image": "https://arubalistings.com/storage/app/uploads/public/6b1/6f2/0bd/6b16f20bd1902385131507.webp",
-          "description": "FOR SALE | Celciusstraat 20, ArubaMove-in-ready 2-bedroom home on 440 m² of privately owned land motivated seller reduced in price.Settle into island life from day one. With a",
-          "source": "Aruba Listings",
-          "mls": "",
-          "status": "available",
-          "detected_at": "2026-12-07T23:21:57.996823+00:00",
-          "broker": "RE/MAX Aruba",
-          "source_type": "aggregator",
-          "history_key": "b5f5fb749e58779b1fc2ba9b52db7cddfc22f017",
-          "aliases": [
-            "https://arubalistings.com/sale/oranjestad/house-3875-renovated-celciusstraat-20"
-          ],
-          "change_candidate": {
-            "signature": "410f2e82c755b1f4e17d4ccbf21c998c273b5aa1d3730f894892b614e97aff1a",
-            "observed_at": "2026-12-24T17:58:55.525423+00:00"
-          },
-          "last_seen_at": "2026-12-24T17:58:55.525427+00:00"
-        }
-      }
-    ],
+    "reductions": [],
     "major_changes": []
   },
-  "last_digest_date": "2026-12-24",
+  "last_digest_date": "2026-12-25",
   "source_health": {
     "Aruba Brokers": {
       "status": "parser_failed",
@@ -24089,24 +24033,7 @@
       "last_success_at": "2026-11-25T22:47:48.000372+00:00"
     }
   },
-  "outbox": [
-    {
-      "kind": "digest",
-      "subject": "Aruba Property Daily Digest — Dec 25 — 0 new, 1 reductions",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Daily Digest</h1><p style='font-size:16px'><strong>0 new properties</strong><br><strong>1 price reductions</strong><br><strong>0 major changes</strong><br>315 qualifying properties currently detected across available sources.</p><h2>PRICE REDUCTIONS SINCE LAST DIGEST</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><h2 style='margin:0 0 8px;font-size:22px'>Renovated Celciusstraat 20</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$377,000</div><div style='margin-bottom:8px'><strong>PRICE REDUCTION:</strong> $390,000 → $377,000 (3.3% reduction)</div><div><strong>Location:</strong> Oranjestad</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div><strong>Source area (scope unspecified):</strong> 105 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 2 beds · 1 baths</div><p style='margin:12px 0'>FOR SALE | Celciusstraat 20, ArubaMove-in-ready 2-bedroom home on 440 m² of privately owned land motivated seller reduced in price.Settle into island life from day one. With a</p><div><strong>Broker/source:</strong> RE/MAX Aruba (Aruba Listings)</div><div><strong>First detected:</strong> 2026-12-07</div><div style='margin:15px 0'><img src='https://arubalistings.com/storage/app/uploads/public/6b1/6f2/0bd/6b16f20bd1902385131507.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://arubalistings.com/sale/oranjestad/house-3875-renovated-celciusstraat-20' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding:14px;background:#f5f5f5;border-radius:6px;font-size:13px'><strong>Source coverage:</strong> 11 sources checked successfully; 33 sources could not be checked during the latest run.</div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "date": "2026-12-25",
-        "activity": {
-          "new": [],
-          "reductions": [
-            "ef6933dd79eb7e5f7ed3d04959d0eba5f318a916d2a7d17b9f2dc455e913dabd"
-          ],
-          "major_changes": []
-        }
-      },
-      "created_at": "2026-12-25T14:55:40.557237+00:00"
-    }
-  ],
+  "outbox": [],
   "legacy_queues": {
     "pending_new": [],
     "pending_reductions": [],
@@ -25650,5 +25577,5 @@
       "source": "ID Realty Group"
     }
   ],
-  "last_digest_at": "2026-12-24T15:31:17.445556+00:00"
+  "last_digest_at": "2026-12-25T14:55:42.275953+00:00"
 }
