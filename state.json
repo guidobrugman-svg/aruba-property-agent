@@ -18192,205 +18192,15 @@
       "last_seen_at": "2026-12-30T14:52:46.933334+00:00"
     }
   },
-  "pending_new": [
-    {
-      "name": "St. Catharina Straat 39, Sint Nicolaas, Aruba, Sint Nicolaas, Aruba",
-      "url": "https://www.realtor.com/international/aw/st-catharina-straat-39-sint-nicolaas-aruba-sint-nicolaas-aruba-310122089231/",
-      "price": 390000.0,
-      "location": "St. Catharina Straat 39, Sint Nicolaas, Aruba, Sint Nicolaas, Aruba",
-      "type": "House",
-      "beds": "4",
-      "baths": "3",
-      "size": "",
-      "building_area": "342 m²",
-      "land_area": "642 m²",
-      "image": "https://s1.rea.global/img/400x320-fit/realtor_global/aw/6385f8929fdcdfd4c66e837abd705827.jpg",
-      "description": "House",
-      "source": "Realtor International Aruba",
-      "mls": "",
-      "status": "available",
-      "detected_at": "2026-12-30T14:52:46.875608+00:00",
-      "source_type": "aggregator",
-      "history_key": "f9520065ca085f4997c0600970b37761cd456b5d",
-      "last_seen_at": "2026-12-30T14:52:46.875620+00:00",
-      "queued_at": "2026-12-30T14:53:35.055654+00:00"
-    },
-    {
-      "name": "Weg Kustbatterij 21 A & 21 B, Sint Nicolaas, Aruba, Sint Nicolaas, Aruba",
-      "url": "https://www.realtor.com/international/aw/weg-kustbatterij-21-a-21-b-sint-nicolaas-aruba-sint-nicolaas-aruba-310122089263/",
-      "price": 370272.0,
-      "location": "Weg Kustbatterij 21 A &  21 B, Sint Nicolaas, Aruba, Sint Nicolaas, Aruba",
-      "type": "House",
-      "beds": "7",
-      "baths": "5",
-      "size": "",
-      "building_area": "315 m²",
-      "land_area": "872 m²",
-      "image": "https://s1.rea.global/img/400x320-fit/realtor_global/aw/65eb3659d6a54deac42b0e8ce32c2978.jpg",
-      "description": "House",
-      "source": "Realtor International Aruba",
-      "mls": "",
-      "status": "available",
-      "detected_at": "2026-12-30T14:52:46.933325+00:00",
-      "source_type": "aggregator",
-      "history_key": "8ab668c9514a26b99a71b56cc5425a04810896a0",
-      "last_seen_at": "2026-12-30T14:52:46.933334+00:00",
-      "queued_at": "2026-12-30T14:53:35.055657+00:00"
-    }
-  ],
+  "pending_new": [],
   "pending_reductions": [],
   "pending_major_changes": [],
   "daily_activity": {
-    "new": [
-      {
-        "name": "3 Bedroom home with private Pool in Tankileendert",
-        "url": "https://bhhsaruba.com/listings/3-bedroom-home-private-pool-tankileendert",
-        "price": 535000.0,
-        "location": "",
-        "type": "House",
-        "beds": "3",
-        "baths": "2",
-        "size": "271 M2",
-        "building_area": "122 m²",
-        "land_area": "271 m²",
-        "image": "https://bhhsaruba.com/storage/app/uploads/public/6b3/404/df3/thumb_25932_627_470_0_0_crop.webp",
-        "description": "House For Sale New listing Property type: Residential Lot size: 271 M2 Built up size: 122 M2 Bedrooms: 3 Bathrooms: 2 For Sale USD 535,000",
-        "source": "Berkshire Hathaway Aruba",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-30T00:22:25.478866+00:00",
-        "source_type": "direct_broker",
-        "detail_checked_at": "2026-12-30T00:22:19.579960+00:00",
-        "development_evidence": [
-          {
-            "label": "Ownership",
-            "excerpt": "ro, offering a thoughtfully designed layout, generous outdoor living space and the benefits of full ownership land",
-            "url": "https://bhhsaruba.com/listings/3-bedroom-home-private-pool-tankileendert"
-          },
-          {
-            "label": "Ownership",
-            "excerpt": "kyard Seamless indoor-outdoor living Renovated in 2014 Built-up area: 122 m² Land size: 271 m² Full ownership land (Eigendom) Whether you are looking for a permanent residence or your own island getaway, this property offers a wonderful opportunity to enjoy comfortable Caribbean livi",
-            "url": "https://bhhsaruba.com/listings/3-bedroom-home-private-pool-tankileendert"
-          }
-        ],
-        "residence_complex": false,
-        "detail_status": "ok",
-        "history_key": "021b53ed570d81971b79ab3eb5d85bf757af07f9",
-        "last_seen_at": "2026-12-30T00:22:25.478885+00:00"
-      },
-      {
-        "name": "Rooi Koochi 44-M",
-        "url": "https://kw-aruba.com/listings/rooi-koochi-44-m",
-        "price": 441011.0,
-        "location": "Savaneta",
-        "type": "House",
-        "beds": "3",
-        "baths": "",
-        "size": "922 m²",
-        "building_area": "",
-        "land_area": "",
-        "image": "https://kw-aruba.com/storage/app/uploads/public/6b3/41c/525/thumb_71847_500_400_0_0_crop.jpg",
-        "description": "For Sale House New Listing Savaneta USD 441.011 (AWG 785.000) 922 m² 3 bedroom(s)",
-        "source": "Keller Williams Aruba",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-30T00:22:25.573696+00:00",
-        "source_type": "direct_broker",
-        "detail_checked_at": "2026-12-30T00:22:19.582289+00:00",
-        "detail_status": "unavailable",
-        "detail_error": "No recognized property-detail sections",
-        "history_key": "2f593cdd49af061063606f9b33c777ad885fd826",
-        "last_seen_at": "2026-12-30T00:22:25.573709+00:00"
-      },
-      {
-        "name": "San Barbola 208, Oranjestad, Aruba, San Barbola, San Barbola",
-        "url": "https://www.realtor.com/international/aw/san-barbola-208-oranjestad-aruba-san-barbola-san-barbola-310122059541/",
-        "price": 760000.0,
-        "location": "San Barbola 208, Oranjestad, Aruba, San Barbola, San Barbola",
-        "type": "House",
-        "beds": "4",
-        "baths": "2",
-        "size": "",
-        "building_area": "200 m²",
-        "land_area": "541 m²",
-        "image": "https://s1.rea.global/img/400x320-fit/realtor_global/aw/fa424cb28efd9844a1bf1bb1dc466329.jpg",
-        "description": "House",
-        "source": "Realtor International Aruba",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-30T00:22:25.670952+00:00",
-        "source_type": "aggregator",
-        "history_key": "bfa9fb53b4d2683b7056bf70ce60cb4f3298d9c1",
-        "last_seen_at": "2026-12-30T00:22:25.670964+00:00"
-      },
-      {
-        "name": "Pavia 171B, Oranjestad, Aruba, Hooiberg, Hooiberg",
-        "url": "https://www.realtor.com/international/aw/pavia-171b-oranjestad-aruba-hooiberg-hooiberg-310122064779/",
-        "price": 632022.0,
-        "location": "Pavia 171B, Oranjestad, Aruba, Hooiberg, Hooiberg",
-        "type": "House",
-        "beds": "4",
-        "baths": "3",
-        "size": "",
-        "building_area": "173 m²",
-        "land_area": "868 m²",
-        "image": "https://s1.rea.global/img/400x320-fit/realtor_global/aw/1c6afc32c2b6724a59f54fb53ca1ca0e.jpg",
-        "description": "House",
-        "source": "Realtor International Aruba",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-30T06:55:43.680443+00:00",
-        "source_type": "aggregator",
-        "history_key": "67c2990048fb28f15e6af185bde37bdcc242e5e8",
-        "last_seen_at": "2026-12-30T06:55:43.680461+00:00"
-      },
-      {
-        "name": "St. Catharina Straat 39, Sint Nicolaas, Aruba, Sint Nicolaas, Aruba",
-        "url": "https://www.realtor.com/international/aw/st-catharina-straat-39-sint-nicolaas-aruba-sint-nicolaas-aruba-310122089231/",
-        "price": 390000.0,
-        "location": "St. Catharina Straat 39, Sint Nicolaas, Aruba, Sint Nicolaas, Aruba",
-        "type": "House",
-        "beds": "4",
-        "baths": "3",
-        "size": "",
-        "building_area": "342 m²",
-        "land_area": "642 m²",
-        "image": "https://s1.rea.global/img/400x320-fit/realtor_global/aw/6385f8929fdcdfd4c66e837abd705827.jpg",
-        "description": "House",
-        "source": "Realtor International Aruba",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-30T14:52:46.875608+00:00",
-        "source_type": "aggregator",
-        "history_key": "f9520065ca085f4997c0600970b37761cd456b5d",
-        "last_seen_at": "2026-12-30T14:52:46.875620+00:00"
-      },
-      {
-        "name": "Weg Kustbatterij 21 A & 21 B, Sint Nicolaas, Aruba, Sint Nicolaas, Aruba",
-        "url": "https://www.realtor.com/international/aw/weg-kustbatterij-21-a-21-b-sint-nicolaas-aruba-sint-nicolaas-aruba-310122089263/",
-        "price": 370272.0,
-        "location": "Weg Kustbatterij 21 A &  21 B, Sint Nicolaas, Aruba, Sint Nicolaas, Aruba",
-        "type": "House",
-        "beds": "7",
-        "baths": "5",
-        "size": "",
-        "building_area": "315 m²",
-        "land_area": "872 m²",
-        "image": "https://s1.rea.global/img/400x320-fit/realtor_global/aw/65eb3659d6a54deac42b0e8ce32c2978.jpg",
-        "description": "House",
-        "source": "Realtor International Aruba",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2026-12-30T14:52:46.933325+00:00",
-        "source_type": "aggregator",
-        "history_key": "8ab668c9514a26b99a71b56cc5425a04810896a0",
-        "last_seen_at": "2026-12-30T14:52:46.933334+00:00"
-      }
-    ],
+    "new": [],
     "reductions": [],
     "major_changes": []
   },
-  "last_digest_date": "2026-12-29",
+  "last_digest_date": "2026-12-30",
   "source_health": {
     "Aruba Brokers": {
       "status": "parser_failed",
@@ -24440,41 +24250,7 @@
       "last_success_at": "2026-11-25T22:47:48.000372+00:00"
     }
   },
-  "outbox": [
-    {
-      "kind": "new",
-      "subject": "Aruba Property Alert — 2 new",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Alert</h1><h2>NEW PROPERTIES</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>St. Catharina Straat 39, Sint Nicolaas, Aruba, Sint Nicolaas, Aruba</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$390,000</div><div><strong>Location:</strong> St. Catharina Straat 39, Sint Nicolaas, Aruba, Sint Nicolaas, Aruba</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 342 m²</div><div><strong>Land area:</strong> 642 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 4 beds · 3 baths</div><p style='margin:12px 0'>House</p><div><strong>Broker/source:</strong> Realtor International Aruba (Realtor International Aruba)</div><div><strong>First detected:</strong> 2026-12-30</div><div style='margin:15px 0'><img src='https://s1.rea.global/img/400x320-fit/realtor_global/aw/6385f8929fdcdfd4c66e837abd705827.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://www.realtor.com/international/aw/st-catharina-straat-39-sint-nicolaas-aruba-sint-nicolaas-aruba-310122089231/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Weg Kustbatterij 21 A &amp; 21 B, Sint Nicolaas, Aruba, Sint Nicolaas, Aruba</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$370,272</div><div><strong>Location:</strong> Weg Kustbatterij 21 A &amp;  21 B, Sint Nicolaas, Aruba, Sint Nicolaas, Aruba</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 315 m²</div><div><strong>Land area:</strong> 872 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 7 beds · 5 baths</div><p style='margin:12px 0'>House</p><div><strong>Broker/source:</strong> Realtor International Aruba (Realtor International Aruba)</div><div><strong>First detected:</strong> 2026-12-30</div><div style='margin:15px 0'><img src='https://s1.rea.global/img/400x320-fit/realtor_global/aw/65eb3659d6a54deac42b0e8ce32c2978.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://www.realtor.com/international/aw/weg-kustbatterij-21-a-21-b-sint-nicolaas-aruba-sint-nicolaas-aruba-310122089263/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "pending_new": [
-          "b7cd409ab32748d3d0f3fb2ec01ddcd8670ddc68cbcf0dfe87bd9813a8863d70",
-          "f8d264e7ca2db4e397b4e75383a166d9f558b086b7c684a3dfdcdbfaba32570d"
-        ]
-      },
-      "created_at": "2026-12-30T14:53:35.055993+00:00"
-    },
-    {
-      "kind": "digest",
-      "subject": "Aruba Property Daily Digest — Dec 30 — 6 new, 0 reductions",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Daily Digest</h1><p style='font-size:16px'><strong>6 new properties</strong><br><strong>0 price reductions</strong><br><strong>0 major changes</strong><br>322 qualifying properties currently detected across available sources.</p><h2>NEW SINCE LAST DIGEST</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>3 Bedroom home with private Pool in Tankileendert</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$535,000</div><div><strong>Location:</strong> Tanki Leendert</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 122 m²</div><div><strong>Land area:</strong> 271 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> ro, offering a thoughtfully designed layout, generous outdoor living space and the benefits of full ownership land · kyard Seamless indoor-outdoor living Renovated in 2014 Built-up area: 122 m² Land size: 271 m² Full ownership land (Eigendom) Whether you are looking for a permanent residence or your own island getaway, this property offers a wonderful opportunity to enjoy comfortable Caribbean livi</div><div><a href='https://bhhsaruba.com/listings/3-bedroom-home-private-pool-tankileendert'>Source evidence</a></div><div><a href='https://bhhsaruba.com/listings/3-bedroom-home-private-pool-tankileendert'>Source evidence</a></div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 2 baths</div><p style='margin:12px 0'>House For Sale New listing Property type: Residential Lot size: 271 M2 Built up size: 122 M2 Bedrooms: 3 Bathrooms: 2 For Sale USD 535,000</p><div><strong>Broker/source:</strong> Berkshire Hathaway Aruba (Berkshire Hathaway Aruba)</div><div><strong>First detected:</strong> 2026-12-30</div><div style='margin:15px 0'><img src='https://bhhsaruba.com/storage/app/uploads/public/6b3/404/df3/thumb_25932_627_470_0_0_crop.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://bhhsaruba.com/listings/3-bedroom-home-private-pool-tankileendert' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Rooi Koochi 44-M</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$441,011</div><div><strong>Location:</strong> Savaneta</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div><strong>Source area (scope unspecified):</strong> 922 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds</div><p style='margin:12px 0'>For Sale House New Listing Savaneta USD 441.011 (AWG 785.000) 922 m² 3 bedroom(s)</p><div><strong>Broker/source:</strong> Keller Williams Aruba (Keller Williams Aruba)</div><div><strong>First detected:</strong> 2026-12-30</div><div style='margin:15px 0'><img src='https://kw-aruba.com/storage/app/uploads/public/6b3/41c/525/thumb_71847_500_400_0_0_crop.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://kw-aruba.com/listings/rooi-koochi-44-m' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>San Barbola 208, Oranjestad, Aruba, San Barbola, San Barbola</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$760,000</div><div><strong>Location:</strong> San Barbola 208, Oranjestad, Aruba, San Barbola, San Barbola</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 200 m²</div><div><strong>Land area:</strong> 541 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 4 beds · 2 baths</div><p style='margin:12px 0'>House</p><div><strong>Broker/source:</strong> Realtor International Aruba (Realtor International Aruba)</div><div><strong>First detected:</strong> 2026-12-30</div><div style='margin:15px 0'><img src='https://s1.rea.global/img/400x320-fit/realtor_global/aw/fa424cb28efd9844a1bf1bb1dc466329.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://www.realtor.com/international/aw/san-barbola-208-oranjestad-aruba-san-barbola-san-barbola-310122059541/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Pavia 171B, Oranjestad, Aruba, Hooiberg, Hooiberg</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$632,022</div><div><strong>Location:</strong> Pavia 171B, Oranjestad, Aruba, Hooiberg, Hooiberg</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 173 m²</div><div><strong>Land area:</strong> 868 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 4 beds · 3 baths</div><p style='margin:12px 0'>House</p><div><strong>Broker/source:</strong> Realtor International Aruba (Realtor International Aruba)</div><div><strong>First detected:</strong> 2026-12-30</div><div style='margin:15px 0'><img src='https://s1.rea.global/img/400x320-fit/realtor_global/aw/1c6afc32c2b6724a59f54fb53ca1ca0e.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://www.realtor.com/international/aw/pavia-171b-oranjestad-aruba-hooiberg-hooiberg-310122064779/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>St. Catharina Straat 39, Sint Nicolaas, Aruba, Sint Nicolaas, Aruba</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$390,000</div><div><strong>Location:</strong> St. Catharina Straat 39, Sint Nicolaas, Aruba, Sint Nicolaas, Aruba</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 342 m²</div><div><strong>Land area:</strong> 642 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 4 beds · 3 baths</div><p style='margin:12px 0'>House</p><div><strong>Broker/source:</strong> Realtor International Aruba (Realtor International Aruba)</div><div><strong>First detected:</strong> 2026-12-30</div><div style='margin:15px 0'><img src='https://s1.rea.global/img/400x320-fit/realtor_global/aw/6385f8929fdcdfd4c66e837abd705827.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://www.realtor.com/international/aw/st-catharina-straat-39-sint-nicolaas-aruba-sint-nicolaas-aruba-310122089231/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Weg Kustbatterij 21 A &amp; 21 B, Sint Nicolaas, Aruba, Sint Nicolaas, Aruba</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$370,272</div><div><strong>Location:</strong> Weg Kustbatterij 21 A &amp;  21 B, Sint Nicolaas, Aruba, Sint Nicolaas, Aruba</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> 315 m²</div><div><strong>Land area:</strong> 872 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 7 beds · 5 baths</div><p style='margin:12px 0'>House</p><div><strong>Broker/source:</strong> Realtor International Aruba (Realtor International Aruba)</div><div><strong>First detected:</strong> 2026-12-30</div><div style='margin:15px 0'><img src='https://s1.rea.global/img/400x320-fit/realtor_global/aw/65eb3659d6a54deac42b0e8ce32c2978.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://www.realtor.com/international/aw/weg-kustbatterij-21-a-21-b-sint-nicolaas-aruba-sint-nicolaas-aruba-310122089263/' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding:14px;background:#f5f5f5;border-radius:6px;font-size:13px'><strong>Source coverage:</strong> 12 sources checked successfully; 32 sources could not be checked during the latest run.</div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "date": "2026-12-30",
-        "activity": {
-          "new": [
-            "1caf82d7b7a98f41b327efe6a6028df6f4e93854948d8cd699f647b60d8717e2",
-            "5e04040ed0be499ebf55341534f2b800b4c9dd3583f40d548bc8200702915680",
-            "51cd6f46c3befdb4c97d8f0fcf756321db8f57c1abac9cd8f81e6230808b3667",
-            "face679c368620f3c9ef8105f7204d17bb7aac93ee701885d2d2c0318c800d84",
-            "0ffd380ca008cac30bf64e2021a57ca4817e166a97bd66e4c8bf3f56a0899ae0",
-            "15b6e436a157e6a8aff815b629922ceb940091e87e964c1599732065f7f9495e"
-          ],
-          "reductions": [],
-          "major_changes": []
-        }
-      },
-      "created_at": "2026-12-30T14:53:35.056557+00:00"
-    }
-  ],
+  "outbox": [],
   "legacy_queues": {
     "pending_new": [],
     "pending_reductions": [],
@@ -26018,5 +25794,5 @@
       "source": "ID Realty Group"
     }
   ],
-  "last_digest_at": "2026-12-29T19:01:21.280013+00:00"
+  "last_digest_at": "2026-12-30T14:53:38.378355+00:00"
 }
