@@ -18210,66 +18210,15 @@
       "last_seen_at": "2027-01-01T18:21:16.352296+00:00"
     }
   },
-  "pending_new": [
-    {
-      "name": "Poschiquito 263L",
-      "url": "https://kw-aruba.com/listings/poschiquito-263l",
-      "price": 377000.0,
-      "location": "Pos Chiquito",
-      "type": "House",
-      "beds": "3",
-      "baths": "",
-      "size": "500 m²",
-      "building_area": "",
-      "land_area": "",
-      "image": "https://kw-aruba.com/storage/app/uploads/public/6b3/7db/b88/thumb_71886_500_400_0_0_crop.jpg",
-      "description": "For Sale House New Listing Pos Chiquito USD 377.000 (AWG 671.060) 500 m² 3 bedroom(s)",
-      "source": "Keller Williams Aruba",
-      "mls": "",
-      "status": "available",
-      "detected_at": "2027-01-01T18:21:16.352287+00:00",
-      "source_type": "direct_broker",
-      "detail_checked_at": "2027-01-01T18:21:10.892999+00:00",
-      "detail_status": "unavailable",
-      "detail_error": "No recognized property-detail sections",
-      "history_key": "eb3a5792fc6b2106a31334e13e916ed1cbbb4388",
-      "last_seen_at": "2027-01-01T18:21:16.352296+00:00",
-      "queued_at": "2027-01-01T18:22:39.733419+00:00"
-    }
-  ],
+  "pending_new": [],
   "pending_reductions": [],
   "pending_major_changes": [],
   "daily_activity": {
-    "new": [
-      {
-        "name": "Poschiquito 263L",
-        "url": "https://kw-aruba.com/listings/poschiquito-263l",
-        "price": 377000.0,
-        "location": "Pos Chiquito",
-        "type": "House",
-        "beds": "3",
-        "baths": "",
-        "size": "500 m²",
-        "building_area": "",
-        "land_area": "",
-        "image": "https://kw-aruba.com/storage/app/uploads/public/6b3/7db/b88/thumb_71886_500_400_0_0_crop.jpg",
-        "description": "For Sale House New Listing Pos Chiquito USD 377.000 (AWG 671.060) 500 m² 3 bedroom(s)",
-        "source": "Keller Williams Aruba",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2027-01-01T18:21:16.352287+00:00",
-        "source_type": "direct_broker",
-        "detail_checked_at": "2027-01-01T18:21:10.892999+00:00",
-        "detail_status": "unavailable",
-        "detail_error": "No recognized property-detail sections",
-        "history_key": "eb3a5792fc6b2106a31334e13e916ed1cbbb4388",
-        "last_seen_at": "2027-01-01T18:21:16.352296+00:00"
-      }
-    ],
+    "new": [],
     "reductions": [],
     "major_changes": []
   },
-  "last_digest_date": "2026-12-31",
+  "last_digest_date": "2027-01-01",
   "source_health": {
     "Aruba Brokers": {
       "status": "ok",
@@ -24399,35 +24348,7 @@
       "last_success_at": "2026-11-25T22:47:48.000372+00:00"
     }
   },
-  "outbox": [
-    {
-      "kind": "new",
-      "subject": "Aruba Property Alert — 1 new",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Alert</h1><h2>NEW PROPERTIES</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Poschiquito 263L</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$377,000</div><div><strong>Location:</strong> Pos Chiquito</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div><strong>Source area (scope unspecified):</strong> 500 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds</div><p style='margin:12px 0'>For Sale House New Listing Pos Chiquito USD 377.000 (AWG 671.060) 500 m² 3 bedroom(s)</p><div><strong>Broker/source:</strong> Keller Williams Aruba (Keller Williams Aruba)</div><div><strong>First detected:</strong> 2027-01-01</div><div style='margin:15px 0'><img src='https://kw-aruba.com/storage/app/uploads/public/6b3/7db/b88/thumb_71886_500_400_0_0_crop.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://kw-aruba.com/listings/poschiquito-263l' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "pending_new": [
-          "8d03fb88a225bb236a8711c144b4f179d7c97a84b3e6bc82d6145181ae1d51f8"
-        ]
-      },
-      "created_at": "2027-01-01T18:22:39.733924+00:00"
-    },
-    {
-      "kind": "digest",
-      "subject": "Aruba Property Daily Digest — Jan 01 — 1 new, 0 reductions",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Daily Digest</h1><p style='font-size:16px'><strong>1 new properties</strong><br><strong>0 price reductions</strong><br><strong>0 major changes</strong><br>323 qualifying properties currently detected across available sources.</p><h2>NEW SINCE LAST DIGEST</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>Poschiquito 263L</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$377,000</div><div><strong>Location:</strong> Pos Chiquito</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div><strong>Source area (scope unspecified):</strong> 500 m²</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Unknown — not stated in collected source information</div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds</div><p style='margin:12px 0'>For Sale House New Listing Pos Chiquito USD 377.000 (AWG 671.060) 500 m² 3 bedroom(s)</p><div><strong>Broker/source:</strong> Keller Williams Aruba (Keller Williams Aruba)</div><div><strong>First detected:</strong> 2027-01-01</div><div style='margin:15px 0'><img src='https://kw-aruba.com/storage/app/uploads/public/6b3/7db/b88/thumb_71886_500_400_0_0_crop.jpg' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://kw-aruba.com/listings/poschiquito-263l' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding:14px;background:#f5f5f5;border-radius:6px;font-size:13px'><strong>Source coverage:</strong> 16 sources checked successfully; 28 sources could not be checked during the latest run.</div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "date": "2027-01-01",
-        "activity": {
-          "new": [
-            "22d43d12238d37fb2dd0032632f06fe99cbbde10a83383a80df2b7014d3cf6ab"
-          ],
-          "reductions": [],
-          "major_changes": []
-        }
-      },
-      "created_at": "2027-01-01T18:22:39.734510+00:00"
-    }
-  ],
+  "outbox": [],
   "legacy_queues": {
     "pending_new": [],
     "pending_reductions": [],
@@ -25971,5 +25892,5 @@
       "source": "ID Realty Group"
     }
   ],
-  "last_digest_at": "2026-12-31T16:43:33.409194+00:00"
+  "last_digest_at": "2027-01-01T18:22:41.863459+00:00"
 }
