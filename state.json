@@ -18246,86 +18246,15 @@
       "last_seen_at": "2027-01-02T17:33:27.629761+00:00"
     }
   },
-  "pending_new": [
-    {
-      "name": "For Sale | Home with Rooftop & Pool",
-      "url": "https://arubalistings.com/sale/noord/house-3946-for-sale-home-with-rooftop-pool",
-      "price": 649000.0,
-      "location": "Noord",
-      "type": "House",
-      "beds": "3",
-      "baths": "3",
-      "size": "",
-      "building_area": "",
-      "land_area": "",
-      "image": "https://arubalistings.com/storage/app/uploads/public/6b3/8e7/5e2/6b38e75e2967d296050488.webp",
-      "description": "For Sale | Home with Rooftop & PoolLocated near the Palm Beach / Noord area.Asking Price: US$649,000 | Property Land (Eigendom)Property Features:• 3 Bedrooms• 3 Bathrooms•",
-      "source": "Aruba Listings",
-      "mls": "",
-      "status": "available",
-      "detected_at": "2027-01-02T17:33:27.629747+00:00",
-      "broker": "HKG Real Estate Aruba",
-      "source_type": "aggregator",
-      "development_evidence": [
-        {
-          "label": "Ownership",
-          "excerpt": "Sale | Home with Rooftop & PoolLocated near the Palm Beach / Noord area.Asking Price: US$649,000 | Property Land (Eigendom)Property Features:• 3 Bedrooms• 3 Bathrooms•",
-          "url": "https://arubalistings.com/sale/noord/house-3946-for-sale-home-with-rooftop-pool"
-        },
-        {
-          "label": "Ownership",
-          "excerpt": "th Rooftop & PoolLocated near the Palm Beach / Noord area.Asking Price: US$649,000 | Property Land (Eigendom)Property Features:• 3 Bedrooms• 3 Bathrooms•",
-          "url": "https://arubalistings.com/sale/noord/house-3946-for-sale-home-with-rooftop-pool"
-        }
-      ],
-      "history_key": "4ecaa0c772a10e6dbc7427149531c0ccad674664",
-      "last_seen_at": "2027-01-02T17:33:27.629761+00:00",
-      "queued_at": "2027-01-02T17:34:30.099869+00:00"
-    }
-  ],
+  "pending_new": [],
   "pending_reductions": [],
   "pending_major_changes": [],
   "daily_activity": {
-    "new": [
-      {
-        "name": "For Sale | Home with Rooftop & Pool",
-        "url": "https://arubalistings.com/sale/noord/house-3946-for-sale-home-with-rooftop-pool",
-        "price": 649000.0,
-        "location": "Noord",
-        "type": "House",
-        "beds": "3",
-        "baths": "3",
-        "size": "",
-        "building_area": "",
-        "land_area": "",
-        "image": "https://arubalistings.com/storage/app/uploads/public/6b3/8e7/5e2/6b38e75e2967d296050488.webp",
-        "description": "For Sale | Home with Rooftop & PoolLocated near the Palm Beach / Noord area.Asking Price: US$649,000 | Property Land (Eigendom)Property Features:• 3 Bedrooms• 3 Bathrooms•",
-        "source": "Aruba Listings",
-        "mls": "",
-        "status": "available",
-        "detected_at": "2027-01-02T17:33:27.629747+00:00",
-        "broker": "HKG Real Estate Aruba",
-        "source_type": "aggregator",
-        "development_evidence": [
-          {
-            "label": "Ownership",
-            "excerpt": "Sale | Home with Rooftop & PoolLocated near the Palm Beach / Noord area.Asking Price: US$649,000 | Property Land (Eigendom)Property Features:• 3 Bedrooms• 3 Bathrooms•",
-            "url": "https://arubalistings.com/sale/noord/house-3946-for-sale-home-with-rooftop-pool"
-          },
-          {
-            "label": "Ownership",
-            "excerpt": "th Rooftop & PoolLocated near the Palm Beach / Noord area.Asking Price: US$649,000 | Property Land (Eigendom)Property Features:• 3 Bedrooms• 3 Bathrooms•",
-            "url": "https://arubalistings.com/sale/noord/house-3946-for-sale-home-with-rooftop-pool"
-          }
-        ],
-        "history_key": "4ecaa0c772a10e6dbc7427149531c0ccad674664",
-        "last_seen_at": "2027-01-02T17:33:27.629761+00:00"
-      }
-    ],
+    "new": [],
     "reductions": [],
     "major_changes": []
   },
-  "last_digest_date": "2027-01-01",
+  "last_digest_date": "2027-01-02",
   "source_health": {
     "Aruba Brokers": {
       "status": "ok",
@@ -24455,35 +24384,7 @@
       "last_success_at": "2026-11-25T22:47:48.000372+00:00"
     }
   },
-  "outbox": [
-    {
-      "kind": "new",
-      "subject": "Aruba Property Alert — 1 new",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Alert</h1><h2>NEW PROPERTIES</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>For Sale | Home with Rooftop &amp; Pool</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$649,000</div><div><strong>Location:</strong> Noord</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Sale | Home with Rooftop &amp; PoolLocated near the Palm Beach / Noord area.Asking Price: US$649,000 | Property Land (Eigendom)Property Features:• 3 Bedrooms• 3 Bathrooms• · th Rooftop &amp; PoolLocated near the Palm Beach / Noord area.Asking Price: US$649,000 | Property Land (Eigendom)Property Features:• 3 Bedrooms• 3 Bathrooms•</div><div><a href='https://arubalistings.com/sale/noord/house-3946-for-sale-home-with-rooftop-pool'>Source evidence</a></div><div><a href='https://arubalistings.com/sale/noord/house-3946-for-sale-home-with-rooftop-pool'>Source evidence</a></div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 3 baths</div><p style='margin:12px 0'>For Sale | Home with Rooftop &amp; PoolLocated near the Palm Beach / Noord area.Asking Price: US$649,000 | Property Land (Eigendom)Property Features:• 3 Bedrooms• 3 Bathrooms•</p><div><strong>Broker/source:</strong> HKG Real Estate Aruba (Aruba Listings)</div><div><strong>First detected:</strong> 2027-01-02</div><div style='margin:15px 0'><img src='https://arubalistings.com/storage/app/uploads/public/6b3/8e7/5e2/6b38e75e2967d296050488.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://arubalistings.com/sale/noord/house-3946-for-sale-home-with-rooftop-pool' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "pending_new": [
-          "52abbccba4849921720cf905c4e35d11206bb7b37ad4c5b133b7e603ac2d1314"
-        ]
-      },
-      "created_at": "2027-01-02T17:34:30.100340+00:00"
-    },
-    {
-      "kind": "digest",
-      "subject": "Aruba Property Daily Digest — Jan 02 — 1 new, 0 reductions",
-      "html": "<html><body style='font-family:Arial,sans-serif;max-width:760px;margin:auto;padding:20px;color:#222'><h1>Aruba Property Daily Digest</h1><p style='font-size:16px'><strong>1 new properties</strong><br><strong>0 price reductions</strong><br><strong>0 major changes</strong><br>324 qualifying properties currently detected across available sources.</p><h2>NEW SINCE LAST DIGEST</h2><div style='padding:20px 0;border-bottom:1px solid #ddd'><div style='font-weight:700;color:#174f36;margin-bottom:8px'>NEW PROPERTY</div><h2 style='margin:0 0 8px;font-size:22px'>For Sale | Home with Rooftop &amp; Pool</h2><div style='font-size:24px;font-weight:700;margin-bottom:12px'>$649,000</div><div><strong>Location:</strong> Noord</div><div><strong>Property type:</strong> House</div><div><strong>Building / built-up area:</strong> Not provided by source</div><div style='margin-top:8px'><strong>Development checks — listing claims:</strong></div><div><strong>Ownership:</strong> Sale | Home with Rooftop &amp; PoolLocated near the Palm Beach / Noord area.Asking Price: US$649,000 | Property Land (Eigendom)Property Features:• 3 Bedrooms• 3 Bathrooms• · th Rooftop &amp; PoolLocated near the Palm Beach / Noord area.Asking Price: US$649,000 | Property Land (Eigendom)Property Features:• 3 Bedrooms• 3 Bathrooms•</div><div><a href='https://arubalistings.com/sale/noord/house-3946-for-sale-home-with-rooftop-pool'>Source evidence</a></div><div><a href='https://arubalistings.com/sale/noord/house-3946-for-sale-home-with-rooftop-pool'>Source evidence</a></div><div><strong>Zoning:</strong> Unknown — not stated in collected source information</div><div><strong>Building restrictions:</strong> Unknown — not stated in collected source information</div><div><strong>Apartment construction:</strong> Unknown — not stated in collected source information</div><div style='font-size:12px'>Apartment construction permission remains unverified; confirm restrictions before relying on listing claims.</div><div><strong>Details:</strong> 3 beds · 3 baths</div><p style='margin:12px 0'>For Sale | Home with Rooftop &amp; PoolLocated near the Palm Beach / Noord area.Asking Price: US$649,000 | Property Land (Eigendom)Property Features:• 3 Bedrooms• 3 Bathrooms•</p><div><strong>Broker/source:</strong> HKG Real Estate Aruba (Aruba Listings)</div><div><strong>First detected:</strong> 2027-01-02</div><div style='margin:15px 0'><img src='https://arubalistings.com/storage/app/uploads/public/6b3/8e7/5e2/6b38e75e2967d296050488.webp' style='max-width:100%;height:auto;border-radius:8px' alt='Property image'></div><p style='margin-top:16px'><a href='https://arubalistings.com/sale/noord/house-3946-for-sale-home-with-rooftop-pool' style='display:inline-block;padding:12px 20px;background:#111;color:#fff;text-decoration:none;border-radius:6px;font-weight:600'>VIEW PROPERTY</a></p></div><div style='margin-top:25px;padding:14px;background:#f5f5f5;border-radius:6px;font-size:13px'><strong>Source coverage:</strong> 16 sources checked successfully; 28 sources could not be checked during the latest run.</div><div style='margin-top:25px;padding-top:15px;border-top:1px solid #ddd;font-size:12px;color:#555'><a href='https://github.com/guidobrugman-svg/aruba-property-agent/actions/workflows/monitor.yml'>Manage alerts in GitHub</a>. Disable the monitoring workflow to stop alerts.</div></body></html>",
-      "snapshot": {
-        "date": "2027-01-02",
-        "activity": {
-          "new": [
-            "338b0f4e0b70cea6f6d87d12f2c2bc0ab7e7724396b090898262b91318fc0679"
-          ],
-          "reductions": [],
-          "major_changes": []
-        }
-      },
-      "created_at": "2027-01-02T17:34:30.100843+00:00"
-    }
-  ],
+  "outbox": [],
   "legacy_queues": {
     "pending_new": [],
     "pending_reductions": [],
@@ -26027,5 +25928,5 @@
       "source": "ID Realty Group"
     }
   ],
-  "last_digest_at": "2027-01-01T18:22:41.863459+00:00"
+  "last_digest_at": "2027-01-02T17:34:32.600747+00:00"
 }
